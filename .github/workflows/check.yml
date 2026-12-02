@@ -1,5 +1,7 @@
 name: check
-on: pull_request
+# workflow_dispatch: GitHub creates no pull_request run for a PR as large as a
+# first mirror (17k files), so run this on the branch by hand.
+on: [pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -15,4 +17,4 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci --omit=optional
-      - run: node scripts/check.mjs --base "origin/${{ github.base_ref }}"
+      - run: node scripts/check.mjs --base "origin/${{ github.base_ref || 'main' }}"
