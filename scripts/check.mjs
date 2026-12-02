@@ -55,10 +55,16 @@ export function problems(svg, final = true) {
 
 // Cleans one SVG and lists why it is refused (empty when it is fine).
 export function verdict(raw) {
-  let cleaned;
-  try { cleaned = clean(raw); } catch (e) { return { why: [`does not parse: ${e.message.split('\n')[0]}`] }; }
+  // The cleaned form is svgo's fixed point: a few files need more than one run.
+  let cleaned = raw;
+  let next;
+  try {
+    for (let i = 0; i < 5 && (next = clean(cleaned)) !== cleaned; i++) cleaned = next;
+  } catch (e) {
+    return { why: [`does not parse: ${e.message.split('\n')[0]}`] };
+  }
   const why = new Set([...problems(raw, false), ...problems(cleaned)]);
-  if (clean(cleaned) !== cleaned) why.add('cleaning is not stable; svgo output changes on a second run');
+  if (next !== cleaned) why.add('cleaning is not stable; svgo output still changes after 5 runs');
   return { cleaned, why: [...why] };
 }
 
