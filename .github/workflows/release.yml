@@ -1,7 +1,10 @@
 name: release
+# workflow_dispatch: GitHub creates no push run for a merge as large as a
+# full mirror, so cut that release by hand.
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 concurrency:
   group: release
   cancel-in-progress: false
@@ -14,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -30,8 +33,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git rev-parse -q --verify HEAD^ >/dev/null; then
-            changed=$(git diff --name-only HEAD^ HEAD -- sets | cut -d/ -f2 | sort -u | paste -sd, - | sed 's/,/, /g')
+          prev=$(gh release view --json tagName -q .tagName 2>/dev/null || true)
+          if [ -n "$prev" ]; then
+            changed=$(git diff --name-only "$prev" HEAD -- sets | cut -d/ -f2 | sort -u | paste -sd, - | sed 's/,/, /g')
           else
             changed=$(ls sets | paste -sd, - | sed 's/,/, /g')
           fi
