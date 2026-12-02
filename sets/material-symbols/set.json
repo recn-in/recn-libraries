@@ -1,0 +1,15 @@
+{
+  "name": "Material Symbols",
+  "description": "Google's Material Symbols, outlined, unfilled, weight 400.",
+  "license": "Apache-2.0",
+  "authors": [
+    {
+      "name": "Google",
+      "url": "https://fonts.google.com/icons"
+    }
+  ],
+  "source": "https://github.com/google/material-design-icons",
+  "tags": {},
+  "aliases": {},
+  "deprecated": []
+}

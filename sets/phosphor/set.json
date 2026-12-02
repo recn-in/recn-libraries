@@ -1,0 +1,11210 @@
+{
+  "name": "Phosphor",
+  "description": "A flexible icon family, regular weight.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Phosphor Icons",
+      "url": "https://phosphoricons.com"
+    }
+  ],
+  "source": "https://github.com/phosphor-icons/core",
+  "tags": {
+    "acorn": [
+      "food",
+      "groceries",
+      "market",
+      "nut",
+      "savings",
+      "vegetable",
+      "veggies"
+    ],
+    "address-book": [
+      "contacts",
+      "directory",
+      "roledex"
+    ],
+    "address-book-tabs": [
+      "contacts",
+      "directory",
+      "roledex"
+    ],
+    "air-traffic-control": [
+      "airport",
+      "buildings",
+      "transportation",
+      "travel"
+    ],
+    "airplane": [
+      "airports",
+      "flights",
+      "flying",
+      "planes",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "airplane-in-flight": [
+      "airports",
+      "arrival",
+      "flights",
+      "flying",
+      "planes",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "airplane-landing": [
+      "airports",
+      "arrival",
+      "flights",
+      "flying",
+      "planes",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "airplane-takeoff": [
+      "airports",
+      "departure",
+      "flights",
+      "flying",
+      "planes",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "airplane-taxiing": [
+      "airports",
+      "arrival",
+      "flights",
+      "flying",
+      "planes",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "airplane-tilt": [
+      "airports",
+      "departure",
+      "flights",
+      "flying",
+      "planes",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "airplay": [
+      "apple",
+      "screencasting",
+      "television",
+      "tv"
+    ],
+    "alarm": [
+      "clock",
+      "events",
+      "schedule",
+      "timer",
+      "times",
+      "watch"
+    ],
+    "alien": [
+      "extra terrestrial",
+      "flying saucer",
+      "sci-fi",
+      "space",
+      "ufo"
+    ],
+    "align-bottom": [
+      "alignment",
+      "arrangement",
+      "flush bottom",
+      "layout"
+    ],
+    "align-bottom-simple": [
+      "alignment",
+      "arrangement",
+      "flush bottom",
+      "layout"
+    ],
+    "align-center-horizontal": [
+      "alignment",
+      "arrangement",
+      "centered",
+      "layout",
+      "middle"
+    ],
+    "align-center-horizontal-simple": [
+      "alignment",
+      "arrangement",
+      "centered",
+      "layout",
+      "middle"
+    ],
+    "align-center-vertical": [
+      "alignment",
+      "arrangement",
+      "centered",
+      "layout",
+      "middle"
+    ],
+    "align-center-vertical-simple": [
+      "alignment",
+      "arrangement",
+      "centered",
+      "layout",
+      "middle"
+    ],
+    "align-left": [
+      "alignment",
+      "arrangement",
+      "flush left",
+      "layout"
+    ],
+    "align-left-simple": [
+      "alignment",
+      "arrangement",
+      "flush left",
+      "layout"
+    ],
+    "align-right": [
+      "alignment",
+      "arrangement",
+      "flush right",
+      "layout"
+    ],
+    "align-right-simple": [
+      "alignment",
+      "arrangement",
+      "flush right",
+      "layout"
+    ],
+    "align-top": [
+      "alignment",
+      "arrangement",
+      "flush top",
+      "layout"
+    ],
+    "align-top-simple": [
+      "alignment",
+      "arrangement",
+      "flush top",
+      "layout"
+    ],
+    "amazon-logo": [
+      "ecommerce",
+      "logos",
+      "shopping"
+    ],
+    "ambulance": [
+      "doctor",
+      "emergency",
+      "emt",
+      "first-aid",
+      "injury",
+      "medical",
+      "medicine",
+      "safety",
+      "vehicles"
+    ],
+    "anchor": [
+      "boats",
+      "hope",
+      "insurance",
+      "nautical",
+      "safety",
+      "ships"
+    ],
+    "anchor-simple": [
+      "boats",
+      "hope",
+      "insurance",
+      "nautical",
+      "safety",
+      "ships"
+    ],
+    "android-logo": [
+      "cellphone",
+      "cellular",
+      "google",
+      "logos",
+      "mobile",
+      "phone"
+    ],
+    "angle": [
+      "arc",
+      "compass",
+      "degrees",
+      "geometry",
+      "measurement",
+      "protractor",
+      "radians",
+      "trigonometry"
+    ],
+    "angular-logo": [
+      "framework",
+      "google",
+      "javascript",
+      "web"
+    ],
+    "aperture": [
+      "cameras",
+      "lens",
+      "photography",
+      "pictures"
+    ],
+    "app-store-logo": [
+      "imac",
+      "ios",
+      "ipad",
+      "iphone",
+      "macintosh",
+      "macos"
+    ],
+    "app-window": [
+      "applications",
+      "programs",
+      "software",
+      "windows"
+    ],
+    "apple-logo": [
+      "imac",
+      "ios",
+      "ipad",
+      "iphone",
+      "macintosh",
+      "macos"
+    ],
+    "apple-podcasts-logo": [
+      "imac",
+      "ios",
+      "ipad",
+      "iphone",
+      "macintosh",
+      "macos"
+    ],
+    "approximate-equals": [
+      "arithmetic",
+      "calculator",
+      "comparison",
+      "congruent",
+      "equality",
+      "equivalence",
+      "equivalent",
+      "is approximately equal to",
+      "mathematics",
+      "≈"
+    ],
+    "archive": [
+      "archival",
+      "archived",
+      "archiving",
+      "downloaded",
+      "downloading",
+      "saved",
+      "saving"
+    ],
+    "armchair": [
+      "furniture",
+      "seat"
+    ],
+    "arrow-arc-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-arc-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-bend-double-up-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "reply-all"
+    ],
+    "arrow-bend-double-up-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-bend-down-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-bend-down-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-bend-left-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-bend-left-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-bend-right-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-bend-right-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-bend-up-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "re",
+      "reply"
+    ],
+    "arrow-bend-up-right": [
+      "arrowhead",
+      "directional",
+      "forward",
+      "fwd",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-circle-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-circle-down-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-circle-down-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-circle-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-circle-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-circle-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-circle-up-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-circle-up-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-clockwise": [
+      "arrowhead",
+      "directional",
+      "flip",
+      "pointer",
+      "pointing",
+      "redo",
+      "refreshing",
+      "rotate",
+      "spin"
+    ],
+    "arrow-counter-clockwise": [
+      "arrowhead",
+      "directional",
+      "flip",
+      "pointer",
+      "pointing",
+      "refreshing",
+      "rotate",
+      "spin",
+      "undo"
+    ],
+    "arrow-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-down-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-down-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-down-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-down-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-left-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-left-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-right-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-right-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-up-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-elbow-up-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-down": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-left": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-line-down": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-line-left": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-line-right": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-line-up": [
+      "arrowhead",
+      "caps lock",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-lines-down": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-lines-left": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-lines-right": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-lines-up": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-right": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-fat-up": [
+      "arrowhead",
+      "directional",
+      "outlined",
+      "pointer",
+      "pointing",
+      "shift"
+    ],
+    "arrow-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-line-down": [
+      "arrowhead",
+      "bottom",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-line-down-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-line-down-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-line-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-line-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-line-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "top"
+    ],
+    "arrow-line-up-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-line-up-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-down-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-down-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-in": [
+      "arrowhead",
+      "directional",
+      "import",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-out": [
+      "arrowhead",
+      "directional",
+      "export",
+      "external",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-up-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-square-up-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-u-down-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "return",
+      "u-turns",
+      "undo"
+    ],
+    "arrow-u-down-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "redo",
+      "u-turns"
+    ],
+    "arrow-u-left-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "return",
+      "u-turns",
+      "undo"
+    ],
+    "arrow-u-left-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "redo",
+      "u-turns"
+    ],
+    "arrow-u-right-down": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "return",
+      "u-turns",
+      "undo"
+    ],
+    "arrow-u-right-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "redo",
+      "u-turns"
+    ],
+    "arrow-u-up-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "return",
+      "u-turns",
+      "undo"
+    ],
+    "arrow-u-up-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing",
+      "redo",
+      "u-turns"
+    ],
+    "arrow-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-up-left": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrow-up-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrows-clockwise": [
+      "arrowhead",
+      "directional",
+      "flip",
+      "pointer",
+      "pointing",
+      "redo",
+      "refreshing",
+      "rotate",
+      "spin",
+      "sync",
+      "synchronize"
+    ],
+    "arrows-counter-clockwise": [
+      "arrowhead",
+      "directional",
+      "flip",
+      "pointer",
+      "pointing",
+      "refreshing",
+      "rotate",
+      "spin",
+      "undo"
+    ],
+    "arrows-down-up": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrows-horizontal": [
+      "cursor",
+      "directional",
+      "expand",
+      "left",
+      "pointer",
+      "resize",
+      "right"
+    ],
+    "arrows-in": [
+      "arrowhead",
+      "collapse",
+      "directional",
+      "minimize",
+      "pointer",
+      "pointing",
+      "resize",
+      "shrink"
+    ],
+    "arrows-in-cardinal": [
+      "arrowhead",
+      "collapse",
+      "directional",
+      "minimize",
+      "pointer",
+      "pointing",
+      "resize",
+      "shrink"
+    ],
+    "arrows-in-line-horizontal": [
+      "align",
+      "arrowhead",
+      "center",
+      "close",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrows-in-line-vertical": [
+      "align",
+      "arrowhead",
+      "center",
+      "close",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrows-in-simple": [
+      "arrowhead",
+      "collapse",
+      "directional",
+      "minimize",
+      "pointer",
+      "pointing",
+      "resize"
+    ],
+    "arrows-left-right": [
+      "arrowhead",
+      "directional",
+      "pointer",
+      "pointing"
+    ],
+    "arrows-merge": [
+      "arrowheads",
+      "combine",
+      "join"
+    ],
+    "arrows-out": [
+      "arrowhead",
+      "directional",
+      "expand",
+      "fullscreen",
+      "grow",
+      "pointer",
+      "pointing",
+      "resize"
+    ],
+    "arrows-out-cardinal": [
+      "arrowhead",
+      "directional",
+      "expand",
+      "fullscreen",
+      "grow",
+      "move",
+      "pan",
+      "pointer",
+      "pointing",
+      "resize"
+    ],
+    "arrows-out-line-horizontal": [
+      "arrowhead",
+      "directional",
+      "open",
+      "pointer",
+      "pointing",
+      "split"
+    ],
+    "arrows-out-line-vertical": [
+      "arrowhead",
+      "directional",
+      "open",
+      "pointer",
+      "pointing",
+      "split"
+    ],
+    "arrows-out-simple": [
+      "arrowhead",
+      "directional",
+      "expand",
+      "fullscreen",
+      "pointer",
+      "pointing",
+      "resize"
+    ],
+    "arrows-split": [
+      "arrowheads",
+      "fork"
+    ],
+    "arrows-vertical": [
+      "cursor",
+      "directional",
+      "down",
+      "expand",
+      "pointer",
+      "resize",
+      "up"
+    ],
+    "article": [
+      "journals",
+      "newspaper",
+      "periodicals",
+      "reading",
+      "text",
+      "writing"
+    ],
+    "article-medium": [
+      "journals",
+      "newspaper",
+      "periodicals",
+      "reading",
+      "text",
+      "writing"
+    ],
+    "article-ny-times": [
+      "journals",
+      "new york times",
+      "news",
+      "newspaper",
+      "nyt",
+      "periodicals",
+      "reading",
+      "text",
+      "writing"
+    ],
+    "asclepius": [
+      "caduceus",
+      "doctor",
+      "drugs",
+      "hermes",
+      "hospital",
+      "medicine",
+      "mercury",
+      "mythology",
+      "pharmaceuticals",
+      "pharmacist",
+      "pharmacy",
+      "rx",
+      "snake",
+      "staff"
+    ],
+    "asterisk": [
+      "6",
+      "bullet point",
+      "emergency",
+      "star",
+      "wildcard"
+    ],
+    "asterisk-simple": [
+      "5",
+      "bullet point",
+      "emergency",
+      "star",
+      "wildcard"
+    ],
+    "at": [
+      "@",
+      "address",
+      "arobase",
+      "at symbol",
+      "commercial at",
+      "email"
+    ],
+    "atom": [
+      "atomic",
+      "automation",
+      "electron",
+      "nuclear",
+      "nucleus",
+      "physics",
+      "react",
+      "reactor",
+      "science"
+    ],
+    "avocado": [
+      "food",
+      "fruit",
+      "groceries",
+      "market",
+      "vegetable",
+      "veggie"
+    ],
+    "axe": [
+      "carpentry",
+      "construction",
+      "forestry",
+      "tools"
+    ],
+    "baby": [
+      "child",
+      "children",
+      "infant",
+      "toddler"
+    ],
+    "baby-carriage": [
+      "child",
+      "children",
+      "infant",
+      "pram",
+      "stroller",
+      "toddler"
+    ],
+    "backpack": [
+      "bag",
+      "camping",
+      "knapsack",
+      "school"
+    ],
+    "backspace": [
+      "delete",
+      "keyboard",
+      "remove"
+    ],
+    "bag": [
+      "baggage",
+      "folders",
+      "portfolio",
+      "suitcase",
+      "valise"
+    ],
+    "bag-simple": [
+      "baggage",
+      "folders",
+      "portfolio",
+      "suitcase",
+      "valise"
+    ],
+    "balloon": [
+      "birthday",
+      "helium",
+      "party"
+    ],
+    "bandaids": [
+      "bandages",
+      "first aid",
+      "injury",
+      "medical",
+      "medicine"
+    ],
+    "bank": [
+      "banking",
+      "checking",
+      "deposit",
+      "locations",
+      "money",
+      "places",
+      "savings",
+      "withdraw"
+    ],
+    "barbell": [
+      "dumbbells",
+      "exercises",
+      "fitness",
+      "gym",
+      "strength training",
+      "weights",
+      "workout"
+    ],
+    "barcode": [
+      "products",
+      "qr",
+      "scanner",
+      "shopping",
+      "upc"
+    ],
+    "barn": [
+      "agriculture",
+      "animals",
+      "buildings",
+      "farming",
+      "livestock"
+    ],
+    "barricade": [
+      "construction",
+      "gate",
+      "safety"
+    ],
+    "baseball": [
+      "mlb",
+      "sports"
+    ],
+    "baseball-cap": [
+      "clothes",
+      "clothing",
+      "hat",
+      "sports"
+    ],
+    "baseball-helmet": [
+      "mlb",
+      "sports"
+    ],
+    "basket": [
+      "buying",
+      "cart",
+      "checkout",
+      "ecommerce",
+      "groceries",
+      "locations",
+      "market",
+      "places",
+      "shopping"
+    ],
+    "basketball": [
+      "nba",
+      "sports"
+    ],
+    "bathtub": [
+      "bath",
+      "bathroom",
+      "faucet",
+      "shower"
+    ],
+    "battery-charging": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-charging-vertical": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-empty": [
+      "charged",
+      "charger",
+      "charging",
+      "dead",
+      "power"
+    ],
+    "battery-full": [
+      "charged",
+      "charger",
+      "charging",
+      "filled",
+      "power"
+    ],
+    "battery-high": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-low": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-medium": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-plus": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-plus-vertical": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-vertical-empty": [
+      "charged",
+      "charger",
+      "charging",
+      "dead",
+      "power"
+    ],
+    "battery-vertical-full": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-vertical-high": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-vertical-low": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-vertical-medium": [
+      "charged",
+      "charger",
+      "charging",
+      "power"
+    ],
+    "battery-warning": [
+      "charged",
+      "charger",
+      "charging",
+      "critical",
+      "empty",
+      "power"
+    ],
+    "battery-warning-vertical": [
+      "charged",
+      "charger",
+      "charging",
+      "critical",
+      "empty",
+      "power"
+    ],
+    "beach-ball": [
+      "ocean",
+      "party",
+      "sports"
+    ],
+    "beanie": [
+      "clothes",
+      "clothing",
+      "hat",
+      "sports",
+      "winter"
+    ],
+    "bed": [
+      "accommodations",
+      "hospital",
+      "hotels",
+      "locations",
+      "medical",
+      "places",
+      "sleeping"
+    ],
+    "beer-bottle": [
+      "bars",
+      "beverages",
+      "dining",
+      "drinks",
+      "food",
+      "locations",
+      "places",
+      "restaurants"
+    ],
+    "beer-stein": [
+      "bars",
+      "beverages",
+      "dining",
+      "drinks",
+      "food",
+      "locations",
+      "places",
+      "restaurants"
+    ],
+    "behance-logo": [
+      "illustration",
+      "interface",
+      "logos",
+      "ui"
+    ],
+    "bell": [
+      "alarm",
+      "calls",
+      "clock",
+      "events",
+      "notifications",
+      "ringer",
+      "schedule",
+      "timer",
+      "times"
+    ],
+    "bell-ringing": [
+      "alarm",
+      "calls",
+      "clock",
+      "events",
+      "notifications",
+      "ringer",
+      "schedule",
+      "timer",
+      "times"
+    ],
+    "bell-simple": [
+      "alarm",
+      "calls",
+      "clock",
+      "events",
+      "notifications",
+      "ringer",
+      "schedule",
+      "timer",
+      "times"
+    ],
+    "bell-simple-ringing": [
+      "alarm",
+      "calls",
+      "clock",
+      "events",
+      "notifications",
+      "ringer",
+      "schedule",
+      "timer",
+      "times"
+    ],
+    "bell-simple-slash": [
+      "alarm",
+      "clock",
+      "disabled",
+      "events",
+      "notifications",
+      "ringer",
+      "schedule",
+      "silenced",
+      "silent",
+      "timer",
+      "times"
+    ],
+    "bell-simple-z": [
+      "alarm",
+      "clock",
+      "events",
+      "notifications",
+      "ringer",
+      "schedule",
+      "snooze",
+      "timer",
+      "times"
+    ],
+    "bell-slash": [
+      "alarm",
+      "calls",
+      "clock",
+      "disabled",
+      "events",
+      "notifications",
+      "ringer",
+      "schedule",
+      "silenced",
+      "silent",
+      "timer",
+      "times"
+    ],
+    "bell-z": [
+      "alarm",
+      "clock",
+      "events",
+      "notifications",
+      "ringer",
+      "schedule",
+      "snooze",
+      "timer",
+      "times"
+    ],
+    "belt": [
+      "clothes",
+      "clothing"
+    ],
+    "bezier-curve": [
+      "drawing",
+      "path",
+      "pen",
+      "shapes",
+      "vector"
+    ],
+    "bicycle": [
+      "bicycling",
+      "bikers",
+      "commuter",
+      "cyclists",
+      "exercises",
+      "fitness",
+      "transit",
+      "transportation"
+    ],
+    "binary": [
+      "0",
+      "1",
+      "coding",
+      "digital",
+      "executable",
+      "programming"
+    ],
+    "binoculars": [
+      "explore",
+      "find",
+      "glasses",
+      "search",
+      "telescope"
+    ],
+    "biohazard": [
+      "caution",
+      "contamination",
+      "danger",
+      "poison",
+      "quarantine",
+      "toxic"
+    ],
+    "bird": [
+      "animals",
+      "pets"
+    ],
+    "blueprint": [
+      "architecture",
+      "building",
+      "construction",
+      "floorplan",
+      "layout"
+    ],
+    "bluetooth": [
+      "connected",
+      "connection",
+      "connectivity",
+      "wireless"
+    ],
+    "bluetooth-connected": [
+      "connected",
+      "connection",
+      "connectivity",
+      "wireless"
+    ],
+    "bluetooth-slash": [
+      "connection",
+      "connectivity",
+      "disabled",
+      "disconnected",
+      "wireless"
+    ],
+    "bluetooth-x": [
+      "connection",
+      "connectivity",
+      "disconnected",
+      "errors",
+      "wireless"
+    ],
+    "boat": [
+      "commuter",
+      "cruise",
+      "ferry",
+      "locations",
+      "places",
+      "public transit",
+      "sailing",
+      "ship",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "bomb": [
+      "explosive",
+      "fuse",
+      "gaming",
+      "grenade",
+      "war",
+      "weapon"
+    ],
+    "bone": [
+      "dogbone"
+    ],
+    "book": [
+      "library",
+      "novel",
+      "reader",
+      "reading",
+      "story"
+    ],
+    "book-bookmark": [
+      "favorited",
+      "favorites",
+      "library",
+      "novel",
+      "reader",
+      "reading",
+      "story"
+    ],
+    "book-open": [
+      "library",
+      "novel",
+      "reader",
+      "reading",
+      "story"
+    ],
+    "book-open-text": [
+      "library",
+      "novel",
+      "reader",
+      "reading",
+      "story"
+    ],
+    "book-open-user": [
+      "easy read",
+      "library",
+      "locations",
+      "places",
+      "reader",
+      "reading"
+    ],
+    "bookmark": [
+      "favorited",
+      "favorites",
+      "library",
+      "novel",
+      "placeholder",
+      "reader",
+      "reading",
+      "story"
+    ],
+    "bookmark-simple": [
+      "favorited",
+      "favorites",
+      "library",
+      "novel",
+      "placeholder",
+      "reader",
+      "reading",
+      "story"
+    ],
+    "bookmarks": [
+      "favorited",
+      "favorites",
+      "library",
+      "novel",
+      "placeholder",
+      "reader",
+      "reading",
+      "story"
+    ],
+    "bookmarks-simple": [
+      "favorited",
+      "favorites",
+      "library",
+      "novel",
+      "placeholder",
+      "reader",
+      "reading",
+      "story"
+    ],
+    "books": [
+      "bookshelf",
+      "library",
+      "locations",
+      "places",
+      "reader",
+      "reading"
+    ],
+    "boot": [
+      "exercise",
+      "hiking",
+      "shoes",
+      "sports"
+    ],
+    "boules": [
+      "balls",
+      "bocce",
+      "boule lyonnaise",
+      "lawn bowls",
+      "pétanque",
+      "raffa",
+      "sports"
+    ],
+    "bounding-box": [
+      "corners",
+      "outline",
+      "polygon",
+      "rectangle",
+      "shapes"
+    ],
+    "bowl-food": [
+      "dining",
+      "eating",
+      "food",
+      "locations",
+      "meal",
+      "ramen",
+      "restaurants"
+    ],
+    "bowl-steam": [
+      "dining",
+      "eating",
+      "food",
+      "locations",
+      "meal",
+      "restaurants"
+    ],
+    "bowling-ball": [
+      "alley",
+      "sports"
+    ],
+    "box-arrow-down": [
+      "archival",
+      "archived",
+      "archiving",
+      "downloaded",
+      "downloading",
+      "saved",
+      "saving"
+    ],
+    "box-arrow-up": [
+      "archival",
+      "unarchive",
+      "upload"
+    ],
+    "boxing-glove": [
+      "combat",
+      "fight",
+      "gym",
+      "martial arts",
+      "sports"
+    ],
+    "brackets-angle": [
+      "angle braces",
+      "angle brackets",
+      "code"
+    ],
+    "brackets-curly": [
+      "code",
+      "curly braces",
+      "curly brackets"
+    ],
+    "brackets-round": [
+      "code",
+      "parentheses",
+      "round braces",
+      "round brackets"
+    ],
+    "brackets-square": [
+      "array",
+      "code",
+      "square braces",
+      "square brackets"
+    ],
+    "brain": [
+      "mental",
+      "mind"
+    ],
+    "brandy": [
+      "bars",
+      "beverages",
+      "cocktail",
+      "dining",
+      "drinks",
+      "food",
+      "locations",
+      "places",
+      "restaurants",
+      "whiskey"
+    ],
+    "bread": [
+      "bakery",
+      "food",
+      "gluten",
+      "loaf",
+      "meal",
+      "sandwich",
+      "slice",
+      "toast"
+    ],
+    "bridge": [
+      "infrastucture",
+      "transportation",
+      "travel"
+    ],
+    "briefcase": [
+      "baggage",
+      "folders",
+      "portfolio",
+      "suitcase",
+      "valise"
+    ],
+    "briefcase-metal": [
+      "baggage",
+      "folders",
+      "portfolio",
+      "suitcase",
+      "valise"
+    ],
+    "broadcast": [
+      "emit",
+      "hotspot",
+      "radio",
+      "wifi"
+    ],
+    "broom": [
+      "cleaning",
+      "sweeping"
+    ],
+    "browser": [
+      "chrome",
+      "edge",
+      "firefox",
+      "internet",
+      "web browsers",
+      "webpage",
+      "website",
+      "windows"
+    ],
+    "browsers": [
+      "chrome",
+      "edge",
+      "firefox",
+      "internet",
+      "web browsers",
+      "webpage",
+      "website",
+      "windows"
+    ],
+    "bug": [
+      "debug",
+      "errors",
+      "insect",
+      "ladybug"
+    ],
+    "bug-beetle": [
+      "debug",
+      "errors",
+      "insect",
+      "ladybug"
+    ],
+    "bug-droid": [
+      "android",
+      "debug",
+      "errors",
+      "google",
+      "insect"
+    ],
+    "building": [
+      "buildings",
+      "business",
+      "company",
+      "locations",
+      "places"
+    ],
+    "building-apartment": [
+      "buildings",
+      "locations",
+      "places"
+    ],
+    "building-office": [
+      "buildings",
+      "business",
+      "company",
+      "locations",
+      "places"
+    ],
+    "buildings": [
+      "business",
+      "company",
+      "locations",
+      "places"
+    ],
+    "bulldozer": [
+      "construction",
+      "dig",
+      "digger",
+      "earth mover",
+      "vehicles"
+    ],
+    "bus": [
+      "automobile",
+      "commuter",
+      "locations",
+      "places",
+      "public transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "butterfly": [
+      "animals",
+      "insects",
+      "moth"
+    ],
+    "cable-car": [
+      "commuter",
+      "gondola",
+      "locations",
+      "mountains",
+      "places",
+      "public transit",
+      "skiing",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "cactus": [
+      "cacti",
+      "desert",
+      "plants",
+      "western"
+    ],
+    "cake": [
+      "birthday",
+      "celebration",
+      "dessert",
+      "event"
+    ],
+    "calculator": [
+      "+",
+      "-",
+      "=",
+      "addition",
+      "arithmetic",
+      "difference",
+      "divide",
+      "dividend",
+      "division",
+      "divisor",
+      "equality",
+      "equals",
+      "mathematics",
+      "multiplication",
+      "multiply",
+      "product",
+      "quotient",
+      "subtraction",
+      "sum",
+      "±",
+      "×",
+      "÷"
+    ],
+    "calendar": [
+      "12",
+      "dates",
+      "events",
+      "schedule",
+      "times"
+    ],
+    "calendar-blank": [
+      "dates",
+      "events",
+      "none",
+      "schedule",
+      "times"
+    ],
+    "calendar-check": [
+      "checklist",
+      "dates",
+      "events",
+      "schedule",
+      "times",
+      "todo"
+    ],
+    "calendar-dot": [
+      "dates",
+      "events",
+      "schedule",
+      "times",
+      "today"
+    ],
+    "calendar-dots": [
+      "dates",
+      "events",
+      "schedule",
+      "times"
+    ],
+    "calendar-heart": [
+      "dates",
+      "events",
+      "favorite",
+      "schedule",
+      "star",
+      "times"
+    ],
+    "calendar-minus": [
+      "dates",
+      "delete",
+      "events",
+      "remove",
+      "schedule",
+      "times"
+    ],
+    "calendar-plus": [
+      "add",
+      "dates",
+      "events",
+      "schedule",
+      "times"
+    ],
+    "calendar-slash": [
+      "cancel. unavailable",
+      "dates",
+      "delete",
+      "events",
+      "remove",
+      "schedule",
+      "times"
+    ],
+    "calendar-star": [
+      "dates",
+      "events",
+      "favorite",
+      "schedule",
+      "star",
+      "times"
+    ],
+    "calendar-x": [
+      "cancelled",
+      "closed",
+      "dates",
+      "events",
+      "schedule",
+      "times"
+    ],
+    "call-bell": [
+      "attendant",
+      "concierge bell",
+      "reception",
+      "service bell"
+    ],
+    "camera": [
+      "lens",
+      "photography",
+      "pictures"
+    ],
+    "camera-plus": [
+      "add",
+      "album",
+      "photography",
+      "pictures"
+    ],
+    "camera-rotate": [
+      "flip",
+      "landscape",
+      "orientation",
+      "photography",
+      "pictures",
+      "portrait",
+      "selfie"
+    ],
+    "camera-slash": [
+      "disabled",
+      "lens",
+      "photography",
+      "pictures"
+    ],
+    "campfire": [
+      "bonfire",
+      "camping",
+      "flame",
+      "outdoors"
+    ],
+    "car": [
+      "automobile",
+      "cars",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "car-battery": [
+      "charged",
+      "charger",
+      "charging",
+      "electricity",
+      "power",
+      "voltage"
+    ],
+    "car-profile": [
+      "automobile",
+      "cars",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "car-simple": [
+      "automobile",
+      "cars",
+      "transit",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "cardholder": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "wallet"
+    ],
+    "cards": [
+      "card",
+      "layers",
+      "slides",
+      "slideshow",
+      "webpage",
+      "website",
+      "windows"
+    ],
+    "cards-three": [
+      "card",
+      "layers",
+      "slides",
+      "slideshow",
+      "stack",
+      "webpage",
+      "website",
+      "windows"
+    ],
+    "caret-circle-double-down": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-circle-double-left": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-circle-double-right": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-circle-double-up": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-circle-down": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-circle-left": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-circle-right": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-circle-up": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-circle-up-down": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-double-down": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-double-left": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-double-right": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-double-up": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-down": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-left": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-line-down": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-line-left": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-line-right": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-line-up": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-right": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-up": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "caret-up-down": [
+      "arrowhead",
+      "chevron",
+      "directional",
+      "pointer",
+      "pointing",
+      "triangle"
+    ],
+    "carrot": [
+      "food",
+      "groceries",
+      "market",
+      "vegetable",
+      "veggie"
+    ],
+    "cash-register": [
+      "point-of-sale",
+      "pos",
+      "retail",
+      "sales",
+      "till",
+      "transaction"
+    ],
+    "cassette-tape": [
+      "album",
+      "audio",
+      "music",
+      "recording"
+    ],
+    "castle-turret": [
+      "chess",
+      "rook"
+    ],
+    "cat": [
+      "animals",
+      "kitten",
+      "kitty",
+      "pets"
+    ],
+    "cell-signal-full": [
+      "cellular",
+      "connection",
+      "connectivity",
+      "mobile",
+      "network",
+      "phone",
+      "reception",
+      "service",
+      "wireless"
+    ],
+    "cell-signal-high": [
+      "cellular",
+      "connection",
+      "connectivity",
+      "mobile",
+      "network",
+      "phone",
+      "reception",
+      "service",
+      "wireless"
+    ],
+    "cell-signal-low": [
+      "cellular",
+      "connection",
+      "connectivity",
+      "mobile",
+      "network",
+      "phone",
+      "reception",
+      "service",
+      "wireless"
+    ],
+    "cell-signal-medium": [
+      "cellular",
+      "connection",
+      "connectivity",
+      "mobile",
+      "network",
+      "phone",
+      "reception",
+      "service",
+      "wireless"
+    ],
+    "cell-signal-none": [
+      "cellular",
+      "connection",
+      "connectivity",
+      "mobile",
+      "network",
+      "phone",
+      "reception",
+      "service",
+      "wireless"
+    ],
+    "cell-signal-slash": [
+      "cellular",
+      "connection",
+      "connectivity",
+      "disabled",
+      "disconnected",
+      "mobile",
+      "network",
+      "phone",
+      "reception",
+      "service",
+      "wireless"
+    ],
+    "cell-signal-x": [
+      "cellular",
+      "connection",
+      "connectivity",
+      "disconnected",
+      "errors",
+      "mobile",
+      "network",
+      "phone",
+      "reception",
+      "service",
+      "wireless"
+    ],
+    "cell-tower": [
+      "broadcast",
+      "cellular",
+      "connection",
+      "connectivity",
+      "mobile",
+      "network",
+      "phone",
+      "wireless"
+    ],
+    "certificate": [
+      "awards",
+      "certification",
+      "degree",
+      "diploma"
+    ],
+    "chair": [
+      "furniture",
+      "seat"
+    ],
+    "chalkboard": [
+      "blackboard",
+      "classroom",
+      "college",
+      "education",
+      "school",
+      "teacher",
+      "university",
+      "whiteboard"
+    ],
+    "chalkboard-simple": [
+      "blackboard",
+      "classroom",
+      "college",
+      "education",
+      "school",
+      "teacher",
+      "university",
+      "whiteboard"
+    ],
+    "chalkboard-teacher": [
+      "blackboard",
+      "classroom",
+      "college",
+      "education",
+      "school",
+      "university",
+      "whiteboard"
+    ],
+    "champagne": [
+      "bars",
+      "beverages",
+      "dining",
+      "drinks",
+      "food",
+      "glass",
+      "locations",
+      "places",
+      "restaurants",
+      "wine"
+    ],
+    "charging-station": [
+      "charge",
+      "ev",
+      "fuel",
+      "pump"
+    ],
+    "chart-bar": [
+      "analysis",
+      "analyze",
+      "charts",
+      "graphing",
+      "graphs",
+      "histogram",
+      "statistics"
+    ],
+    "chart-bar-horizontal": [
+      "analysis",
+      "analyze",
+      "charts",
+      "graphing",
+      "graphs",
+      "histogram",
+      "statistics"
+    ],
+    "chart-donut": [
+      "analysis",
+      "analyze",
+      "charts",
+      "circle",
+      "graphing",
+      "graphs",
+      "statistics"
+    ],
+    "chart-line": [
+      "analysis",
+      "analyze",
+      "charts",
+      "graphing",
+      "graphs",
+      "statistics",
+      "stocks"
+    ],
+    "chart-line-down": [
+      "analysis",
+      "analyze",
+      "charts",
+      "graphing",
+      "graphs",
+      "statistics",
+      "stocks"
+    ],
+    "chart-line-up": [
+      "analysis",
+      "analyze",
+      "charts",
+      "graphing",
+      "graphs",
+      "statistics",
+      "stocks"
+    ],
+    "chart-pie": [
+      "analysis",
+      "analyze",
+      "charts",
+      "circle",
+      "graphing",
+      "graphs",
+      "statistics"
+    ],
+    "chart-pie-slice": [
+      "analysis",
+      "analyze",
+      "charts",
+      "circle",
+      "graphing",
+      "graphs",
+      "statistics"
+    ],
+    "chart-polar": [
+      "analysis",
+      "analyze",
+      "charts",
+      "circle",
+      "graphing",
+      "graphs",
+      "statistics"
+    ],
+    "chart-scatter": [
+      "analysis",
+      "analyze",
+      "charts",
+      "graphing",
+      "graphs",
+      "statistics"
+    ],
+    "chat": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chat-centered": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chat-centered-dots": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chat-centered-slash": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chat-centered-text": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chat-circle": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "round",
+      "send",
+      "sent",
+      "sms",
+      "texting"
+    ],
+    "chat-circle-dots": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "round",
+      "send",
+      "sent",
+      "sms",
+      "texting"
+    ],
+    "chat-circle-slash": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "round",
+      "sms",
+      "texting"
+    ],
+    "chat-circle-text": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "round",
+      "send",
+      "sent",
+      "sms",
+      "texting"
+    ],
+    "chat-dots": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chat-slash": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chat-teardrop": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "texting"
+    ],
+    "chat-teardrop-dots": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "texting"
+    ],
+    "chat-teardrop-slash": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "sms",
+      "texting"
+    ],
+    "chat-teardrop-text": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "texting"
+    ],
+    "chat-text": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chats": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "square",
+      "texting"
+    ],
+    "chats-circle": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "round",
+      "send",
+      "sent",
+      "sms",
+      "texting"
+    ],
+    "chats-teardrop": [
+      "bubble",
+      "comment",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "sms",
+      "texting"
+    ],
+    "check": [
+      "checkbox",
+      "done",
+      "list",
+      "ok",
+      "task",
+      "to-do",
+      "todo"
+    ],
+    "check-circle": [
+      "checkbox",
+      "done",
+      "list",
+      "ok",
+      "round",
+      "task",
+      "to-do",
+      "todo"
+    ],
+    "check-fat": [
+      "checkbox",
+      "done",
+      "list",
+      "ok",
+      "task",
+      "to-do",
+      "todo"
+    ],
+    "check-square": [
+      "checkbox",
+      "done",
+      "list",
+      "ok",
+      "rectangle",
+      "task",
+      "to-do",
+      "todo"
+    ],
+    "check-square-offset": [
+      "checkbox",
+      "done",
+      "list",
+      "ok",
+      "rectangle",
+      "task",
+      "to-do",
+      "todo"
+    ],
+    "checkerboard": [
+      "crossword"
+    ],
+    "checks": [
+      "checkbox",
+      "done",
+      "list",
+      "ok",
+      "task",
+      "to-do",
+      "todo"
+    ],
+    "cheers": [
+      "bars",
+      "beverages",
+      "champagne",
+      "dining",
+      "drinks",
+      "food",
+      "glass",
+      "locations",
+      "places",
+      "restaurants",
+      "toast"
+    ],
+    "cheese": [
+      "dairy",
+      "dining",
+      "food",
+      "wedge"
+    ],
+    "chef-hat": [
+      "clothes",
+      "clothing",
+      "cooking",
+      "cuisine",
+      "kitchen"
+    ],
+    "cherries": [
+      "cherry",
+      "food",
+      "fruit",
+      "groceries",
+      "market"
+    ],
+    "church": [
+      "cathedral",
+      "christ",
+      "christianity",
+      "religion",
+      "worship"
+    ],
+    "cigarette": [
+      "smoking",
+      "tobacco"
+    ],
+    "cigarette-slash": [
+      "non-smoking",
+      "tobacco"
+    ],
+    "circle": [
+      "polygons",
+      "round",
+      "shapes"
+    ],
+    "circle-dashed": [
+      "missing",
+      "polygons",
+      "round",
+      "shapes"
+    ],
+    "circle-half": [
+      "brightness",
+      "contrast",
+      "round",
+      "shapes"
+    ],
+    "circle-half-tilt": [
+      "brightness",
+      "contrast",
+      "round",
+      "shapes"
+    ],
+    "circle-notch": [
+      "loader",
+      "loading",
+      "progress",
+      "round",
+      "shapes",
+      "spinner",
+      "waiting"
+    ],
+    "circles-four": [
+      "4",
+      "polygons",
+      "round",
+      "shapes"
+    ],
+    "circles-three": [
+      "3",
+      "asana",
+      "polygons",
+      "round",
+      "shapes"
+    ],
+    "circles-three-plus": [
+      "+",
+      "3",
+      "polygons",
+      "round",
+      "shapes"
+    ],
+    "circuitry": [
+      "circuit",
+      "computer",
+      "electronics",
+      "microchip",
+      "motherboard",
+      "processor"
+    ],
+    "city": [
+      "buildings",
+      "locations",
+      "places",
+      "skyline",
+      "skyscrapers"
+    ],
+    "clipboard": [
+      "checklist",
+      "copied",
+      "copy"
+    ],
+    "clipboard-text": [
+      "checklist",
+      "copied",
+      "copy"
+    ],
+    "clock": [
+      "alarm",
+      "events",
+      "schedule",
+      "timer",
+      "times",
+      "watch"
+    ],
+    "clock-afternoon": [
+      "alarm",
+      "events",
+      "schedule",
+      "timer",
+      "times",
+      "watch"
+    ],
+    "clock-clockwise": [
+      "alarm",
+      "events",
+      "fast forward",
+      "restore",
+      "schedule",
+      "timer",
+      "times",
+      "update"
+    ],
+    "clock-countdown": [
+      "alarm",
+      "events",
+      "schedule",
+      "timer",
+      "times",
+      "watch"
+    ],
+    "clock-counter-clockwise": [
+      "alarm",
+      "backup",
+      "events",
+      "history",
+      "rewind",
+      "schedule",
+      "timer",
+      "times"
+    ],
+    "clock-user": [
+      "events",
+      "schedule",
+      "shift",
+      "timer",
+      "times",
+      "watch"
+    ],
+    "closed-captioning": [
+      "a11y",
+      "accessibility",
+      "subtitles",
+      "television",
+      "transcribed",
+      "transcription",
+      "tv"
+    ],
+    "cloud": [
+      "backup",
+      "cloudy",
+      "meteorology",
+      "overcast",
+      "serverless",
+      "storage"
+    ],
+    "cloud-arrow-down": [
+      "backup",
+      "download",
+      "serverless",
+      "storage"
+    ],
+    "cloud-arrow-up": [
+      "backup",
+      "serverless",
+      "storage",
+      "upload"
+    ],
+    "cloud-check": [
+      "backup",
+      "serverless",
+      "storage",
+      "sync",
+      "synchronized"
+    ],
+    "cloud-fog": [
+      "cloudy",
+      "foggy",
+      "haze",
+      "meteorology",
+      "mist",
+      "overcast"
+    ],
+    "cloud-lightning": [
+      "cloudy",
+      "meteorology",
+      "overcast",
+      "stormy",
+      "thunderstorm"
+    ],
+    "cloud-moon": [
+      "cloudy",
+      "evening",
+      "meteorology",
+      "night",
+      "partly cloudy"
+    ],
+    "cloud-rain": [
+      "cloudy",
+      "meteorology",
+      "raining",
+      "rainstorm",
+      "rainy",
+      "stormy"
+    ],
+    "cloud-slash": [
+      "backup",
+      "disabled",
+      "serverless",
+      "storage",
+      "sync"
+    ],
+    "cloud-snow": [
+      "cloudy",
+      "meteorology",
+      "snowing",
+      "snowstorm",
+      "snowy",
+      "stormy"
+    ],
+    "cloud-sun": [
+      "cloudy",
+      "meteorology",
+      "partly cloudy",
+      "partly sunny"
+    ],
+    "cloud-warning": [
+      "backup",
+      "errors",
+      "serverless",
+      "storage"
+    ],
+    "cloud-x": [
+      "backup",
+      "errors",
+      "serverless",
+      "storage"
+    ],
+    "clover": [
+      "four leaf clover",
+      "irish",
+      "luck",
+      "lucky",
+      "plants"
+    ],
+    "club": [
+      "cards",
+      "casino",
+      "clubs",
+      "gambling",
+      "gaming",
+      "suits"
+    ],
+    "coat-hanger": [
+      "closet",
+      "clothes",
+      "clothing"
+    ],
+    "coda-logo": [
+      "documentation",
+      "logos",
+      "productivity",
+      "project management",
+      "wiki"
+    ],
+    "code": [
+      "angle braces",
+      "angle brackets",
+      "snippets"
+    ],
+    "code-block": [
+      "angle braces",
+      "angle brackets",
+      "snippets"
+    ],
+    "code-simple": [
+      "angle braces",
+      "angle brackets",
+      "snippets"
+    ],
+    "codepen-logo": [
+      "ide",
+      "logos"
+    ],
+    "codesandbox-logo": [
+      "ide",
+      "logos"
+    ],
+    "coffee": [
+      "bars",
+      "beverages",
+      "cafe",
+      "cappuccino",
+      "cup",
+      "dining",
+      "drinks",
+      "espresso",
+      "food",
+      "java",
+      "latte",
+      "locations",
+      "mug",
+      "places",
+      "restaurants",
+      "tea"
+    ],
+    "coffee-bean": [
+      "bars",
+      "beverages",
+      "cafe",
+      "cappuccino",
+      "cup",
+      "dining",
+      "drinks",
+      "espresso",
+      "food",
+      "java",
+      "latte",
+      "locations",
+      "mug",
+      "places",
+      "restaurants",
+      "tea"
+    ],
+    "coin": [
+      "cents",
+      "change",
+      "coins",
+      "currency",
+      "money",
+      "paying",
+      "payment",
+      "price",
+      "purchase",
+      "sell"
+    ],
+    "coin-vertical": [
+      "cents",
+      "change",
+      "currency",
+      "money",
+      "paying",
+      "payment",
+      "price",
+      "purchase",
+      "sell"
+    ],
+    "coins": [
+      "cents",
+      "change",
+      "currency",
+      "money",
+      "paying",
+      "payment",
+      "price",
+      "purchase",
+      "sell"
+    ],
+    "columns": [
+      "2",
+      "box",
+      "cards",
+      "list",
+      "polygons",
+      "shapes",
+      "stack",
+      "table"
+    ],
+    "columns-plus-left": [
+      "2",
+      "box",
+      "cards",
+      "insert",
+      "list",
+      "polygons",
+      "prepend",
+      "shapes",
+      "stack",
+      "table"
+    ],
+    "columns-plus-right": [
+      "2",
+      "append",
+      "box",
+      "cards",
+      "insert",
+      "list",
+      "polygons",
+      "shapes",
+      "stack",
+      "table"
+    ],
+    "command": [
+      "apple",
+      "bowen knot",
+      "keyboard",
+      "looped square",
+      "modifier",
+      "saint john's arms",
+      "shortcut"
+    ],
+    "compass": [
+      "apple",
+      "directions",
+      "maps",
+      "navigation",
+      "safari"
+    ],
+    "compass-rose": [
+      "cardinal",
+      "cartography",
+      "directions",
+      "maps",
+      "navigation"
+    ],
+    "compass-tool": [
+      "arc",
+      "compass",
+      "degrees",
+      "drawing",
+      "geometry",
+      "measurement",
+      "protractor",
+      "radians",
+      "trigonometry"
+    ],
+    "computer-tower": [
+      "desktop",
+      "imac",
+      "pc"
+    ],
+    "confetti": [
+      "emoji",
+      "party",
+      "tada"
+    ],
+    "contactless-payment": [
+      "credit card",
+      "nfc",
+      "purchase"
+    ],
+    "control": [
+      "caret",
+      "ctrl",
+      "key",
+      "keyboard",
+      "shortcut"
+    ],
+    "cookie": [
+      "dessert",
+      "dining",
+      "food",
+      "privacy"
+    ],
+    "cooking-pot": [
+      "dining",
+      "food",
+      "kitchen",
+      "restaurants",
+      "steaming",
+      "stew"
+    ],
+    "copy": [
+      "clipboard",
+      "copied",
+      "duplicated"
+    ],
+    "copy-simple": [
+      "clipboard",
+      "copied",
+      "duplicated"
+    ],
+    "copyleft": [
+      "copr.",
+      "intellectual property",
+      "symbol",
+      "🄯"
+    ],
+    "copyright": [
+      "copr.",
+      "intellectual property",
+      "symbol",
+      "©"
+    ],
+    "corners-in": [
+      "collapse",
+      "minimized",
+      "windowed"
+    ],
+    "corners-out": [
+      "expand",
+      "fullscreen",
+      "maximized"
+    ],
+    "couch": [
+      "furniture",
+      "seat"
+    ],
+    "court-basketball": [
+      "nba",
+      "sports"
+    ],
+    "cow": [
+      "animals",
+      "beef",
+      "bull",
+      "dairy",
+      "livestock",
+      "milk"
+    ],
+    "cowboy-hat": [
+      "clothes",
+      "clothing",
+      "stetson"
+    ],
+    "cpu": [
+      "circuit",
+      "computer",
+      "microchip",
+      "processor"
+    ],
+    "crane": [
+      "construction",
+      "industry"
+    ],
+    "crane-tower": [
+      "construction",
+      "industry"
+    ],
+    "credit-card": [
+      "debit",
+      "mastercard",
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "swipe",
+      "visa"
+    ],
+    "cricket": [
+      "ball",
+      "bat",
+      "sports"
+    ],
+    "crop": [
+      "clip",
+      "photography",
+      "screenshots"
+    ],
+    "cross": [
+      "christ",
+      "christianity",
+      "crucifix",
+      "dagger",
+      "religion",
+      "symbol",
+      "worship"
+    ],
+    "crosshair": [
+      "aiming",
+      "geolocation",
+      "gps",
+      "targeting"
+    ],
+    "crosshair-simple": [
+      "aiming",
+      "geolocation",
+      "gps",
+      "targeting"
+    ],
+    "crown": [
+      "chess",
+      "king",
+      "leader",
+      "monarch",
+      "queen",
+      "royalty",
+      "ruler"
+    ],
+    "crown-cross": [
+      "chess",
+      "king",
+      "leader",
+      "monarch",
+      "queen",
+      "royalty",
+      "ruler"
+    ],
+    "crown-simple": [
+      "chess",
+      "king",
+      "leader",
+      "monarch",
+      "queen",
+      "royalty",
+      "ruler"
+    ],
+    "cube": [
+      "3d",
+      "blocks",
+      "box",
+      "square",
+      "volume"
+    ],
+    "cube-focus": [
+      "3d",
+      "ar",
+      "augmented reality",
+      "scan",
+      "virual reality",
+      "vr"
+    ],
+    "cube-transparent": [
+      "3d",
+      "blocks",
+      "box",
+      "necker",
+      "square",
+      "volume"
+    ],
+    "currency-btc": [
+      "bitcoin",
+      "btc",
+      "crypto",
+      "cryptocurrency",
+      "money",
+      "paying",
+      "payment",
+      "purchase"
+    ],
+    "currency-circle-dollar": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "usd"
+    ],
+    "currency-cny": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "yuan"
+    ],
+    "currency-dollar": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "usd"
+    ],
+    "currency-dollar-simple": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "usd"
+    ],
+    "currency-eth": [
+      "crypto",
+      "cryptocurrency",
+      "ethereum",
+      "money",
+      "paying",
+      "payment",
+      "purchase"
+    ],
+    "currency-eur": [
+      "euros",
+      "money",
+      "paying",
+      "payment",
+      "purchase"
+    ],
+    "currency-gbp": [
+      "money",
+      "paying",
+      "payment",
+      "pounds sterling",
+      "purchase"
+    ],
+    "currency-inr": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "rupees"
+    ],
+    "currency-jpy": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "yen"
+    ],
+    "currency-krw": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "won"
+    ],
+    "currency-kzt": [
+      "kazakhstan",
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "tenge"
+    ],
+    "currency-ngn": [
+      "money",
+      "naira",
+      "nigeria",
+      "paying",
+      "payment",
+      "purchase"
+    ],
+    "currency-rub": [
+      "money",
+      "paying",
+      "payment",
+      "purchase",
+      "rubles"
+    ],
+    "cursor": [
+      "arrowhead",
+      "click",
+      "mouse",
+      "pointer"
+    ],
+    "cursor-click": [
+      "arrowhead",
+      "mouse",
+      "pointer"
+    ],
+    "cursor-text": [
+      "i-beam",
+      "input",
+      "select"
+    ],
+    "cylinder": [
+      "shapes",
+      "tube"
+    ],
+    "database": [
+      "archival",
+      "archived",
+      "archiving",
+      "databases",
+      "hard disk",
+      "hdd",
+      "saved",
+      "saving",
+      "servers",
+      "storage"
+    ],
+    "desk": [
+      "furniture",
+      "table",
+      "workspace"
+    ],
+    "desktop": [
+      "computer",
+      "imac",
+      "pc",
+      "tower"
+    ],
+    "desktop-tower": [
+      "computer",
+      "imac",
+      "pc"
+    ],
+    "detective": [
+      "incognito",
+      "law enforcement",
+      "police",
+      "secret",
+      "spy"
+    ],
+    "dev-to-logo": [
+      "logos",
+      "reading",
+      "social media",
+      "writing"
+    ],
+    "device-mobile": [
+      "cellphone",
+      "cellular"
+    ],
+    "device-mobile-camera": [
+      "cellphone",
+      "cellular"
+    ],
+    "device-mobile-slash": [
+      "cellphone",
+      "cellular"
+    ],
+    "device-mobile-speaker": [
+      "cellphone",
+      "cellular"
+    ],
+    "device-rotate": [
+      "flip",
+      "landscape",
+      "orientation",
+      "portrait",
+      "spin"
+    ],
+    "device-tablet": [
+      "cellphone",
+      "cellular",
+      "ipad",
+      "phablet"
+    ],
+    "device-tablet-camera": [
+      "cellphone",
+      "cellular",
+      "ipad",
+      "phablet"
+    ],
+    "device-tablet-speaker": [
+      "cellphone",
+      "cellular",
+      "ipad",
+      "phablet"
+    ],
+    "devices": [
+      "cellphone",
+      "cellular",
+      "destop",
+      "responsive",
+      "tablet"
+    ],
+    "diamond": [
+      "cards",
+      "casino",
+      "diamonds",
+      "gambling",
+      "gaming",
+      "polygons",
+      "rectangle",
+      "shapes",
+      "suits"
+    ],
+    "diamonds-four": [
+      "component",
+      "grid",
+      "shapes"
+    ],
+    "dice-five": [
+      "5",
+      "casino",
+      "die",
+      "gamble",
+      "gambling",
+      "gaming",
+      "rolling"
+    ],
+    "dice-four": [
+      "4",
+      "casino",
+      "die",
+      "gamble",
+      "gambling",
+      "gaming",
+      "rolling"
+    ],
+    "dice-one": [
+      "1",
+      "casino",
+      "die",
+      "gamble",
+      "gambling",
+      "gaming",
+      "rolling"
+    ],
+    "dice-six": [
+      "6",
+      "casino",
+      "die",
+      "gamble",
+      "gambling",
+      "gaming",
+      "rolling"
+    ],
+    "dice-three": [
+      "3",
+      "casino",
+      "die",
+      "gamble",
+      "gambling",
+      "gaming",
+      "rolling"
+    ],
+    "dice-two": [
+      "2",
+      "casino",
+      "die",
+      "gamble",
+      "gambling",
+      "gaming",
+      "rolling"
+    ],
+    "disc": [
+      "album",
+      "cd-rom",
+      "compact disk",
+      "record"
+    ],
+    "disco-ball": [
+      "70s",
+      "club",
+      "danging"
+    ],
+    "discord-logo": [
+      "chat",
+      "logos",
+      "messages",
+      "messaging"
+    ],
+    "divide": [
+      "arithmetic",
+      "calculator",
+      "dividend",
+      "division",
+      "divisor",
+      "mathematics",
+      "quotient"
+    ],
+    "dna": [
+      "double helix",
+      "gene",
+      "genetics"
+    ],
+    "dog": [
+      "animals",
+      "pets",
+      "puppy"
+    ],
+    "door": [
+      "entrance",
+      "exit"
+    ],
+    "door-open": [
+      "entrance",
+      "exit"
+    ],
+    "dot": [
+      "circles",
+      "dots",
+      "polygons",
+      "shapes"
+    ],
+    "dot-outline": [
+      "circles",
+      "dots",
+      "polygons",
+      "shapes"
+    ],
+    "dots-nine": [
+      "9",
+      "circles",
+      "grid",
+      "polygons",
+      "shapes"
+    ],
+    "dots-six": [
+      "6",
+      "circles",
+      "drag handle",
+      "knurling",
+      "polygons",
+      "shapes"
+    ],
+    "dots-six-vertical": [
+      "6",
+      "circles",
+      "drag handle",
+      "knurling",
+      "polygons",
+      "shapes"
+    ],
+    "dots-three": [
+      "3",
+      "circles",
+      "ellipses",
+      "ellipsis",
+      "menu",
+      "more",
+      "overflow",
+      "polygons",
+      "shapes"
+    ],
+    "dots-three-circle": [
+      "3",
+      "circles",
+      "ellipses",
+      "ellipsis",
+      "menu",
+      "more",
+      "overflow",
+      "polygons",
+      "shapes"
+    ],
+    "dots-three-circle-vertical": [
+      "3",
+      "circles",
+      "ellipses",
+      "ellipsis",
+      "menu",
+      "more",
+      "overflow",
+      "polygons",
+      "shapes"
+    ],
+    "dots-three-outline": [
+      "3",
+      "circles",
+      "ellipses",
+      "ellipsis",
+      "menu",
+      "more",
+      "overflow",
+      "polygons",
+      "shapes"
+    ],
+    "dots-three-outline-vertical": [
+      "3",
+      "circles",
+      "ellipses",
+      "ellipsis",
+      "menu",
+      "more",
+      "overflow",
+      "polygons",
+      "shapes"
+    ],
+    "dots-three-vertical": [
+      "3",
+      "circles",
+      "ellipses",
+      "ellipsis",
+      "menu",
+      "more",
+      "overflow",
+      "polygons",
+      "shapes"
+    ],
+    "download": [
+      "archival",
+      "archived",
+      "archiving",
+      "disk",
+      "downloaded",
+      "downloading",
+      "hard drive",
+      "saved",
+      "saving"
+    ],
+    "download-simple": [
+      "archival",
+      "archived",
+      "archiving",
+      "disk",
+      "downloaded",
+      "downloading",
+      "hard drive",
+      "import",
+      "saved",
+      "saving"
+    ],
+    "dress": [
+      "clothes",
+      "clothing"
+    ],
+    "dresser": [
+      "bedroom",
+      "drawers",
+      "furniture",
+      "storage",
+      "wardrobe"
+    ],
+    "dribbble-logo": [
+      "basketball",
+      "design",
+      "logos",
+      "round",
+      "sports"
+    ],
+    "drone": [
+      "aerial",
+      "photography",
+      "remote",
+      "uav"
+    ],
+    "drop": [
+      "blur",
+      "droplet",
+      "meteorology",
+      "raindrop",
+      "raining",
+      "teardrop",
+      "water"
+    ],
+    "drop-half": [
+      "brightness",
+      "contrast",
+      "droplet",
+      "humidity",
+      "raindrop",
+      "teardrop",
+      "water"
+    ],
+    "drop-half-bottom": [
+      "brightness",
+      "contrast",
+      "droplet",
+      "humidity",
+      "raindrop",
+      "teardrop",
+      "water"
+    ],
+    "drop-simple": [
+      "blur",
+      "droplet",
+      "humidity",
+      "meteorology",
+      "raindrop",
+      "raining",
+      "teardrop",
+      "water"
+    ],
+    "drop-slash": [
+      "blur",
+      "disabled",
+      "droplet",
+      "humidity",
+      "meteorology",
+      "raindrop",
+      "raining",
+      "teardrop",
+      "water"
+    ],
+    "dropbox-logo": [
+      "backup",
+      "cloud",
+      "logos",
+      "storage"
+    ],
+    "ear": [
+      "audio",
+      "hearing",
+      "sound"
+    ],
+    "ear-slash": [
+      "accessible",
+      "audio",
+      "hearing",
+      "mute",
+      "sound"
+    ],
+    "egg": [
+      "baby",
+      "chicken",
+      "food",
+      "hatch",
+      "meal"
+    ],
+    "egg-crack": [
+      "baby",
+      "break",
+      "chicken",
+      "food",
+      "hatch",
+      "meal"
+    ],
+    "eject": [
+      "disconnect"
+    ],
+    "eject-simple": [
+      "disconnect"
+    ],
+    "elevator": [
+      "lift"
+    ],
+    "empty": [
+      "arithmetic",
+      "calculator",
+      "empty set",
+      "mathematics",
+      "member",
+      "null",
+      "∅"
+    ],
+    "engine": [
+      "automobile",
+      "motor",
+      "repair",
+      "vehicles"
+    ],
+    "envelope": [
+      "email",
+      "letter",
+      "mail",
+      "message",
+      "post",
+      "send",
+      "sent"
+    ],
+    "envelope-open": [
+      "email",
+      "letter",
+      "mail",
+      "message",
+      "post",
+      "read",
+      "send",
+      "sent"
+    ],
+    "envelope-simple": [
+      "email",
+      "letter",
+      "mail",
+      "message",
+      "post",
+      "send",
+      "sent"
+    ],
+    "envelope-simple-open": [
+      "email",
+      "letter",
+      "mail",
+      "message",
+      "post",
+      "read",
+      "send",
+      "sent"
+    ],
+    "equalizer": [
+      "audio",
+      "deezer",
+      "eq",
+      "meter",
+      "music",
+      "spectrum",
+      "volume"
+    ],
+    "equals": [
+      "=",
+      "arithmetic",
+      "calculator",
+      "equality",
+      "equivalence",
+      "equivalent",
+      "mathematics"
+    ],
+    "eraser": [
+      "deleted",
+      "editing",
+      "undo",
+      "write",
+      "writing"
+    ],
+    "escalator-down": [
+      "stairs"
+    ],
+    "escalator-up": [
+      "stairs"
+    ],
+    "exam": [
+      "examination",
+      "grade",
+      "paper",
+      "school",
+      "text"
+    ],
+    "exclamation-mark": [
+      "!",
+      "alert",
+      "caution",
+      "interjection",
+      "punctuation",
+      "symbol",
+      "warning"
+    ],
+    "exclude": [
+      "difference",
+      "intersection",
+      "venn-diagram"
+    ],
+    "exclude-square": [
+      "difference",
+      "intersection",
+      "venn-diagram"
+    ],
+    "export": [
+      "arrows",
+      "send to",
+      "share"
+    ],
+    "eye": [
+      "hidden",
+      "hide",
+      "show",
+      "view",
+      "visibility",
+      "visible"
+    ],
+    "eye-closed": [
+      "hidden",
+      "hide",
+      "invisible",
+      "private",
+      "show",
+      "view",
+      "visibility",
+      "visible"
+    ],
+    "eye-slash": [
+      "disabled",
+      "eyelashes",
+      "hidden",
+      "hide",
+      "invisible",
+      "private",
+      "show",
+      "view",
+      "visibility",
+      "visible"
+    ],
+    "eyedropper": [
+      "arts",
+      "color picker",
+      "colors",
+      "sample"
+    ],
+    "eyedropper-sample": [
+      "arts",
+      "color picker",
+      "colors"
+    ],
+    "eyeglasses": [
+      "spectacles",
+      "vision"
+    ],
+    "eyes": [
+      "glance",
+      "look"
+    ],
+    "face-mask": [
+      "cold",
+      "coronavirus",
+      "covid-19",
+      "facemask",
+      "flu",
+      "ppe"
+    ],
+    "facebook-logo": [
+      "logos",
+      "social media"
+    ],
+    "factory": [
+      "buildings",
+      "industry",
+      "locations",
+      "manufacture",
+      "places"
+    ],
+    "faders": [
+      "audio",
+      "equalizer",
+      "filters",
+      "music",
+      "preferences",
+      "settings",
+      "sliders",
+      "volume"
+    ],
+    "faders-horizontal": [
+      "audio",
+      "equalizer",
+      "filters",
+      "music",
+      "preferences",
+      "settings",
+      "sliders",
+      "volume"
+    ],
+    "fallout-shelter": [
+      "bunker",
+      "caution",
+      "contamination",
+      "danger",
+      "nuclear",
+      "quarantine",
+      "radiation",
+      "radioactive",
+      "toxic"
+    ],
+    "fan": [
+      "air conditioning",
+      "desk fan"
+    ],
+    "farm": [
+      "agriculture",
+      "farmer",
+      "farming",
+      "field"
+    ],
+    "fast-forward": [
+      "ahead",
+      "audio",
+      "music",
+      "scan",
+      "scrub",
+      "seek",
+      "skip"
+    ],
+    "fast-forward-circle": [
+      "ahead",
+      "audio",
+      "music",
+      "scan",
+      "scrub",
+      "seek",
+      "skip"
+    ],
+    "feather": [
+      "bird"
+    ],
+    "fediverse-logo": [
+      "decentralized",
+      "social media"
+    ],
+    "figma-logo": [
+      "art",
+      "drawing",
+      "illustration",
+      "interface",
+      "logos",
+      "prototype",
+      "prototyping",
+      "ui"
+    ],
+    "file": [
+      "documents",
+      "files",
+      "page",
+      "save",
+      "write"
+    ],
+    "file-archive": [
+      "compression",
+      "documents",
+      "zip"
+    ],
+    "file-arrow-down": [
+      "arrowhead",
+      "directional",
+      "documents",
+      "download",
+      "files",
+      "pointer",
+      "pointing",
+      "save",
+      "write"
+    ],
+    "file-arrow-up": [
+      "arrowhead",
+      "directional",
+      "documents",
+      "files",
+      "pointer",
+      "pointing",
+      "save",
+      "upload",
+      "write"
+    ],
+    "file-audio": [
+      "documents",
+      "music",
+      "sound"
+    ],
+    "file-c": [
+      "code",
+      "documents"
+    ],
+    "file-c-sharp": [
+      "c#",
+      "code",
+      "documents"
+    ],
+    "file-cloud": [
+      "documents",
+      "sync"
+    ],
+    "file-code": [
+      "documents"
+    ],
+    "file-cpp": [
+      "c++",
+      "code",
+      "documents"
+    ],
+    "file-css": [
+      "code",
+      "documents"
+    ],
+    "file-csv": [
+      "data",
+      "documents"
+    ],
+    "file-dashed": [
+      "browse",
+      "documents",
+      "dotted",
+      "draft",
+      "files",
+      "open"
+    ],
+    "file-doc": [
+      "documents",
+      "microsoft",
+      "word"
+    ],
+    "file-html": [
+      "code",
+      "documents"
+    ],
+    "file-image": [
+      "documents",
+      "photograph",
+      "pictures"
+    ],
+    "file-ini": [
+      "documents"
+    ],
+    "file-jpg": [
+      "documents",
+      "jpeg",
+      "photograph",
+      "pictures"
+    ],
+    "file-js": [
+      "code",
+      "documents",
+      "javascript"
+    ],
+    "file-jsx": [
+      "code",
+      "documents",
+      "javascript"
+    ],
+    "file-lock": [
+      "documents",
+      "locked",
+      "private",
+      "secure"
+    ],
+    "file-magnifying-glass": [
+      "browse",
+      "documents",
+      "files",
+      "find",
+      "locate",
+      "missing",
+      "search"
+    ],
+    "file-md": [
+      "documents",
+      "markdown",
+      "notes"
+    ],
+    "file-minus": [
+      "-",
+      "delete",
+      "documents",
+      "files",
+      "remove",
+      "write"
+    ],
+    "file-pdf": [
+      "acrobat",
+      "documents",
+      "files"
+    ],
+    "file-plus": [
+      "+",
+      "add",
+      "create",
+      "documents",
+      "files",
+      "new",
+      "save",
+      "write"
+    ],
+    "file-png": [
+      "documents",
+      "photograph",
+      "pictures"
+    ],
+    "file-ppt": [
+      "documents",
+      "microsoft",
+      "powerpoint"
+    ],
+    "file-py": [
+      "code",
+      "documents",
+      "python"
+    ],
+    "file-rs": [
+      "code",
+      "documents",
+      "rust"
+    ],
+    "file-sql": [
+      "database",
+      "documents"
+    ],
+    "file-svg": [
+      "documents",
+      "images",
+      "vector"
+    ],
+    "file-text": [
+      "documents",
+      "files",
+      "save",
+      "write"
+    ],
+    "file-ts": [
+      "code",
+      "documents",
+      "typescript"
+    ],
+    "file-tsx": [
+      "code",
+      "documents",
+      "typescript"
+    ],
+    "file-txt": [
+      "documents"
+    ],
+    "file-video": [
+      "documents",
+      "movie"
+    ],
+    "file-vue": [
+      "code",
+      "documents"
+    ],
+    "file-x": [
+      "cancelled",
+      "deleted",
+      "documents",
+      "errors",
+      "files",
+      "removed"
+    ],
+    "file-xls": [
+      "documents",
+      "excel",
+      "microsoft"
+    ],
+    "file-zip": [
+      "archive",
+      "compression",
+      "documents"
+    ],
+    "files": [
+      "documents",
+      "library",
+      "open"
+    ],
+    "film-reel": [
+      "films",
+      "movies",
+      "recording",
+      "videography"
+    ],
+    "film-script": [
+      "movie",
+      "screenplay"
+    ],
+    "film-slate": [
+      "clapper",
+      "movie"
+    ],
+    "film-strip": [
+      "analog",
+      "camera",
+      "darkroom",
+      "movie",
+      "photography"
+    ],
+    "fingerprint": [
+      "authenticated",
+      "authentication",
+      "biometrics",
+      "encrypted",
+      "encryption",
+      "locked",
+      "login",
+      "secured",
+      "security"
+    ],
+    "fingerprint-simple": [
+      "authenticated",
+      "authentication",
+      "biometrics",
+      "encrypted",
+      "encryption",
+      "locked",
+      "login",
+      "secured",
+      "security"
+    ],
+    "finn-the-human": [
+      "adventure time",
+      "cartoons",
+      "character",
+      "television",
+      "tv"
+    ],
+    "fire": [
+      "burning",
+      "flame",
+      "lighter",
+      "match"
+    ],
+    "fire-extinguisher": [
+      "caution",
+      "danger",
+      "emergency",
+      "hazard",
+      "prevention",
+      "safety"
+    ],
+    "fire-simple": [
+      "burning",
+      "flame",
+      "lighter",
+      "match"
+    ],
+    "fire-truck": [
+      "emergency",
+      "emt",
+      "firefighter",
+      "first-aid",
+      "injury",
+      "medical",
+      "medicine",
+      "safety"
+    ],
+    "first-aid": [
+      "cross",
+      "doctor",
+      "emergency",
+      "hospital",
+      "injury",
+      "medical",
+      "medicine",
+      "safety"
+    ],
+    "first-aid-kit": [
+      "bandages",
+      "doctor",
+      "emergency",
+      "injury",
+      "medical",
+      "medicine",
+      "safety"
+    ],
+    "fish": [
+      "animals",
+      "dining",
+      "food",
+      "pets",
+      "restaurants",
+      "seafood"
+    ],
+    "fish-simple": [
+      "animals",
+      "dining",
+      "food",
+      "pets",
+      "restaurants",
+      "seafood"
+    ],
+    "flag": [
+      "completed",
+      "countries",
+      "country",
+      "finished",
+      "flags"
+    ],
+    "flag-banner": [
+      "completed",
+      "countries",
+      "country",
+      "finished",
+      "flags",
+      "ribbon",
+      "swallowtail"
+    ],
+    "flag-banner-fold": [
+      "completed",
+      "countries",
+      "country",
+      "finished",
+      "flags",
+      "ribbon",
+      "swallowtail"
+    ],
+    "flag-checkered": [
+      "finish line",
+      "flags",
+      "race",
+      "racing"
+    ],
+    "flag-pennant": [
+      "flags",
+      "race",
+      "sports",
+      "team"
+    ],
+    "flame": [
+      "burning",
+      "fire",
+      "lighter",
+      "match"
+    ],
+    "flashlight": [
+      "find",
+      "locate",
+      "search",
+      "torch"
+    ],
+    "flask": [
+      "beaker",
+      "chemistry",
+      "erlenmeyer",
+      "experiment",
+      "science"
+    ],
+    "flip-horizontal": [
+      "invert",
+      "mirror",
+      "rotate"
+    ],
+    "flip-vertical": [
+      "invert",
+      "mirror",
+      "rotate"
+    ],
+    "floppy-disk": [
+      "directories",
+      "directory",
+      "diskette",
+      "documents",
+      "files",
+      "folders",
+      "save",
+      "write"
+    ],
+    "floppy-disk-back": [
+      "directories",
+      "directory",
+      "diskette",
+      "documents",
+      "files",
+      "folders",
+      "save",
+      "write"
+    ],
+    "flow-arrow": [
+      "arrowhead",
+      "flowchart"
+    ],
+    "flower": [
+      "environmental",
+      "green",
+      "plants"
+    ],
+    "flower-lotus": [
+      "environmental",
+      "green",
+      "plants",
+      "spirituality"
+    ],
+    "flower-tulip": [
+      "environmental",
+      "green",
+      "plants"
+    ],
+    "flying-saucer": [
+      "aliens",
+      "extra terrestrial",
+      "sci-fi",
+      "space",
+      "ufo"
+    ],
+    "folder": [
+      "directories",
+      "directory",
+      "files",
+      "folders"
+    ],
+    "folder-dashed": [
+      "directories",
+      "directory",
+      "dotted",
+      "files",
+      "folders",
+      "missing",
+      "temporary"
+    ],
+    "folder-lock": [
+      "directories",
+      "directory",
+      "files",
+      "folders",
+      "private",
+      "secure"
+    ],
+    "folder-minus": [
+      "-",
+      "delete",
+      "directories",
+      "directory",
+      "files",
+      "remove",
+      "write"
+    ],
+    "folder-open": [
+      "directories",
+      "directory",
+      "files",
+      "folders",
+      "load"
+    ],
+    "folder-plus": [
+      "+",
+      "add",
+      "create",
+      "directories",
+      "directory",
+      "files",
+      "new",
+      "save",
+      "write"
+    ],
+    "folder-simple": [
+      "directories",
+      "directory",
+      "files",
+      "folders"
+    ],
+    "folder-simple-dashed": [
+      "directories",
+      "directory",
+      "dotted",
+      "files",
+      "folders",
+      "missing",
+      "temporary"
+    ],
+    "folder-simple-lock": [
+      "directories",
+      "directory",
+      "files",
+      "folders",
+      "private",
+      "secure"
+    ],
+    "folder-simple-minus": [
+      "-",
+      "delete",
+      "directories",
+      "directory",
+      "files",
+      "remove",
+      "write"
+    ],
+    "folder-simple-plus": [
+      "+",
+      "add",
+      "create",
+      "directories",
+      "directory",
+      "files",
+      "new",
+      "save",
+      "write"
+    ],
+    "folder-simple-star": [
+      "directories",
+      "directory",
+      "favorite",
+      "files",
+      "folders",
+      "starred"
+    ],
+    "folder-simple-user": [
+      "directories",
+      "directory",
+      "files",
+      "folders",
+      "personal"
+    ],
+    "folder-star": [
+      "directories",
+      "directory",
+      "favorite",
+      "files",
+      "folders",
+      "starred"
+    ],
+    "folder-user": [
+      "directories",
+      "directory",
+      "files",
+      "folders",
+      "personal"
+    ],
+    "folders": [
+      "copied",
+      "copy",
+      "directories",
+      "directory",
+      "duplicated",
+      "files",
+      "folders"
+    ],
+    "football": [
+      "american football",
+      "nfl",
+      "sports"
+    ],
+    "football-helmet": [
+      "american football",
+      "nfl",
+      "sports"
+    ],
+    "footprints": [
+      "hike",
+      "hiking",
+      "path",
+      "route",
+      "trail",
+      "walk"
+    ],
+    "fork-knife": [
+      "dining",
+      "eating",
+      "food",
+      "meal",
+      "restaurants",
+      "utensils"
+    ],
+    "four-k": [
+      "resolution",
+      "uhd",
+      "video"
+    ],
+    "frame-corners": [
+      "capture",
+      "expand",
+      "fullscreen",
+      "maximized",
+      "resize",
+      "windowed"
+    ],
+    "framer-logo": [
+      "interface",
+      "logos",
+      "motion",
+      "prototype",
+      "prototyping",
+      "ui"
+    ],
+    "function": [
+      "arithmetic",
+      "f-stop",
+      "mathematics"
+    ],
+    "funnel": [
+      "filters",
+      "refine",
+      "sorting"
+    ],
+    "funnel-simple": [
+      "filters",
+      "refine",
+      "sorting"
+    ],
+    "funnel-simple-x": [
+      "filters",
+      "refine",
+      "sorting"
+    ],
+    "funnel-x": [
+      "filters",
+      "refine",
+      "sorting"
+    ],
+    "game-controller": [
+      "gaming",
+      "microsoft xbox",
+      "nintendo switch",
+      "sony playstation",
+      "video games"
+    ],
+    "garage": [
+      "automobile",
+      "buildings",
+      "transportation",
+      "vehicles"
+    ],
+    "gas-can": [
+      "fuel",
+      "gasoline",
+      "jerrycan",
+      "petrol"
+    ],
+    "gas-pump": [
+      "fuel",
+      "gas station",
+      "gasoline",
+      "petrol"
+    ],
+    "gauge": [
+      "dashboard",
+      "meter",
+      "odometer",
+      "performance",
+      "speed",
+      "speedometer"
+    ],
+    "gavel": [
+      "court",
+      "government",
+      "hammer",
+      "judge",
+      "justice",
+      "law",
+      "legal"
+    ],
+    "gear": [
+      "8",
+      "cogs",
+      "gears",
+      "machinery",
+      "mechanical",
+      "preferences",
+      "settings",
+      "setup"
+    ],
+    "gear-fine": [
+      "cogs",
+      "gears",
+      "machinery",
+      "mechanical",
+      "preferences",
+      "setup"
+    ],
+    "gear-six": [
+      "6",
+      "cogs",
+      "gears",
+      "machinery",
+      "mechanical",
+      "preferences",
+      "settings",
+      "setup"
+    ],
+    "gender-female": [
+      "feminine",
+      "venus",
+      "woman"
+    ],
+    "gender-intersex": [
+      "non-binary",
+      "transgender"
+    ],
+    "gender-male": [
+      "man",
+      "mars",
+      "masculine"
+    ],
+    "gender-neuter": [
+      "agender",
+      "asexual",
+      "non-binary"
+    ],
+    "gender-nonbinary": [
+      "intersex",
+      "non-binary"
+    ],
+    "gender-transgender": [
+      "intersex",
+      "non-binary"
+    ],
+    "ghost": [
+      "halloween",
+      "pac-man",
+      "scary",
+      "spirit"
+    ],
+    "gif": [
+      ".gif",
+      "gifs",
+      "giphy"
+    ],
+    "gift": [
+      "birthday",
+      "holiday",
+      "presents"
+    ],
+    "git-branch": [
+      "branches",
+      "github",
+      "source control",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "git-commit": [
+      "commits",
+      "github",
+      "source control",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "git-diff": [
+      "compare",
+      "difference",
+      "github",
+      "source control",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "git-fork": [
+      "github",
+      "source control",
+      "split",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "git-merge": [
+      "github",
+      "source control",
+      "split",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "git-pull-request": [
+      "github",
+      "merge request",
+      "source control",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "github-logo": [
+      "branches",
+      "octocat",
+      "source control",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "gitlab-logo": [
+      "branches",
+      "source control",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "gitlab-logo-simple": [
+      "branches",
+      "source control",
+      "vcs",
+      "version control",
+      "versioning"
+    ],
+    "globe": [
+      "circle",
+      "countries",
+      "country",
+      "earth",
+      "geography",
+      "global",
+      "i18n",
+      "internationalization",
+      "internet",
+      "languages",
+      "planet",
+      "round",
+      "world"
+    ],
+    "globe-hemisphere-east": [
+      "africa",
+      "asia",
+      "australia",
+      "circle",
+      "countries",
+      "country",
+      "earth",
+      "europe",
+      "geography",
+      "global",
+      "i18n",
+      "internationalization",
+      "languages",
+      "planet",
+      "round",
+      "world"
+    ],
+    "globe-hemisphere-west": [
+      "circle",
+      "countries",
+      "country",
+      "earth",
+      "geography",
+      "global",
+      "i18n",
+      "internationalization",
+      "languages",
+      "north america",
+      "planet",
+      "round",
+      "south america",
+      "world"
+    ],
+    "globe-simple": [
+      "circle",
+      "countries",
+      "country",
+      "earth",
+      "geography",
+      "global",
+      "i18n",
+      "internationalization",
+      "languages",
+      "planet",
+      "round",
+      "world"
+    ],
+    "globe-simple-x": [
+      "circle",
+      "countries",
+      "country",
+      "earth",
+      "geography",
+      "global",
+      "i18n",
+      "internationalization",
+      "internet",
+      "languages",
+      "planet",
+      "round",
+      "world"
+    ],
+    "globe-stand": [
+      "circle",
+      "countries",
+      "country",
+      "geography",
+      "global",
+      "i18n",
+      "internationalization",
+      "languages",
+      "planet",
+      "round",
+      "world"
+    ],
+    "globe-x": [
+      "circle",
+      "countries",
+      "country",
+      "earth",
+      "geography",
+      "global",
+      "i18n",
+      "internationalization",
+      "internet",
+      "languages",
+      "planet",
+      "round",
+      "world"
+    ],
+    "goggles": [
+      "aquatics",
+      "exercise",
+      "olympics",
+      "sports",
+      "swim",
+      "swimming"
+    ],
+    "golf": [
+      "ball",
+      "pga",
+      "sports",
+      "tee"
+    ],
+    "goodreads-logo": [
+      "books",
+      "logos",
+      "reading",
+      "social media"
+    ],
+    "google-cardboard-logo": [
+      "logos",
+      "virtual reality",
+      "vr"
+    ],
+    "google-chrome-logo": [
+      "internet",
+      "web browsers"
+    ],
+    "google-drive-logo": [
+      "backup",
+      "cloud",
+      "logos",
+      "storage"
+    ],
+    "google-logo": [
+      "android",
+      "logos",
+      "mobile",
+      "phone",
+      "search engine"
+    ],
+    "google-photos-logo": [
+      "album",
+      "photography",
+      "pictures"
+    ],
+    "google-play-logo": [
+      "android",
+      "app store",
+      "applications",
+      "apps",
+      "games",
+      "logos",
+      "mobile",
+      "phone",
+      "play store"
+    ],
+    "google-podcasts-logo": [
+      "audio"
+    ],
+    "gps": [
+      "geolocation",
+      "location",
+      "navigation"
+    ],
+    "gps-fix": [
+      "geolocation",
+      "location",
+      "navigation"
+    ],
+    "gps-slash": [
+      "disabled",
+      "geolocation",
+      "location",
+      "navigation"
+    ],
+    "gradient": [
+      "fade",
+      "ombre",
+      "opacity"
+    ],
+    "graduation-cap": [
+      "classroom",
+      "college",
+      "degree",
+      "education",
+      "graduate",
+      "hat",
+      "school",
+      "teacher",
+      "university"
+    ],
+    "grains": [
+      "agriculture",
+      "farm",
+      "farming",
+      "gluten",
+      "wheat"
+    ],
+    "grains-slash": [
+      "agriculture",
+      "farm",
+      "farming",
+      "gluten",
+      "gluten-free",
+      "wheat"
+    ],
+    "graph": [
+      "nodes",
+      "tree"
+    ],
+    "graphics-card": [
+      "circuit",
+      "computer",
+      "graphics card",
+      "microchip"
+    ],
+    "greater-than": [
+      ">",
+      "arithmetic",
+      "calculator",
+      "comparison",
+      "greater than",
+      "gt",
+      "mathematics"
+    ],
+    "greater-than-or-equal": [
+      "arithmetic",
+      "calculator",
+      "comparison",
+      "greater than or equal",
+      "gte",
+      "mathematics",
+      "≥"
+    ],
+    "grid-four": [
+      "4",
+      "applications",
+      "apps",
+      "cells",
+      "excel",
+      "spreadsheets",
+      "squares",
+      "tables",
+      "tabular",
+      "tiles"
+    ],
+    "grid-nine": [
+      "9",
+      "applications",
+      "apps",
+      "cells",
+      "excel",
+      "spreadsheets",
+      "squares",
+      "tables",
+      "tabular",
+      "tiles"
+    ],
+    "guitar": [
+      "instrument",
+      "music"
+    ],
+    "hair-dryer": [
+      "beauty",
+      "blow dryer",
+      "grooming",
+      "salon"
+    ],
+    "hamburger": [
+      "dining",
+      "fast food",
+      "food",
+      "locations",
+      "party",
+      "places",
+      "restaurants"
+    ],
+    "hammer": [
+      "carpentry",
+      "construction",
+      "tools"
+    ],
+    "hand": [
+      "backhand",
+      "cursors",
+      "emoji",
+      "pointers"
+    ],
+    "hand-arrow-down": [
+      "emoji",
+      "receive",
+      "remove",
+      "take",
+      "withdraw"
+    ],
+    "hand-arrow-up": [
+      "deposit",
+      "donation",
+      "emoji",
+      "give",
+      "insert"
+    ],
+    "hand-coins": [
+      "donation",
+      "money",
+      "paying",
+      "payment",
+      "purchase"
+    ],
+    "hand-deposit": [
+      "atm",
+      "donation",
+      "emoji",
+      "give",
+      "insert"
+    ],
+    "hand-eye": [
+      "emoji",
+      "evil eye",
+      "hamsa"
+    ],
+    "hand-fist": [
+      "blm",
+      "emoji",
+      "power",
+      "protest"
+    ],
+    "hand-grabbing": [
+      "cursors",
+      "drag",
+      "emoji",
+      "hold",
+      "pointers"
+    ],
+    "hand-heart": [
+      "care",
+      "donation",
+      "emoji"
+    ],
+    "hand-palm": [
+      "5",
+      "cursors",
+      "emoji",
+      "hamsa",
+      "palm",
+      "pointers",
+      "stop",
+      "wait"
+    ],
+    "hand-peace": [
+      "emoji",
+      "victory"
+    ],
+    "hand-pointing": [
+      "clicks",
+      "cursors",
+      "emoji",
+      "fingers",
+      "mouse",
+      "pointers"
+    ],
+    "hand-soap": [
+      "bottle",
+      "disinfectant",
+      "dispenser",
+      "lotion",
+      "pump",
+      "sanitizer"
+    ],
+    "hand-swipe-left": [
+      "cursors",
+      "gesture",
+      "pointers"
+    ],
+    "hand-swipe-right": [
+      "cursors",
+      "gesture",
+      "pointers"
+    ],
+    "hand-tap": [
+      "cursors",
+      "gesture",
+      "pointers"
+    ],
+    "hand-waving": [
+      "emoji",
+      "goodbye",
+      "hello",
+      "palm",
+      "wave"
+    ],
+    "hand-withdraw": [
+      "atm",
+      "emoji",
+      "remove",
+      "take",
+      "withdrawal"
+    ],
+    "handbag": [
+      "baggage",
+      "purses",
+      "suitcases",
+      "valises"
+    ],
+    "handbag-simple": [
+      "baggage",
+      "purses",
+      "suitcases",
+      "valises"
+    ],
+    "hands-clapping": [
+      "applause",
+      "clap",
+      "emoji"
+    ],
+    "hands-praying": [
+      "emoji",
+      "prayer",
+      "religion",
+      "thank you",
+      "thanks",
+      "worship"
+    ],
+    "handshake": [
+      "agreement",
+      "deal",
+      "emoji"
+    ],
+    "hard-drive": [
+      "archival",
+      "archived",
+      "archiving",
+      "databases",
+      "hard disk",
+      "hdd",
+      "saved",
+      "saving",
+      "servers",
+      "storage"
+    ],
+    "hard-drives": [
+      "archival",
+      "archived",
+      "archiving",
+      "databases",
+      "hard disk",
+      "hdd",
+      "saved",
+      "saving",
+      "servers",
+      "storage"
+    ],
+    "hard-hat": [
+      "construction",
+      "helmet",
+      "industry",
+      "ppe",
+      "safety"
+    ],
+    "hash": [
+      "hashtag",
+      "number sign",
+      "octothorpe",
+      "pound sign",
+      "symbol",
+      "tic-tac-toe"
+    ],
+    "hash-straight": [
+      "hashtag",
+      "number sign",
+      "octothorpe",
+      "pound sign",
+      "symbol",
+      "tic-tac-toe"
+    ],
+    "head-circuit": [
+      "ai",
+      "artificial intelligence",
+      "automaton"
+    ],
+    "headlights": [
+      "brights",
+      "high beams"
+    ],
+    "headphones": [
+      "audio",
+      "listening",
+      "music"
+    ],
+    "headset": [
+      "audio",
+      "call-center",
+      "customer-service",
+      "gaming",
+      "headphones",
+      "listening",
+      "microphone",
+      "music",
+      "support",
+      "voice chat"
+    ],
+    "heart": [
+      "cards",
+      "casino",
+      "emoji",
+      "favorited",
+      "favorites",
+      "gambling",
+      "gaming",
+      "healthy",
+      "like",
+      "love",
+      "suits",
+      "wellness"
+    ],
+    "heart-break": [
+      "crack",
+      "divorce",
+      "emoji",
+      "hate",
+      "love",
+      "split"
+    ],
+    "heart-half": [
+      "favorited",
+      "favorites",
+      "healthy",
+      "like",
+      "love",
+      "wellness"
+    ],
+    "heart-straight": [
+      "cards",
+      "casino",
+      "emoji",
+      "favorited",
+      "favorites",
+      "gambling",
+      "gaming",
+      "healthy",
+      "like",
+      "love",
+      "suits",
+      "wellness"
+    ],
+    "heart-straight-break": [
+      "crack",
+      "divorce",
+      "emoji",
+      "hate",
+      "love",
+      "split"
+    ],
+    "heartbeat": [
+      "ecg",
+      "ekg",
+      "healthy",
+      "monitor",
+      "vitals",
+      "wellness"
+    ],
+    "hexagon": [
+      "6",
+      "polygons",
+      "shapes"
+    ],
+    "high-definition": [
+      "hd",
+      "resolution",
+      "video"
+    ],
+    "high-heel": [
+      "clothes",
+      "clothing",
+      "pumps",
+      "shoes"
+    ],
+    "highlighter": [
+      "editing",
+      "marker",
+      "write",
+      "writing"
+    ],
+    "highlighter-circle": [
+      "drawing",
+      "editing",
+      "write",
+      "writing"
+    ],
+    "hockey": [
+      "nhl",
+      "puck",
+      "sports",
+      "stick"
+    ],
+    "hoodie": [
+      "clothes",
+      "clothing",
+      "sweatshirt"
+    ],
+    "horse": [
+      "animals",
+      "chess",
+      "equestrian",
+      "knight",
+      "sports"
+    ],
+    "hospital": [
+      "buildings",
+      "doctor",
+      "emergency",
+      "locations",
+      "medical",
+      "medicine",
+      "places"
+    ],
+    "hourglass": [
+      "alarms",
+      "clock",
+      "events",
+      "progress",
+      "schedule",
+      "timer",
+      "times",
+      "waiting"
+    ],
+    "hourglass-high": [
+      "alarms",
+      "clock",
+      "events",
+      "progress",
+      "schedule",
+      "timer",
+      "times",
+      "waiting"
+    ],
+    "hourglass-low": [
+      "alarms",
+      "clock",
+      "events",
+      "progress",
+      "schedule",
+      "timer",
+      "times",
+      "waiting"
+    ],
+    "hourglass-medium": [
+      "alarms",
+      "clock",
+      "events",
+      "progress",
+      "schedule",
+      "timer",
+      "times",
+      "waiting"
+    ],
+    "hourglass-simple": [
+      "alarms",
+      "clock",
+      "events",
+      "progress",
+      "schedule",
+      "timer",
+      "times",
+      "waiting"
+    ],
+    "hourglass-simple-high": [
+      "alarms",
+      "clock",
+      "events",
+      "progress",
+      "schedule",
+      "timer",
+      "times",
+      "waiting"
+    ],
+    "hourglass-simple-low": [
+      "alarms",
+      "clock",
+      "events",
+      "progress",
+      "schedule",
+      "timer",
+      "times",
+      "waiting"
+    ],
+    "hourglass-simple-medium": [
+      "alarms",
+      "clock",
+      "events",
+      "progress",
+      "schedule",
+      "timer",
+      "times",
+      "waiting"
+    ],
+    "house": [
+      "buildings",
+      "homes",
+      "locations",
+      "places"
+    ],
+    "house-line": [
+      "buildings",
+      "homes",
+      "locations",
+      "places"
+    ],
+    "house-simple": [
+      "buildings",
+      "homes",
+      "locations",
+      "places"
+    ],
+    "hurricane": [
+      "cyclone",
+      "disaster",
+      "meteorology",
+      "storm",
+      "wind"
+    ],
+    "ice-cream": [
+      "cone",
+      "dessert",
+      "food"
+    ],
+    "identification-badge": [
+      "credentials",
+      "license",
+      "nametag",
+      "user",
+      "verification"
+    ],
+    "identification-card": [
+      "badge",
+      "credentials",
+      "license",
+      "nametag",
+      "user",
+      "verification"
+    ],
+    "image": [
+      "gallery",
+      "landscape",
+      "photographs",
+      "photography",
+      "pictures",
+      "wallpapers"
+    ],
+    "image-broken": [
+      "404",
+      "error",
+      "gallery",
+      "landscape",
+      "missing",
+      "photographs",
+      "photography",
+      "pictures",
+      "wallpapers"
+    ],
+    "image-square": [
+      "gallery",
+      "landscape",
+      "photographs",
+      "photography",
+      "pictures",
+      "wallpapers"
+    ],
+    "images": [
+      "album",
+      "gallery",
+      "landscape",
+      "photographs",
+      "photography",
+      "pictures",
+      "wallpapers"
+    ],
+    "images-square": [
+      "album",
+      "gallery",
+      "landscape",
+      "photographs",
+      "photography",
+      "pictures",
+      "wallpapers"
+    ],
+    "infinity": [
+      "arithmetic",
+      "calculator",
+      "figure-eight",
+      "infinite",
+      "lemniscate",
+      "mathematics",
+      "∞"
+    ],
+    "info": [
+      "help",
+      "information",
+      "support"
+    ],
+    "instagram-logo": [
+      "camera",
+      "logos",
+      "photography",
+      "social media"
+    ],
+    "intersect": [
+      "combine",
+      "intersecting",
+      "intersection",
+      "join",
+      "merge",
+      "round",
+      "union"
+    ],
+    "intersect-square": [
+      "intersection",
+      "join",
+      "venn-diagram"
+    ],
+    "intersect-three": [
+      "gender",
+      "intersection",
+      "join",
+      "pronouns",
+      "venn-diagram"
+    ],
+    "intersection": [
+      "arithmetic",
+      "calculator",
+      "intersection",
+      "mathematics",
+      "member",
+      "set",
+      "∩"
+    ],
+    "invoice": [
+      "bill",
+      "expense",
+      "receipt"
+    ],
+    "island": [
+      "beach",
+      "geography",
+      "locations",
+      "ocean",
+      "palm",
+      "places",
+      "trip",
+      "tropical",
+      "vacation"
+    ],
+    "jar": [
+      "canning",
+      "condiments",
+      "food",
+      "kitchen",
+      "mason jar",
+      "pantry",
+      "preserves"
+    ],
+    "jar-label": [
+      "canning",
+      "condiments",
+      "food",
+      "kitchen",
+      "mason jar",
+      "pantry",
+      "preserves"
+    ],
+    "jeep": [
+      "automobile",
+      "cars",
+      "off-road",
+      "suv",
+      "transit",
+      "transportation",
+      "traveling",
+      "trucks",
+      "vehicles",
+      "wrangler"
+    ],
+    "joystick": [
+      "arcade game",
+      "atari",
+      "game controller",
+      "gaming",
+      "video games"
+    ],
+    "kanban": [
+      "agile",
+      "lean",
+      "process",
+      "project management",
+      "scheduling",
+      "tasks"
+    ],
+    "key": [
+      "authenticated",
+      "authentication",
+      "encrypted",
+      "encryption",
+      "locked",
+      "login",
+      "padlock",
+      "secured",
+      "security"
+    ],
+    "key-return": [
+      "enter",
+      "keyboard"
+    ],
+    "keyboard": [
+      "input",
+      "keys",
+      "type",
+      "typing"
+    ],
+    "keyhole": [
+      "authenticated",
+      "authentication",
+      "encrypted",
+      "encryption",
+      "lock",
+      "locked",
+      "login",
+      "privacy",
+      "private",
+      "secured",
+      "security"
+    ],
+    "knife": [
+      "dining",
+      "eating",
+      "food",
+      "meal",
+      "restaurants",
+      "tools",
+      "utensils"
+    ],
+    "ladder": [
+      "climbing",
+      "stairs",
+      "steps"
+    ],
+    "ladder-simple": [
+      "climbing",
+      "stairs",
+      "steps"
+    ],
+    "lamp": [
+      "appliances",
+      "furniture",
+      "light"
+    ],
+    "lamp-pendant": [
+      "appliances",
+      "furniture",
+      "light"
+    ],
+    "laptop": [
+      "computer",
+      "macbook",
+      "notebook",
+      "pc"
+    ],
+    "lasso": [
+      "cowboy",
+      "loop",
+      "rope",
+      "select",
+      "selection"
+    ],
+    "lastfm-logo": [
+      "music",
+      "scrobble",
+      "social media"
+    ],
+    "layout": [
+      "interface",
+      "sidebar",
+      "ui",
+      "wireframe"
+    ],
+    "leaf": [
+      "branches",
+      "environmental",
+      "green",
+      "leaves",
+      "nodes",
+      "plants",
+      "trees"
+    ],
+    "lectern": [
+      "keynote",
+      "lecture",
+      "podium",
+      "presentation",
+      "pulpit",
+      "speech",
+      "stand"
+    ],
+    "lego": [
+      "blocks",
+      "bricks",
+      "toys"
+    ],
+    "lego-smiley": [
+      "blocks",
+      "bricks",
+      "emoji",
+      "face",
+      "toys"
+    ],
+    "less-than": [
+      "<",
+      "arithmetic",
+      "calculator",
+      "comparison",
+      "less than",
+      "lt",
+      "mathematics"
+    ],
+    "less-than-or-equal": [
+      "arithmetic",
+      "calculator",
+      "comparison",
+      "less than or equal",
+      "lte",
+      "mathematics",
+      "≤"
+    ],
+    "letter-circle-h": [
+      "character",
+      "glyph",
+      "hospital",
+      "letter"
+    ],
+    "letter-circle-p": [
+      "character",
+      "glyph",
+      "letter",
+      "parking lot",
+      "valet",
+      "vehicles"
+    ],
+    "letter-circle-v": [
+      "character",
+      "glyph",
+      "letter",
+      "vegan"
+    ],
+    "lifebuoy": [
+      "boats",
+      "help",
+      "lifebelt",
+      "lifesaver",
+      "nautical",
+      "safety",
+      "ships",
+      "support"
+    ],
+    "lightbulb": [
+      "bulbs",
+      "energy",
+      "flashlight",
+      "idea",
+      "led",
+      "lighting"
+    ],
+    "lightbulb-filament": [
+      "bulbs",
+      "energy",
+      "flashlight",
+      "idea",
+      "led",
+      "lighting"
+    ],
+    "lighthouse": [
+      "boats",
+      "buildings",
+      "nautical",
+      "navigation",
+      "safety",
+      "ships"
+    ],
+    "lightning": [
+      "charged",
+      "charger",
+      "charging",
+      "electricity",
+      "flash",
+      "meteorology",
+      "power",
+      "stormy",
+      "thunderbolt",
+      "thunderstorm"
+    ],
+    "lightning-a": [
+      "auto",
+      "flash"
+    ],
+    "lightning-slash": [
+      "charged",
+      "charger",
+      "charging",
+      "disabled",
+      "electricity",
+      "flash",
+      "power",
+      "thunderbolt"
+    ],
+    "line-segment": [
+      "drawing",
+      "path",
+      "pen",
+      "shapes",
+      "vector"
+    ],
+    "line-segments": [
+      "drawing",
+      "path",
+      "pen",
+      "shapes",
+      "vector"
+    ],
+    "line-vertical": [
+      "bar",
+      "divider. symbol",
+      "pipe",
+      "|"
+    ],
+    "link": [
+      "anchor",
+      "chained",
+      "chains",
+      "hyperlink",
+      "hypertext"
+    ],
+    "link-break": [
+      "anchor",
+      "broken",
+      "chained",
+      "chains",
+      "errors",
+      "hyperlink",
+      "hypertext"
+    ],
+    "link-simple": [
+      "anchor",
+      "chained",
+      "chains",
+      "hyperlink",
+      "hypertext"
+    ],
+    "link-simple-break": [
+      "anchor",
+      "broken",
+      "chained",
+      "chains",
+      "errors",
+      "hyperlink",
+      "hypertext"
+    ],
+    "link-simple-horizontal": [
+      "anchor",
+      "chained",
+      "chains",
+      "hyperlink",
+      "hypertext"
+    ],
+    "link-simple-horizontal-break": [
+      "anchor",
+      "broken",
+      "chained",
+      "chains",
+      "errors",
+      "hyperlink",
+      "hypertext"
+    ],
+    "linkedin-logo": [
+      "employment",
+      "jobs",
+      "logos",
+      "social media"
+    ],
+    "linktree-logo": [
+      "links",
+      "social media"
+    ],
+    "linux-logo": [
+      "animals",
+      "computer",
+      "penguin"
+    ],
+    "list": [
+      "3",
+      "checklist",
+      "hamburger menu",
+      "lines",
+      "ol",
+      "ordered list",
+      "overflow menu",
+      "sidebar",
+      "ul",
+      "unordered list"
+    ],
+    "list-bullets": [
+      "bulleted list",
+      "checklist",
+      "ul",
+      "unordered list"
+    ],
+    "list-checks": [
+      "checklist",
+      "todo"
+    ],
+    "list-dashes": [
+      "checklist",
+      "dashed list",
+      "ul",
+      "unordered list"
+    ],
+    "list-heart": [
+      "favorites",
+      "liked",
+      "wishlist"
+    ],
+    "list-magnifying-glass": [
+      "find",
+      "inspect",
+      "locate",
+      "query",
+      "search"
+    ],
+    "list-numbers": [
+      "checklist",
+      "numbered list",
+      "ol",
+      "ordered list"
+    ],
+    "list-plus": [
+      "+",
+      "add",
+      "checklist",
+      "ol",
+      "ordered list",
+      "ul",
+      "unordered list"
+    ],
+    "list-star": [
+      "favorites",
+      "liked",
+      "wishlist"
+    ],
+    "lock": [
+      "authenticated",
+      "authentication",
+      "encrypted",
+      "encryption",
+      "locked",
+      "login",
+      "padlock",
+      "privacy",
+      "private",
+      "secured",
+      "security"
+    ],
+    "lock-key": [
+      "authenticated",
+      "authentication",
+      "encrypted",
+      "encryption",
+      "locked",
+      "login",
+      "padlock",
+      "privacy",
+      "private",
+      "secured",
+      "security"
+    ],
+    "lock-key-open": [
+      "authentication",
+      "encryption",
+      "login",
+      "padlock",
+      "privacy",
+      "security",
+      "unauthenticated",
+      "unencrypted",
+      "unlocked",
+      "unsecured"
+    ],
+    "lock-laminated": [
+      "authenticated",
+      "authentication",
+      "encrypted",
+      "encryption",
+      "locked",
+      "login",
+      "padlock",
+      "privacy",
+      "private",
+      "secured",
+      "security"
+    ],
+    "lock-laminated-open": [
+      "authentication",
+      "encryption",
+      "login",
+      "padlock",
+      "privacy",
+      "private",
+      "security",
+      "unauthenticated",
+      "unencrypted",
+      "unlocked",
+      "unsecured"
+    ],
+    "lock-open": [
+      "authentication",
+      "encryption",
+      "login",
+      "padlock",
+      "privacy",
+      "security",
+      "unauthenticated",
+      "unencrypted",
+      "unlocked",
+      "unsecured"
+    ],
+    "lock-simple": [
+      "authenticated",
+      "authentication",
+      "encrypted",
+      "encryption",
+      "locked",
+      "login",
+      "padlock",
+      "privacy",
+      "private",
+      "secured",
+      "security"
+    ],
+    "lock-simple-open": [
+      "authentication",
+      "encryption",
+      "login",
+      "padlock",
+      "privacy",
+      "private",
+      "security",
+      "unauthenticated",
+      "unencrypted",
+      "unlocked",
+      "unsecured"
+    ],
+    "lockers": [
+      "gym",
+      "locker room",
+      "storage"
+    ],
+    "log": [
+      "branch",
+      "stick",
+      "stump",
+      "tree"
+    ],
+    "magic-wand": [
+      "games",
+      "selection",
+      "wizard"
+    ],
+    "magnet": [
+      "magnetism",
+      "physics",
+      "science"
+    ],
+    "magnet-straight": [
+      "magnetism",
+      "physics",
+      "science"
+    ],
+    "magnifying-glass": [
+      "find",
+      "inspect",
+      "locate",
+      "query",
+      "search"
+    ],
+    "magnifying-glass-minus": [
+      "-",
+      "find",
+      "inspect",
+      "locate",
+      "query",
+      "search",
+      "zoom out"
+    ],
+    "magnifying-glass-plus": [
+      "+",
+      "find",
+      "inspect",
+      "locate",
+      "query",
+      "search",
+      "zoom in"
+    ],
+    "mailbox": [
+      "email",
+      "letters",
+      "messaging",
+      "post"
+    ],
+    "map-pin": [
+      "locations",
+      "maps",
+      "markers",
+      "pins",
+      "places",
+      "poi",
+      "point of interest"
+    ],
+    "map-pin-area": [
+      "locations",
+      "maps",
+      "markers",
+      "pins",
+      "places",
+      "poi",
+      "point of interest"
+    ],
+    "map-pin-line": [
+      "locations",
+      "maps",
+      "markers",
+      "pins",
+      "places",
+      "poi",
+      "point of interest"
+    ],
+    "map-pin-plus": [
+      "add",
+      "locations",
+      "maps",
+      "markers",
+      "pins",
+      "places",
+      "point of interest"
+    ],
+    "map-pin-simple": [
+      "locations",
+      "maps",
+      "markers",
+      "pins",
+      "places",
+      "poi",
+      "point of interest"
+    ],
+    "map-pin-simple-area": [
+      "locations",
+      "maps",
+      "markers",
+      "pins",
+      "places",
+      "poi",
+      "point of interest"
+    ],
+    "map-pin-simple-line": [
+      "locations",
+      "maps",
+      "markers",
+      "pins",
+      "places",
+      "poi",
+      "point of interest"
+    ],
+    "map-trifold": [
+      "cartography",
+      "geography",
+      "locations",
+      "maps",
+      "places"
+    ],
+    "markdown-logo": [
+      ".md",
+      "editor",
+      "markup"
+    ],
+    "marker-circle": [
+      "drawing",
+      "editing",
+      "write",
+      "writing"
+    ],
+    "martini": [
+      "bars",
+      "beverages",
+      "cocktails",
+      "dining",
+      "drinks",
+      "food",
+      "glass",
+      "locations",
+      "places",
+      "restaurants"
+    ],
+    "mask-happy": [
+      "costume",
+      "smile",
+      "smiling",
+      "thalia",
+      "theater"
+    ],
+    "mask-sad": [
+      "costume",
+      "cry",
+      "crying",
+      "melpomene",
+      "theater"
+    ],
+    "mastodon-logo": [
+      "decentralized",
+      "fediverse",
+      "social media"
+    ],
+    "math-operations": [
+      "+",
+      "-",
+      "=",
+      "addition",
+      "arithmetic",
+      "calculator",
+      "difference",
+      "divide",
+      "dividend",
+      "division",
+      "divisor",
+      "equality",
+      "equals",
+      "mathematics",
+      "multiplication",
+      "multiply",
+      "product",
+      "quotient",
+      "subtraction",
+      "sum",
+      "±",
+      "×",
+      "÷"
+    ],
+    "matrix-logo": [
+      "brands",
+      "logos",
+      "matrix protocol"
+    ],
+    "medal": [
+      "awards",
+      "ribbons",
+      "rosette",
+      "victory",
+      "winning"
+    ],
+    "medal-military": [
+      "awards",
+      "military",
+      "ribbons",
+      "victory",
+      "winning"
+    ],
+    "medium-logo": [
+      "logos",
+      "news",
+      "reading",
+      "social media",
+      "writing"
+    ],
+    "megaphone": [
+      "announcements",
+      "broadcast",
+      "bullhorn",
+      "loudspeaker"
+    ],
+    "megaphone-simple": [
+      "announcements",
+      "broadcast",
+      "bullhorn",
+      "loudspeaker"
+    ],
+    "member-of": [
+      "arithmetic",
+      "calculator",
+      "is element of",
+      "mathematics",
+      "member",
+      "set",
+      "∈"
+    ],
+    "memory": [
+      "circuit",
+      "computer",
+      "electronics",
+      "microchip",
+      "ram"
+    ],
+    "messenger-logo": [
+      "facebook",
+      "logos",
+      "social media"
+    ],
+    "meta-logo": [
+      "facebook",
+      "logos",
+      "social media"
+    ],
+    "meteor": [
+      "asteroid",
+      "astronomy",
+      "fireball"
+    ],
+    "metronome": [
+      "beat",
+      "bpm",
+      "music",
+      "tempo"
+    ],
+    "microphone": [
+      "audio",
+      "music",
+      "podcast",
+      "recording",
+      "sound",
+      "studio"
+    ],
+    "microphone-slash": [
+      "audio",
+      "disabled",
+      "music",
+      "muted",
+      "podcast",
+      "recording",
+      "sound",
+      "studio"
+    ],
+    "microphone-stage": [
+      "audio",
+      "concert",
+      "music",
+      "performance",
+      "recording",
+      "sound"
+    ],
+    "microscope": [
+      "biology",
+      "experiment",
+      "magnify",
+      "science"
+    ],
+    "microsoft-excel-logo": [
+      "spreadsheets",
+      "tables",
+      "tabular"
+    ],
+    "microsoft-outlook-logo": [
+      "email",
+      "logos"
+    ],
+    "microsoft-powerpoint-logo": [
+      "presentation",
+      "slides",
+      "slideshow"
+    ],
+    "microsoft-teams-logo": [
+      "chat",
+      "video conference"
+    ],
+    "microsoft-word-logo": [
+      "doc",
+      "documents",
+      "docx",
+      "word processor"
+    ],
+    "minus": [
+      "-",
+      "arithmetic",
+      "calculator",
+      "difference",
+      "divider",
+      "horizontal",
+      "line",
+      "mathematics",
+      "subtraction"
+    ],
+    "minus-circle": [
+      "-",
+      "arithmetic",
+      "calculator",
+      "difference",
+      "mathematics",
+      "round",
+      "subtraction"
+    ],
+    "minus-square": [
+      "-",
+      "arithmetic",
+      "calculator",
+      "difference",
+      "mathematics",
+      "subtraction"
+    ],
+    "money": [
+      "cash",
+      "dollars",
+      "paper bills",
+      "paying",
+      "payment",
+      "purchase"
+    ],
+    "money-wavy": [
+      "cash",
+      "dollars",
+      "paper bills",
+      "paying",
+      "payment",
+      "purchase"
+    ],
+    "monitor": [
+      "displays",
+      "screen",
+      "television",
+      "tv"
+    ],
+    "monitor-arrow-up": [
+      "movie",
+      "screen",
+      "screencast",
+      "screenshare",
+      "upload",
+      "video"
+    ],
+    "monitor-play": [
+      "displays",
+      "movie",
+      "screen",
+      "screencast",
+      "television",
+      "tv",
+      "video"
+    ],
+    "moon": [
+      "astronomy",
+      "clear",
+      "dark mode",
+      "evening",
+      "night",
+      "night mode",
+      "sleep",
+      "snooze",
+      "stargazing"
+    ],
+    "moon-stars": [
+      "astronomy",
+      "clear",
+      "constellation",
+      "dark mode",
+      "evening",
+      "night",
+      "night mode",
+      "sleep",
+      "snooze",
+      "stargazing"
+    ],
+    "moped": [
+      "scooter",
+      "transportation",
+      "travel",
+      "vehicles",
+      "vespa"
+    ],
+    "moped-front": [
+      "scooter",
+      "transportation",
+      "travel",
+      "vehicles",
+      "vespa"
+    ],
+    "mosque": [
+      "islam",
+      "muslim",
+      "religion",
+      "worship"
+    ],
+    "motorcycle": [
+      "motorbike",
+      "transportation",
+      "travel",
+      "vehicles"
+    ],
+    "mountains": [
+      "adventure",
+      "geology",
+      "hills",
+      "outdoors",
+      "terrain"
+    ],
+    "mouse": [
+      "clicks",
+      "input"
+    ],
+    "mouse-left-click": [
+      "clicks",
+      "input"
+    ],
+    "mouse-middle-click": [
+      "clicks",
+      "input"
+    ],
+    "mouse-right-click": [
+      "clicks",
+      "input"
+    ],
+    "mouse-scroll": [
+      "clicks",
+      "input"
+    ],
+    "mouse-simple": [
+      "clicks",
+      "input"
+    ],
+    "music-note": [
+      "albums",
+      "audio",
+      "playlist",
+      "songs"
+    ],
+    "music-note-simple": [
+      "albums",
+      "audio",
+      "playlist",
+      "songs"
+    ],
+    "music-notes": [
+      "albums",
+      "audio",
+      "playlist",
+      "songs"
+    ],
+    "music-notes-minus": [
+      "albums",
+      "audio",
+      "playlist",
+      "remove",
+      "songs",
+      "subtract"
+    ],
+    "music-notes-plus": [
+      "add",
+      "albums",
+      "audio",
+      "playlist",
+      "songs"
+    ],
+    "music-notes-simple": [
+      "albums",
+      "audio",
+      "playlist",
+      "songs"
+    ],
+    "navigation-arrow": [
+      "compass",
+      "directions",
+      "gps",
+      "location"
+    ],
+    "needle": [
+      "awl",
+      "sewing",
+      "tailor",
+      "thread"
+    ],
+    "network": [
+      "ethernet",
+      "internet",
+      "lan"
+    ],
+    "network-slash": [
+      "error",
+      "ethernet",
+      "internet",
+      "lan"
+    ],
+    "network-x": [
+      "disabled",
+      "ethernet",
+      "internet",
+      "lan"
+    ],
+    "newspaper": [
+      "journals",
+      "periodicals",
+      "reading",
+      "writing"
+    ],
+    "newspaper-clipping": [
+      "journals",
+      "periodicals",
+      "reading",
+      "writing"
+    ],
+    "not-equals": [
+      "arithmetic",
+      "calculator",
+      "equality",
+      "equivalence",
+      "equivalent",
+      "mathematics",
+      "≠"
+    ],
+    "not-member-of": [
+      "arithmetic",
+      "calculator",
+      "is not element of",
+      "mathematics",
+      "member",
+      "set",
+      "∉"
+    ],
+    "not-subset-of": [
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "member",
+      "not subset of",
+      "set",
+      "⊄"
+    ],
+    "not-superset-of": [
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "member",
+      "not superset of",
+      "set",
+      "⊉"
+    ],
+    "notches": [
+      "drag handle",
+      "knurling",
+      "resize",
+      "textarea"
+    ],
+    "note": [
+      "memorandum",
+      "note-taking",
+      "notes",
+      "post-it",
+      "reminders"
+    ],
+    "note-blank": [
+      "memorandum",
+      "note-taking",
+      "notes",
+      "post-it",
+      "reminders"
+    ],
+    "note-pencil": [
+      "memorandum",
+      "note-taking",
+      "notes",
+      "post-it",
+      "reminders"
+    ],
+    "notebook": [
+      "diary",
+      "journal",
+      "logbook",
+      "logs",
+      "memorandum",
+      "note-taking",
+      "notes"
+    ],
+    "notepad": [
+      "diary",
+      "journal",
+      "logbook",
+      "logs",
+      "memorandum",
+      "note-taking",
+      "notes"
+    ],
+    "notification": [
+      "badge",
+      "pip"
+    ],
+    "notion-logo": [
+      "documentation",
+      "logos",
+      "productivity",
+      "wiki"
+    ],
+    "nuclear-plant": [
+      "electricity",
+      "energy",
+      "power",
+      "renewable"
+    ],
+    "number-circle-eight": [
+      "8",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-five": [
+      "5",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-four": [
+      "4",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-nine": [
+      "9",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-one": [
+      "1",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-seven": [
+      "7",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-six": [
+      "6",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-three": [
+      "3",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-two": [
+      "2",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-circle-zero": [
+      "0",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals",
+      "round"
+    ],
+    "number-eight": [
+      "8",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-five": [
+      "5",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-four": [
+      "4",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-nine": [
+      "9",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-one": [
+      "1",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-seven": [
+      "7",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-six": [
+      "6",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-eight": [
+      "8",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-five": [
+      "5",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-four": [
+      "4",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-nine": [
+      "9",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-one": [
+      "1",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-seven": [
+      "7",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-six": [
+      "6",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-three": [
+      "3",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-two": [
+      "2",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-square-zero": [
+      "0",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-three": [
+      "3",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-two": [
+      "2",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "number-zero": [
+      "0",
+      "arithmetic",
+      "calculator",
+      "digits",
+      "mathematics",
+      "numbers",
+      "numerals"
+    ],
+    "numpad": [
+      "call-center",
+      "dialer",
+      "dialpad",
+      "landline",
+      "passcode",
+      "password",
+      "telephone"
+    ],
+    "nut": [
+      "bolts",
+      "hexagon",
+      "machinery",
+      "screws",
+      "tools"
+    ],
+    "ny-times-logo": [
+      "logos",
+      "new york times",
+      "news",
+      "newspaper",
+      "nyt",
+      "reading",
+      "writing"
+    ],
+    "octagon": [
+      "8",
+      "polygons",
+      "shapes"
+    ],
+    "office-chair": [
+      "furniture",
+      "seat"
+    ],
+    "onigiri": [
+      "food",
+      "japanese",
+      "restaurant",
+      "rice ball"
+    ],
+    "open-ai-logo": [
+      "ai",
+      "artificial intelligence",
+      "chatgpt",
+      "llm",
+      "logos"
+    ],
+    "option": [
+      "keyboard",
+      "modifier",
+      "shortcut"
+    ],
+    "orange": [
+      "citrus",
+      "food",
+      "fruit",
+      "groceries",
+      "juice",
+      "market"
+    ],
+    "orange-slice": [
+      "citrus",
+      "food",
+      "fruit",
+      "groceries",
+      "juice",
+      "market"
+    ],
+    "oven": [
+      "cooking",
+      "cuisine",
+      "food",
+      "kitchen",
+      "stove",
+      "stovetop"
+    ],
+    "package": [
+      "boxes",
+      "bundles",
+      "delivery",
+      "libraries",
+      "library",
+      "mail",
+      "packages",
+      "postal service",
+      "shipping"
+    ],
+    "paint-brush": [
+      "arts",
+      "color picker",
+      "colors"
+    ],
+    "paint-brush-broad": [
+      "arts",
+      "color picker",
+      "colors",
+      "fill"
+    ],
+    "paint-brush-household": [
+      "arts",
+      "color picker",
+      "colors"
+    ],
+    "paint-bucket": [
+      "arts",
+      "color picker",
+      "colors",
+      "fill",
+      "paintbucket"
+    ],
+    "paint-roller": [
+      "arts",
+      "color picker",
+      "colors",
+      "fill",
+      "theme"
+    ],
+    "palette": [
+      "arts",
+      "color picker",
+      "colors",
+      "paint"
+    ],
+    "panorama": [
+      "360",
+      "image",
+      "landscape",
+      "photography",
+      "picture"
+    ],
+    "pants": [
+      "clothes",
+      "clothing",
+      "jeans"
+    ],
+    "paper-plane": [
+      "email",
+      "games",
+      "mail",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "toys"
+    ],
+    "paper-plane-right": [
+      "email",
+      "games",
+      "mail",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "toys"
+    ],
+    "paper-plane-tilt": [
+      "email",
+      "games",
+      "mail",
+      "messages",
+      "messaging",
+      "send",
+      "sent",
+      "toys"
+    ],
+    "paperclip": [
+      "attachments",
+      "email",
+      "mail",
+      "office"
+    ],
+    "paperclip-horizontal": [
+      "attachments",
+      "email",
+      "mail",
+      "office"
+    ],
+    "parachute": [
+      "safety",
+      "skydiving"
+    ],
+    "paragraph": [
+      "pilcrow"
+    ],
+    "parallelogram": [
+      "bandcamp",
+      "logos",
+      "shapes"
+    ],
+    "park": [
+      "bench",
+      "outdoors"
+    ],
+    "password": [
+      "authenticated",
+      "authentication",
+      "encrypted",
+      "encryption",
+      "locked",
+      "login",
+      "secured",
+      "security"
+    ],
+    "path": [
+      "destination",
+      "gps",
+      "navigation",
+      "route",
+      "trail",
+      "transit",
+      "travel",
+      "vector"
+    ],
+    "patreon-logo": [
+      "crowdfunding",
+      "logos"
+    ],
+    "pause": [
+      "audio",
+      "music",
+      "resume",
+      "start",
+      "stop"
+    ],
+    "pause-circle": [
+      "audio",
+      "music",
+      "resume",
+      "round",
+      "start",
+      "stop"
+    ],
+    "paw-print": [
+      "animals",
+      "cat",
+      "dog",
+      "pet shop",
+      "pet store",
+      "pets",
+      "veterinarian"
+    ],
+    "paypal-logo": [
+      "logos",
+      "paying",
+      "payments",
+      "purchase"
+    ],
+    "peace": [
+      "hippies",
+      "love",
+      "peace sign",
+      "symbols"
+    ],
+    "pen": [
+      "editing",
+      "ink",
+      "sign",
+      "signature",
+      "write",
+      "writing"
+    ],
+    "pen-nib": [
+      "editing",
+      "fountain pen",
+      "illustrator",
+      "ink",
+      "sign",
+      "signature",
+      "write",
+      "writing"
+    ],
+    "pen-nib-straight": [
+      "editing",
+      "fountain pen",
+      "illustrator",
+      "ink",
+      "sign",
+      "signature",
+      "write",
+      "writing"
+    ],
+    "pencil": [
+      "editing",
+      "sign",
+      "signature",
+      "write",
+      "writing"
+    ],
+    "pencil-circle": [
+      "editing",
+      "sign",
+      "signature",
+      "write",
+      "writing"
+    ],
+    "pencil-line": [
+      "editing",
+      "sign",
+      "signature",
+      "write",
+      "writing"
+    ],
+    "pencil-ruler": [
+      "construction",
+      "drafting",
+      "drawing",
+      "tools"
+    ],
+    "pencil-simple": [
+      "editing",
+      "sign",
+      "signature",
+      "write",
+      "writing"
+    ],
+    "pencil-simple-line": [
+      "editing",
+      "sign",
+      "signature",
+      "write",
+      "writing"
+    ],
+    "pencil-simple-slash": [
+      "editing",
+      "read-only",
+      "write",
+      "writing"
+    ],
+    "pencil-slash": [
+      "editing",
+      "read-only",
+      "write",
+      "writing"
+    ],
+    "pentagon": [
+      "5",
+      "polygons",
+      "shapes"
+    ],
+    "pentagram": [
+      "evil",
+      "magic",
+      "religion",
+      "satan",
+      "satanism",
+      "spirituality",
+      "star",
+      "wicca"
+    ],
+    "pepper": [
+      "chile",
+      "food",
+      "spicy",
+      "vegetable"
+    ],
+    "percent": [
+      "%",
+      "arithmetic",
+      "calculator",
+      "delta",
+      "mathematics",
+      "percentage",
+      "percentile",
+      "ratio"
+    ],
+    "person": [
+      "body",
+      "commuter",
+      "human",
+      "man",
+      "transit",
+      "transportation",
+      "travel",
+      "user",
+      "walking",
+      "woman"
+    ],
+    "person-arms-spread": [
+      "accessibility",
+      "sports",
+      "stretch",
+      "vitruvian"
+    ],
+    "person-simple": [
+      "body",
+      "commuter",
+      "exercise",
+      "human",
+      "man",
+      "pedestrian",
+      "transit",
+      "transportation",
+      "travel",
+      "user",
+      "walking",
+      "woman"
+    ],
+    "person-simple-bike": [
+      "bicycle",
+      "biking",
+      "body",
+      "exercise",
+      "human",
+      "man",
+      "pedestrian",
+      "sports",
+      "woman"
+    ],
+    "person-simple-circle": [
+      "a11y",
+      "accessibility",
+      "human",
+      "vitruvian",
+      "vitruvius"
+    ],
+    "person-simple-hike": [
+      "bouldering",
+      "climbing",
+      "mountaineering",
+      "pedestrian"
+    ],
+    "person-simple-run": [
+      "body",
+      "commuter",
+      "exercise",
+      "human",
+      "man",
+      "pedestrian",
+      "running",
+      "transit",
+      "transportation",
+      "travel",
+      "user",
+      "woman"
+    ],
+    "person-simple-ski": [
+      "mountain",
+      "skiing",
+      "sports",
+      "winter"
+    ],
+    "person-simple-snowboard": [
+      "mountain",
+      "snowboarding",
+      "sports",
+      "winter"
+    ],
+    "person-simple-swim": [
+      "body",
+      "exercise",
+      "human",
+      "man",
+      "pedestrian",
+      "sports",
+      "swimming",
+      "woman"
+    ],
+    "person-simple-tai-chi": [
+      "exercise",
+      "martial arts",
+      "meditation",
+      "mindfulness",
+      "sports",
+      "yoga"
+    ],
+    "person-simple-throw": [
+      "body",
+      "exercise",
+      "human",
+      "man",
+      "pedestrian",
+      "sports",
+      "tennis",
+      "woman"
+    ],
+    "person-simple-walk": [
+      "body",
+      "commuter",
+      "exercise",
+      "human",
+      "man",
+      "pedestrian",
+      "transit",
+      "transportation",
+      "travel",
+      "user",
+      "walking",
+      "woman"
+    ],
+    "perspective": [
+      "3d",
+      "skew",
+      "trapezoid",
+      "warp"
+    ],
+    "phone": [
+      "calls",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-call": [
+      "calling",
+      "calls",
+      "landline",
+      "ringing",
+      "talk",
+      "telephone"
+    ],
+    "phone-disconnect": [
+      "calls",
+      "disconnected",
+      "hang up",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-incoming": [
+      "calling",
+      "calls",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-list": [
+      "call-center",
+      "calls",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-outgoing": [
+      "calling",
+      "calls",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-pause": [
+      "call-center",
+      "calls",
+      "hold",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-plus": [
+      "add",
+      "calls",
+      "conference",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-slash": [
+      "calls",
+      "disabled",
+      "disconnected",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-transfer": [
+      "call-center",
+      "calls",
+      "landline",
+      "talk",
+      "telephone"
+    ],
+    "phone-x": [
+      "calls",
+      "errors",
+      "landline",
+      "missed",
+      "talk",
+      "telephone"
+    ],
+    "phosphor-logo": [
+      "logos"
+    ],
+    "pi": [
+      "circle",
+      "mathematics",
+      "symbol",
+      "π"
+    ],
+    "piano-keys": [
+      "instrument",
+      "keyboard",
+      "music"
+    ],
+    "picnic-table": [
+      "bench",
+      "outdoors",
+      "park"
+    ],
+    "picture-in-picture": [
+      "maximize",
+      "minimize",
+      "pip",
+      "pop-out"
+    ],
+    "piggy-bank": [
+      "coins",
+      "deposit",
+      "money",
+      "savings"
+    ],
+    "pill": [
+      "capsule",
+      "drugs",
+      "medicine",
+      "pharmaceuticals",
+      "pharmacist",
+      "pharmacy",
+      "prescription",
+      "rx"
+    ],
+    "ping-pong": [
+      "paddle",
+      "sports"
+    ],
+    "pint-glass": [
+      "beverage",
+      "beverages",
+      "dining",
+      "drinks",
+      "food",
+      "water"
+    ],
+    "pinterest-logo": [
+      "logos",
+      "mood board",
+      "social media",
+      "vision board"
+    ],
+    "pinwheel": [
+      "toys",
+      "whirligig"
+    ],
+    "pipe": [
+      "construction",
+      "plumber",
+      "plumbing",
+      "tube"
+    ],
+    "pipe-wrench": [
+      "construction",
+      "plumber",
+      "plumbing",
+      "tools"
+    ],
+    "pix-logo": [
+      "logos",
+      "paying",
+      "payments",
+      "purchase"
+    ],
+    "pizza": [
+      "dining",
+      "fast food",
+      "food",
+      "locations",
+      "party",
+      "places",
+      "restaurants"
+    ],
+    "placeholder": [
+      "empty",
+      "missing",
+      "notdef",
+      "rectangle slash",
+      "tofu"
+    ],
+    "planet": [
+      "astronomy",
+      "globe",
+      "saturn",
+      "space",
+      "world"
+    ],
+    "plant": [
+      "farm",
+      "farming",
+      "garden",
+      "gardening",
+      "sprout",
+      "vegan"
+    ],
+    "play": [
+      "audio",
+      "music",
+      "resume",
+      "start"
+    ],
+    "play-circle": [
+      "audio",
+      "music",
+      "resume",
+      "round",
+      "start"
+    ],
+    "play-pause": [
+      "audio",
+      "music",
+      "resume",
+      "start",
+      "stop"
+    ],
+    "playlist": [
+      "audio",
+      "music",
+      "queue"
+    ],
+    "plug": [
+      "integration",
+      "outlet",
+      "plugin",
+      "socket"
+    ],
+    "plug-charging": [
+      "charge",
+      "charging",
+      "integration",
+      "outlet",
+      "plugin",
+      "socket"
+    ],
+    "plugs": [
+      "disconnected",
+      "integration",
+      "outlet",
+      "plugin",
+      "socket"
+    ],
+    "plugs-connected": [
+      "integration",
+      "outlet",
+      "plugin",
+      "socket"
+    ],
+    "plus": [
+      "+",
+      "addition",
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "sum"
+    ],
+    "plus-circle": [
+      "+",
+      "addition",
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "round",
+      "sum"
+    ],
+    "plus-minus": [
+      "+",
+      "-",
+      "add/subtract",
+      "addition",
+      "arithmetic",
+      "calculator",
+      "difference",
+      "mathematics",
+      "plus or minus",
+      "plus/minus",
+      "subtraction",
+      "sum",
+      "±"
+    ],
+    "plus-square": [
+      "+",
+      "addition",
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "sum"
+    ],
+    "poker-chip": [
+      "cards",
+      "casino",
+      "chips",
+      "gambling",
+      "tokens"
+    ],
+    "police-car": [
+      "automobiles",
+      "cars",
+      "law enforcement",
+      "vehicles"
+    ],
+    "polygon": [
+      "drawing",
+      "shapes"
+    ],
+    "popcorn": [
+      "food",
+      "movies",
+      "theater"
+    ],
+    "popsicle": [
+      "dessert",
+      "food",
+      "ice cream",
+      "summer"
+    ],
+    "potted-plant": [
+      "garden",
+      "gardening",
+      "sprout",
+      "vegan"
+    ],
+    "power": [
+      "charged",
+      "charger",
+      "charging",
+      "off",
+      "on",
+      "on/off",
+      "power switch",
+      "switch"
+    ],
+    "prescription": [
+      "doctor",
+      "drugs",
+      "medicine",
+      "pharmaceuticals",
+      "pharmacist",
+      "pharmacy",
+      "rx"
+    ],
+    "presentation": [
+      "analysis",
+      "analyze",
+      "charts",
+      "flipchart",
+      "meeting",
+      "statistics",
+      "whiteboard"
+    ],
+    "presentation-chart": [
+      "analysis",
+      "analyze",
+      "charts",
+      "flipchart",
+      "graphing",
+      "graphs",
+      "meeting",
+      "statistics",
+      "whiteboard"
+    ],
+    "printer": [
+      "printing"
+    ],
+    "prohibit": [
+      "cancelled",
+      "do not enter",
+      "forbidden",
+      "prevent",
+      "prohibited",
+      "stop"
+    ],
+    "prohibit-inset": [
+      "cancelled",
+      "do not enter",
+      "forbidden",
+      "prevent",
+      "prohibited",
+      "stop"
+    ],
+    "projector-screen": [
+      "analysis",
+      "analyze",
+      "charts",
+      "movies",
+      "presentation",
+      "projection",
+      "slideshow",
+      "statistics"
+    ],
+    "projector-screen-chart": [
+      "analysis",
+      "analyze",
+      "charts",
+      "graphing",
+      "graphs",
+      "presentation",
+      "projection",
+      "slideshow",
+      "statistics"
+    ],
+    "pulse": [
+      "activity",
+      "ecg",
+      "ekg",
+      "heartbeat",
+      "medical",
+      "medicine",
+      "monitor",
+      "vitals"
+    ],
+    "push-pin": [
+      "favorited",
+      "favorites",
+      "pushpin"
+    ],
+    "push-pin-simple": [
+      "favorited",
+      "favorites",
+      "pushpin"
+    ],
+    "push-pin-simple-slash": [
+      "disabled",
+      "favorited",
+      "favorites",
+      "pushpin"
+    ],
+    "push-pin-slash": [
+      "disabled",
+      "favorited",
+      "favorites",
+      "pushpin"
+    ],
+    "puzzle-piece": [
+      "board game",
+      "component",
+      "element",
+      "extension",
+      "plugin"
+    ],
+    "qr-code": [
+      "barcode",
+      "products",
+      "scanner",
+      "shopping",
+      "upc"
+    ],
+    "question": [
+      "help",
+      "information",
+      "questions",
+      "support"
+    ],
+    "question-mark": [
+      "?",
+      "help",
+      "information",
+      "punctuation",
+      "questions",
+      "support",
+      "symbol"
+    ],
+    "queue": [
+      "audio",
+      "music",
+      "playlist"
+    ],
+    "quotes": [
+      "books",
+      "double-quotes",
+      "quoations",
+      "quotation marks",
+      "writing"
+    ],
+    "rabbit": [
+      "animal",
+      "fast",
+      "hare"
+    ],
+    "racquet": [
+      "pickleball",
+      "sports",
+      "squash",
+      "tennis"
+    ],
+    "radical": [
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "radicand",
+      "radix",
+      "square root",
+      "squareroot",
+      "√"
+    ],
+    "radio": [
+      "am",
+      "broadcast",
+      "fm",
+      "receiver",
+      "transmitter",
+      "xm"
+    ],
+    "radio-button": [
+      "checkbox",
+      "checked",
+      "input"
+    ],
+    "radioactive": [
+      "atomic",
+      "danger",
+      "nuclear",
+      "radiation",
+      "warning"
+    ],
+    "rainbow": [
+      "arc",
+      "leprechaun",
+      "lgbtq+",
+      "meteorology",
+      "pride",
+      "rainstorm"
+    ],
+    "rainbow-cloud": [
+      "cloudy",
+      "leprechaun",
+      "lgbtq+",
+      "meteorology",
+      "partly cloudy",
+      "partly sunny",
+      "pride",
+      "rainstorm"
+    ],
+    "ranking": [
+      "leaderboard",
+      "medal",
+      "rank",
+      "sports",
+      "winner"
+    ],
+    "read-cv-logo": [
+      "jobs",
+      "logos",
+      "resume"
+    ],
+    "receipt": [
+      "clipping",
+      "expense",
+      "money",
+      "purchase"
+    ],
+    "receipt-x": [
+      "cancel",
+      "clipping",
+      "expense",
+      "money",
+      "purchase"
+    ],
+    "record": [
+      "audio",
+      "music",
+      "recorder",
+      "recording",
+      "voice memo"
+    ],
+    "rectangle": [
+      "4",
+      "box",
+      "polygons",
+      "shapes"
+    ],
+    "rectangle-dashed": [
+      "4",
+      "box",
+      "missing",
+      "polygons",
+      "shapes"
+    ],
+    "recycle": [
+      "environmental",
+      "green",
+      "recycling",
+      "trash"
+    ],
+    "reddit-logo": [
+      "logos",
+      "snoo",
+      "social media",
+      "subreddit"
+    ],
+    "repeat": [
+      "audio",
+      "music",
+      "recycle"
+    ],
+    "repeat-once": [
+      "audio",
+      "music",
+      "recycle"
+    ],
+    "replit-logo": [
+      "coding",
+      "editor",
+      "ide",
+      "logos"
+    ],
+    "resize": [
+      "expand",
+      "grow",
+      "maximize"
+    ],
+    "rewind": [
+      "audio",
+      "back",
+      "backwards",
+      "music",
+      "reverse",
+      "scan",
+      "scrub",
+      "seek",
+      "skip"
+    ],
+    "rewind-circle": [
+      "audio",
+      "back",
+      "backwards",
+      "music",
+      "reverse",
+      "scan",
+      "scrub",
+      "seek",
+      "skip"
+    ],
+    "road-horizon": [
+      "drive",
+      "highway",
+      "road",
+      "transportation",
+      "travel",
+      "trip"
+    ],
+    "robot": [
+      "ai",
+      "artificial intelligence",
+      "automaton"
+    ],
+    "rocket": [
+      "deployment",
+      "launch",
+      "rocketship",
+      "spaceship"
+    ],
+    "rocket-launch": [
+      "blastoff",
+      "deployment",
+      "flying",
+      "rocketship",
+      "spaceship"
+    ],
+    "rows": [
+      "2",
+      "box",
+      "cards",
+      "list",
+      "polygons",
+      "shapes",
+      "stack",
+      "table"
+    ],
+    "rows-plus-bottom": [
+      "2",
+      "box",
+      "cards",
+      "insert",
+      "list",
+      "polygons",
+      "prepend",
+      "shapes",
+      "stack",
+      "table"
+    ],
+    "rows-plus-top": [
+      "2",
+      "box",
+      "cards",
+      "insert",
+      "list",
+      "polygons",
+      "prepend",
+      "shapes",
+      "stack",
+      "table"
+    ],
+    "rss": [
+      "aggregator",
+      "broadcast",
+      "news",
+      "radio",
+      "web feed"
+    ],
+    "rss-simple": [
+      "aggregator",
+      "broadcast",
+      "news",
+      "radio",
+      "web feed"
+    ],
+    "rug": [
+      "carpet",
+      "tapestry"
+    ],
+    "ruler": [
+      "distance",
+      "measure",
+      "scale"
+    ],
+    "sailboat": [
+      "locations",
+      "places",
+      "sailing",
+      "ship",
+      "sports",
+      "transportation",
+      "vehicles"
+    ],
+    "scales": [
+      "balance",
+      "government",
+      "justice",
+      "law",
+      "measure"
+    ],
+    "scan": [
+      "barcode",
+      "products",
+      "scanner",
+      "shopping",
+      "upc"
+    ],
+    "scan-smiley": [
+      "face unlock",
+      "facial recognition",
+      "scanner"
+    ],
+    "scissors": [
+      "clipboard",
+      "cut",
+      "snip"
+    ],
+    "scooter": [
+      "transit",
+      "transportation",
+      "travel",
+      "vehicles"
+    ],
+    "screencast": [
+      "airplay",
+      "apple",
+      "screen share",
+      "screencasting",
+      "television",
+      "tv"
+    ],
+    "screwdriver": [
+      "construction",
+      "drill",
+      "flathead",
+      "tools"
+    ],
+    "scribble": [
+      "doodles",
+      "drawing",
+      "sign",
+      "signature",
+      "squiggle"
+    ],
+    "scribble-loop": [
+      "doodles",
+      "drawing",
+      "sign",
+      "signature"
+    ],
+    "scroll": [
+      "fantasy",
+      "paper",
+      "parchment",
+      "script",
+      "spell"
+    ],
+    "seal": [
+      "badge",
+      "circle-wavy",
+      "polygons",
+      "shapes",
+      "verification",
+      "verified"
+    ],
+    "seal-check": [
+      "badge",
+      "circle-wavy",
+      "polygons",
+      "shapes",
+      "verification",
+      "verified"
+    ],
+    "seal-percent": [
+      "badge",
+      "circle-wavy",
+      "discount",
+      "polygons",
+      "sale",
+      "shapes"
+    ],
+    "seal-question": [
+      "badge",
+      "circle-wavy",
+      "polygons",
+      "shapes",
+      "unverified",
+      "verification"
+    ],
+    "seal-warning": [
+      "badge",
+      "circle-wavy",
+      "errors",
+      "polygons",
+      "shapes",
+      "unverified",
+      "verification"
+    ],
+    "seat": [
+      "airplane seat",
+      "car seat",
+      "chair",
+      "transit",
+      "transportation",
+      "traveling"
+    ],
+    "seatbelt": [
+      "safety",
+      "vehicles"
+    ],
+    "security-camera": [
+      "cctv",
+      "monitor",
+      "motion detector",
+      "safety",
+      "surveillance",
+      "video"
+    ],
+    "selection": [
+      "marquis",
+      "select",
+      "square dashed"
+    ],
+    "selection-all": [
+      "marquis",
+      "select all"
+    ],
+    "selection-background": [
+      "marquis"
+    ],
+    "selection-foreground": [
+      "marquis"
+    ],
+    "selection-inverse": [
+      "invert",
+      "marquis"
+    ],
+    "selection-plus": [
+      "add",
+      "marquis"
+    ],
+    "selection-slash": [
+      "marquis",
+      "unselect"
+    ],
+    "shapes": [
+      "circle",
+      "geometry",
+      "square",
+      "triangle"
+    ],
+    "share": [
+      "arrows",
+      "export",
+      "send to"
+    ],
+    "share-fat": [
+      "export",
+      "send to"
+    ],
+    "share-network": [
+      "export",
+      "send to"
+    ],
+    "shield": [
+      "authenticated",
+      "authentication",
+      "badge",
+      "defended",
+      "defense",
+      "encrypted",
+      "encryption",
+      "guarded",
+      "locked",
+      "secured",
+      "security"
+    ],
+    "shield-check": [
+      "authenticated",
+      "authentication",
+      "badge",
+      "defense",
+      "encrypted",
+      "encryption",
+      "guarded",
+      "locked",
+      "security"
+    ],
+    "shield-checkered": [
+      "authenticated",
+      "authentication",
+      "badge",
+      "defense",
+      "encrypted",
+      "encryption",
+      "guarded",
+      "locked",
+      "security"
+    ],
+    "shield-chevron": [
+      "authenticated",
+      "authentication",
+      "badge",
+      "defense",
+      "encrypted",
+      "encryption",
+      "guarded",
+      "locked",
+      "security"
+    ],
+    "shield-plus": [
+      "authenticated",
+      "authentication",
+      "badge",
+      "defense",
+      "encrypted",
+      "encryption",
+      "guarded",
+      "locked",
+      "security"
+    ],
+    "shield-slash": [
+      "authentication",
+      "badge",
+      "defense",
+      "disabled",
+      "encryption",
+      "security",
+      "unauthenticated",
+      "undefended",
+      "unencrypted",
+      "unguarded",
+      "unlocked",
+      "unsecured"
+    ],
+    "shield-star": [
+      "authenticated",
+      "authentication",
+      "badge",
+      "defense",
+      "encrypted",
+      "encryption",
+      "guarded",
+      "locked",
+      "security"
+    ],
+    "shield-warning": [
+      "authentication",
+      "badge",
+      "defense",
+      "encryption",
+      "errors",
+      "security",
+      "unauthenticated",
+      "undefended",
+      "unencrypted",
+      "unguarded",
+      "unlocked",
+      "unsecured"
+    ],
+    "shipping-container": [
+      "locations",
+      "places",
+      "shipping",
+      "transportation"
+    ],
+    "shirt-folded": [
+      "clothes",
+      "clothing"
+    ],
+    "shooting-star": [
+      "comet",
+      "meteor",
+      "wish"
+    ],
+    "shopping-bag": [
+      "basket",
+      "buying",
+      "cart",
+      "checkout",
+      "ecommerce",
+      "locations",
+      "market",
+      "places"
+    ],
+    "shopping-bag-open": [
+      "basket",
+      "buying",
+      "cart",
+      "checkout",
+      "ecommerce",
+      "locations",
+      "market",
+      "places"
+    ],
+    "shopping-cart": [
+      "basket",
+      "buying",
+      "checkout",
+      "ecommerce",
+      "groceries",
+      "locations",
+      "market",
+      "places"
+    ],
+    "shopping-cart-simple": [
+      "basket",
+      "buying",
+      "checkout",
+      "ecommerce",
+      "groceries",
+      "locations",
+      "market",
+      "places"
+    ],
+    "shovel": [
+      "construction",
+      "digging",
+      "tools"
+    ],
+    "shower": [
+      "bath",
+      "bathroom",
+      "bathtub",
+      "faucet"
+    ],
+    "shrimp": [
+      "food",
+      "prawn",
+      "seafood"
+    ],
+    "shuffle": [
+      "audio",
+      "crossed",
+      "music",
+      "randomize"
+    ],
+    "shuffle-angular": [
+      "audio",
+      "crossed",
+      "music",
+      "randomize"
+    ],
+    "shuffle-simple": [
+      "audio",
+      "crossed",
+      "music",
+      "randomize"
+    ],
+    "sidebar": [
+      "interface",
+      "left rail",
+      "ui",
+      "wireframe"
+    ],
+    "sidebar-simple": [
+      "interface",
+      "left rail",
+      "ui",
+      "wireframe"
+    ],
+    "sigma": [
+      "mathematics",
+      "sum",
+      "symbol",
+      "σ"
+    ],
+    "sign-in": [
+      "enter",
+      "log in",
+      "login",
+      "signin"
+    ],
+    "sign-out": [
+      "exit",
+      "log out",
+      "logout",
+      "signout"
+    ],
+    "signature": [
+      "autograph",
+      "sign",
+      "verify"
+    ],
+    "signpost": [
+      "direction",
+      "road sign",
+      "traffic",
+      "transit",
+      "transportation"
+    ],
+    "sim-card": [
+      "cellphone",
+      "cellular",
+      "mobile"
+    ],
+    "siren": [
+      "alarm",
+      "lights",
+      "police",
+      "warning"
+    ],
+    "sketch-logo": [
+      "art",
+      "diamond",
+      "drawing",
+      "gemstone",
+      "illustration",
+      "interface",
+      "prototype",
+      "prototyping",
+      "ui"
+    ],
+    "skip-back": [
+      "audio",
+      "back",
+      "backwards",
+      "music",
+      "previous",
+      "reverse",
+      "scan",
+      "scrub",
+      "seek"
+    ],
+    "skip-back-circle": [
+      "audio",
+      "back",
+      "backwards",
+      "music",
+      "previous",
+      "reverse",
+      "scan",
+      "scrub",
+      "seek"
+    ],
+    "skip-forward": [
+      "ahead",
+      "audio",
+      "music",
+      "next",
+      "scan",
+      "scrub",
+      "seek"
+    ],
+    "skip-forward-circle": [
+      "ahead",
+      "audio",
+      "music",
+      "next",
+      "scan",
+      "scrub",
+      "seek"
+    ],
+    "skull": [
+      "dead",
+      "death",
+      "kill"
+    ],
+    "skype-logo": [
+      "chat",
+      "video conference"
+    ],
+    "slack-logo": [
+      "logos",
+      "messaging"
+    ],
+    "sliders": [
+      "audio",
+      "equalizer",
+      "faders",
+      "filters",
+      "music",
+      "preferences",
+      "settings",
+      "volume"
+    ],
+    "sliders-horizontal": [
+      "audio",
+      "equalizer",
+      "faders",
+      "filters",
+      "music",
+      "preferences",
+      "settings",
+      "volume"
+    ],
+    "slideshow": [
+      "carousel",
+      "gallery",
+      "images",
+      "photography",
+      "pictures"
+    ],
+    "smiley": [
+      "emoji",
+      "face",
+      "grinning",
+      "happy",
+      "smiling"
+    ],
+    "smiley-angry": [
+      "emoji",
+      "face",
+      "frown",
+      "mad"
+    ],
+    "smiley-blank": [
+      "emoji",
+      "face",
+      "no face",
+      "unimpressed"
+    ],
+    "smiley-meh": [
+      "emoji",
+      "face",
+      "neutral",
+      "unimpressed"
+    ],
+    "smiley-melting": [
+      "embarrassment",
+      "emoji",
+      "face",
+      "heat",
+      "hot",
+      "sarcasm",
+      "shame"
+    ],
+    "smiley-nervous": [
+      "anxious",
+      "emoji",
+      "face",
+      "ill",
+      "queasy",
+      "sick",
+      "uncomfortable",
+      "uneasy"
+    ],
+    "smiley-sad": [
+      "emoji",
+      "face",
+      "frowning",
+      "unhappy"
+    ],
+    "smiley-sticker": [
+      "emoji",
+      "face",
+      "grinning",
+      "happy",
+      "smiling"
+    ],
+    "smiley-wink": [
+      "cute",
+      "emoji",
+      "face",
+      "flirting",
+      "winking"
+    ],
+    "smiley-x-eyes": [
+      "dead",
+      "emoji",
+      "face",
+      "killed",
+      "unconscious"
+    ],
+    "snapchat-logo": [
+      "logos",
+      "messaging",
+      "social media"
+    ],
+    "sneaker": [
+      "clothes",
+      "clothing",
+      "shoes",
+      "sports",
+      "trainers"
+    ],
+    "sneaker-move": [
+      "clothes",
+      "clothing",
+      "shoes",
+      "sports",
+      "trainers"
+    ],
+    "snowflake": [
+      "meteorology",
+      "snowing",
+      "snowstorm",
+      "snowy"
+    ],
+    "soccer-ball": [
+      "football",
+      "mls",
+      "sports"
+    ],
+    "sock": [
+      "clothes",
+      "clothing"
+    ],
+    "solar-panel": [
+      "electricity",
+      "energy",
+      "power",
+      "renewable"
+    ],
+    "solar-roof": [
+      "electricity",
+      "energy",
+      "power",
+      "renewable"
+    ],
+    "sort-ascending": [
+      "a to z",
+      "arrows",
+      "increasing",
+      "list",
+      "sorted",
+      "sorting"
+    ],
+    "sort-descending": [
+      "arrows",
+      "decreasing",
+      "list",
+      "sorted",
+      "sorting",
+      "z to a"
+    ],
+    "soundcloud-logo": [
+      "logos",
+      "music",
+      "social media"
+    ],
+    "spade": [
+      "cards",
+      "casino",
+      "gambling",
+      "gaming",
+      "spades",
+      "suits"
+    ],
+    "sparkle": [
+      "favorited",
+      "favorites",
+      "rate",
+      "ratings",
+      "star"
+    ],
+    "speaker-hifi": [
+      "audio",
+      "music",
+      "sound",
+      "stereo"
+    ],
+    "speaker-high": [
+      "audio",
+      "music",
+      "sound",
+      "volume"
+    ],
+    "speaker-low": [
+      "audio",
+      "music",
+      "sound",
+      "volume"
+    ],
+    "speaker-none": [
+      "audio",
+      "music",
+      "muted",
+      "sound",
+      "volume"
+    ],
+    "speaker-simple-high": [
+      "audio",
+      "music",
+      "sound",
+      "volume"
+    ],
+    "speaker-simple-low": [
+      "audio",
+      "music",
+      "sound",
+      "volume"
+    ],
+    "speaker-simple-none": [
+      "audio",
+      "music",
+      "muted",
+      "sound",
+      "volume"
+    ],
+    "speaker-simple-slash": [
+      "audio",
+      "disabled",
+      "music",
+      "muted",
+      "sound",
+      "volume"
+    ],
+    "speaker-simple-x": [
+      "audio",
+      "disabled",
+      "errors",
+      "music",
+      "muted",
+      "sound",
+      "volume"
+    ],
+    "speaker-slash": [
+      "audio",
+      "disabled",
+      "music",
+      "muted",
+      "sound",
+      "volume"
+    ],
+    "speaker-x": [
+      "audio",
+      "disabled",
+      "errors",
+      "music",
+      "muted",
+      "sound",
+      "volume"
+    ],
+    "speedometer": [
+      "dashboard",
+      "gauge",
+      "meter",
+      "odometer",
+      "performance",
+      "speed"
+    ],
+    "sphere": [
+      "3d",
+      "ball",
+      "cad",
+      "circle",
+      "mesh",
+      "model"
+    ],
+    "spinner": [
+      "loader",
+      "loading",
+      "progress",
+      "waiting"
+    ],
+    "spinner-ball": [
+      "loader",
+      "loading",
+      "progress",
+      "waiting"
+    ],
+    "spinner-gap": [
+      "loader",
+      "loading",
+      "progress",
+      "waiting"
+    ],
+    "spiral": [
+      "dizzy",
+      "rotate",
+      "spin"
+    ],
+    "split-horizontal": [
+      "columns",
+      "resize"
+    ],
+    "split-vertical": [
+      "resize",
+      "rows"
+    ],
+    "spotify-logo": [
+      "music",
+      "player",
+      "streaming"
+    ],
+    "spray-bottle": [
+      "cleaner",
+      "cleaning"
+    ],
+    "square": [
+      "4",
+      "box",
+      "polygons",
+      "shapes"
+    ],
+    "square-half": [
+      "4",
+      "box",
+      "columns",
+      "polygons",
+      "shapes",
+      "sidebar",
+      "split vertical"
+    ],
+    "square-half-bottom": [
+      "4",
+      "box",
+      "columns",
+      "polygons",
+      "shapes",
+      "sidebar",
+      "split vertical"
+    ],
+    "square-logo": [
+      "payment",
+      "squareup"
+    ],
+    "square-split-horizontal": [
+      "columns",
+      "polygons",
+      "shapes"
+    ],
+    "square-split-vertical": [
+      "polygons",
+      "rows",
+      "shapes"
+    ],
+    "squares-four": [
+      "4",
+      "applications",
+      "apps",
+      "grid",
+      "logos",
+      "microsoft",
+      "polygons",
+      "shapes",
+      "table"
+    ],
+    "stack": [
+      "cards",
+      "layers"
+    ],
+    "stack-minus": [
+      "cards",
+      "delete",
+      "layers",
+      "remove"
+    ],
+    "stack-overflow-logo": [
+      "code",
+      "logos"
+    ],
+    "stack-plus": [
+      "add",
+      "cards",
+      "layers"
+    ],
+    "stack-simple": [
+      "cards",
+      "layers"
+    ],
+    "stairs": [
+      "escalator",
+      "exit",
+      "signs",
+      "staircase",
+      "steps"
+    ],
+    "stamp": [
+      "clone",
+      "official",
+      "seal"
+    ],
+    "standard-definition": [
+      "resolution",
+      "sd",
+      "video"
+    ],
+    "star": [
+      "favorited",
+      "favorites",
+      "rate",
+      "ratings"
+    ],
+    "star-and-crescent": [
+      "islam",
+      "moon",
+      "muslim",
+      "religion",
+      "symbol",
+      "worship"
+    ],
+    "star-four": [
+      "favorited",
+      "favorites",
+      "rate",
+      "ratings"
+    ],
+    "star-half": [
+      "rate",
+      "ratings"
+    ],
+    "star-of-david": [
+      "hexagram",
+      "jewish",
+      "judaism",
+      "religion",
+      "symbol",
+      "worship"
+    ],
+    "steam-logo": [
+      "games",
+      "gaming"
+    ],
+    "steering-wheel": [
+      "automobiles",
+      "cars",
+      "driving",
+      "vehicles"
+    ],
+    "steps": [
+      "exit",
+      "signs",
+      "staircase",
+      "stairs"
+    ],
+    "stethoscope": [
+      "doctor",
+      "emergency",
+      "heart",
+      "hospital",
+      "injury",
+      "medical",
+      "medicine",
+      "safety"
+    ],
+    "sticker": [
+      "labels",
+      "sticker pack",
+      "stickers"
+    ],
+    "stool": [
+      "chair",
+      "furniture",
+      "seat"
+    ],
+    "stop": [
+      "audio",
+      "music"
+    ],
+    "stop-circle": [
+      "audio",
+      "music",
+      "round"
+    ],
+    "storefront": [
+      "buildings",
+      "locations",
+      "markets",
+      "places",
+      "shopping",
+      "shops",
+      "stores"
+    ],
+    "strategy": [
+      "plan",
+      "sports",
+      "strategem",
+      "tic-tac-toe"
+    ],
+    "stripe-logo": [
+      "payment"
+    ],
+    "student": [
+      "classroom",
+      "college",
+      "education",
+      "graduate",
+      "pupil",
+      "school",
+      "teacher",
+      "university"
+    ],
+    "subset-of": [
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "member",
+      "set",
+      "subset of",
+      "⊆"
+    ],
+    "subset-proper-of": [
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "member",
+      "proper subset of",
+      "set",
+      "⊂"
+    ],
+    "subtitles": [
+      "a11y",
+      "accessibility",
+      "subtitles",
+      "television",
+      "transcribed",
+      "transcription",
+      "tv"
+    ],
+    "subtitles-slash": [
+      "a11y",
+      "accessibility",
+      "disabled",
+      "subtitles",
+      "television",
+      "transcribed",
+      "transcription",
+      "tv"
+    ],
+    "subtract": [
+      "boolean",
+      "combine",
+      "intersection",
+      "merge",
+      "split",
+      "union"
+    ],
+    "subtract-square": [
+      "boolean",
+      "combine",
+      "intersection",
+      "merge",
+      "split",
+      "union"
+    ],
+    "subway": [
+      "commuter",
+      "light rail",
+      "locations",
+      "metro",
+      "places",
+      "public transit",
+      "train",
+      "transportation",
+      "traveling",
+      "tunnel",
+      "underground",
+      "vehicles"
+    ],
+    "suitcase": [
+      "baggage",
+      "briefcase",
+      "folders",
+      "portfolio",
+      "valise"
+    ],
+    "suitcase-rolling": [
+      "luggage",
+      "suitcase",
+      "transportation",
+      "travel"
+    ],
+    "suitcase-simple": [
+      "baggage",
+      "briefcase",
+      "folders",
+      "portfolio",
+      "valise"
+    ],
+    "sun": [
+      "brighten",
+      "brightness",
+      "clear",
+      "day",
+      "daylight",
+      "daytime",
+      "light mode",
+      "lighten",
+      "sunny",
+      "sunshine"
+    ],
+    "sun-dim": [
+      "brightness",
+      "clear",
+      "darken",
+      "day",
+      "daylight",
+      "daytime",
+      "light mode",
+      "sunny",
+      "sunshine"
+    ],
+    "sun-horizon": [
+      "clear",
+      "day",
+      "daylight",
+      "daytime",
+      "sunny",
+      "sunrise",
+      "sunset",
+      "sunshine"
+    ],
+    "sunglasses": [
+      "spectacles",
+      "sun",
+      "vision"
+    ],
+    "superset-of": [
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "member",
+      "set",
+      "superset of",
+      "⊇"
+    ],
+    "superset-proper-of": [
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "member",
+      "proper superset of",
+      "set",
+      "⊃"
+    ],
+    "swap": [
+      "exchange",
+      "layers",
+      "replace",
+      "reverse"
+    ],
+    "swatches": [
+      "color picker",
+      "colors",
+      "pantone",
+      "samples"
+    ],
+    "swimming-pool": [
+      "aquatics",
+      "exercise",
+      "olympics",
+      "sports",
+      "swim"
+    ],
+    "sword": [
+      "dagger",
+      "gaming",
+      "gladius",
+      "knife",
+      "rpg",
+      "video games",
+      "war",
+      "weapon"
+    ],
+    "synagogue": [
+      "jewish",
+      "judaism",
+      "religion",
+      "temple",
+      "worship"
+    ],
+    "syringe": [
+      "doctor",
+      "hospital",
+      "hypodermic",
+      "medicine",
+      "needle",
+      "shot",
+      "vaccine"
+    ],
+    "t-shirt": [
+      "clothes",
+      "clothing"
+    ],
+    "table": [
+      "excel",
+      "form",
+      "grid",
+      "speadsheets",
+      "tables",
+      "tabular"
+    ],
+    "tabs": [
+      "browser",
+      "files",
+      "folders",
+      "window"
+    ],
+    "tag": [
+      "discount",
+      "hashtag",
+      "labels",
+      "price",
+      "sale",
+      "sell",
+      "tags"
+    ],
+    "tag-chevron": [
+      "hashtag",
+      "labels",
+      "sale",
+      "tags"
+    ],
+    "tag-simple": [
+      "discount",
+      "hashtag",
+      "labels",
+      "price",
+      "sale",
+      "sell",
+      "tags"
+    ],
+    "target": [
+      "accuracy",
+      "archery",
+      "bullseye",
+      "precision",
+      "radar"
+    ],
+    "taxi": [
+      "automobiles",
+      "cars",
+      "limousine",
+      "livery",
+      "uber",
+      "vehicles"
+    ],
+    "tea-bag": [
+      "bars",
+      "beverages",
+      "caffeine",
+      "dining",
+      "drinks",
+      "food",
+      "locations",
+      "places",
+      "restaurants",
+      "sachet"
+    ],
+    "telegram-logo": [
+      "logos",
+      "messages",
+      "messaging"
+    ],
+    "television": [
+      "displays",
+      "screen",
+      "tv"
+    ],
+    "television-simple": [
+      "displays",
+      "screen",
+      "tv"
+    ],
+    "tennis-ball": [
+      "mlb",
+      "sports"
+    ],
+    "tent": [
+      "camping",
+      "outdoors",
+      "tarp"
+    ],
+    "terminal": [
+      "bash",
+      "caret",
+      "cli",
+      "command line",
+      "console",
+      "shell"
+    ],
+    "terminal-window": [
+      "bash",
+      "caret",
+      "cli",
+      "command line",
+      "console",
+      "shell"
+    ],
+    "test-tube": [
+      "chemistry",
+      "experiment",
+      "science",
+      "vial"
+    ],
+    "text-a-underline": [
+      "emphasis",
+      "font",
+      "print",
+      "typeface",
+      "typography",
+      "underscore"
+    ],
+    "text-aa": [
+      "font",
+      "print",
+      "typeface",
+      "typography"
+    ],
+    "text-align-center": [
+      "alignment",
+      "centered",
+      "font",
+      "print",
+      "typography"
+    ],
+    "text-align-justify": [
+      "alignment",
+      "font",
+      "justified",
+      "print",
+      "typography"
+    ],
+    "text-align-left": [
+      "alignment",
+      "flush left",
+      "font",
+      "print",
+      "typography"
+    ],
+    "text-align-right": [
+      "alignment",
+      "flush right",
+      "font",
+      "print",
+      "typography"
+    ],
+    "text-b": [
+      "bold",
+      "boldface",
+      "emphasis",
+      "font",
+      "print",
+      "typeface",
+      "typography"
+    ],
+    "text-columns": [
+      "alignment",
+      "article",
+      "font",
+      "print",
+      "typography"
+    ],
+    "text-h": [
+      "heading",
+      "print",
+      "typography"
+    ],
+    "text-h-five": [
+      "h5",
+      "heading",
+      "print",
+      "typography"
+    ],
+    "text-h-four": [
+      "h4",
+      "heading",
+      "print",
+      "typography"
+    ],
+    "text-h-one": [
+      "h1",
+      "heading",
+      "print",
+      "typography"
+    ],
+    "text-h-six": [
+      "h6",
+      "heading",
+      "print",
+      "typography"
+    ],
+    "text-h-three": [
+      "h3",
+      "heading",
+      "print",
+      "typography"
+    ],
+    "text-h-two": [
+      "h2",
+      "heading",
+      "print",
+      "typography"
+    ],
+    "text-indent": [
+      "alignment",
+      "menu",
+      "tab"
+    ],
+    "text-italic": [
+      "calligraphy",
+      "emphasis",
+      "font",
+      "oblique",
+      "print",
+      "slant",
+      "stress",
+      "typeface",
+      "typography"
+    ],
+    "text-outdent": [
+      "alignment",
+      "dedent",
+      "menu",
+      "tab",
+      "unindent"
+    ],
+    "text-strikethrough": [
+      "change",
+      "delete",
+      "font",
+      "print",
+      "remove",
+      "struck",
+      "typeface",
+      "typography"
+    ],
+    "text-subscript": [
+      "calculator",
+      "exponent",
+      "font",
+      "formatting",
+      "mathematics",
+      "power",
+      "typography"
+    ],
+    "text-superscript": [
+      "calculator",
+      "font",
+      "formatting",
+      "mathematics",
+      "typography"
+    ],
+    "text-t": [
+      "font",
+      "print",
+      "typeface",
+      "typography"
+    ],
+    "text-t-slash": [
+      "clear",
+      "font",
+      "formatting",
+      "print",
+      "typeface",
+      "typography"
+    ],
+    "text-underline": [
+      "emphasis",
+      "font",
+      "print",
+      "typeface",
+      "typography",
+      "underscore"
+    ],
+    "textbox": [
+      "cursor",
+      "field",
+      "input"
+    ],
+    "thermometer": [
+      "celcius",
+      "centigrade",
+      "cold",
+      "degrees",
+      "fahrenheit",
+      "hot",
+      "kelvin",
+      "meteorology",
+      "temperature",
+      "warm",
+      "°"
+    ],
+    "thermometer-cold": [
+      "celcius",
+      "centigrade",
+      "degrees",
+      "fahrenheit",
+      "kelvin",
+      "meteorology",
+      "temperature",
+      "°"
+    ],
+    "thermometer-hot": [
+      "celcius",
+      "centigrade",
+      "degrees",
+      "fahrenheit",
+      "kelvin",
+      "meteorology",
+      "temperature",
+      "warm",
+      "°"
+    ],
+    "thermometer-simple": [
+      "celcius",
+      "centigrade",
+      "cold",
+      "degrees",
+      "fahrenheit",
+      "hot",
+      "kelvin",
+      "meteorology",
+      "temperature",
+      "warm",
+      "°"
+    ],
+    "threads-logo": [
+      "instagram",
+      "meta",
+      "social media"
+    ],
+    "three-d": [
+      "3d",
+      "cad",
+      "model"
+    ],
+    "thumbs-down": [
+      "dislike",
+      "emoji",
+      "hate",
+      "no"
+    ],
+    "thumbs-up": [
+      "emoji",
+      "favorited",
+      "favorites",
+      "like",
+      "love",
+      "yes"
+    ],
+    "ticket": [
+      "admissions",
+      "entry",
+      "events",
+      "movie ticket",
+      "ticketstub"
+    ],
+    "tidal-logo": [
+      "logos",
+      "music"
+    ],
+    "tiktok-logo": [
+      "logos",
+      "social media"
+    ],
+    "tilde": [
+      "arithmetic",
+      "calculator",
+      "comparison",
+      "mathematics",
+      "proportional",
+      "~",
+      "∼"
+    ],
+    "timer": [
+      "alarm",
+      "clock",
+      "events",
+      "schedule",
+      "sports",
+      "stopwatch"
+    ],
+    "tip-jar": [
+      "deposit",
+      "donation",
+      "give",
+      "money",
+      "savings"
+    ],
+    "tipi": [
+      "camping",
+      "lodge",
+      "outdoors",
+      "tarp",
+      "teepee",
+      "tent"
+    ],
+    "tire": [
+      "transportation",
+      "vehicles",
+      "wheel"
+    ],
+    "toggle-left": [
+      "controls",
+      "preferences",
+      "settings",
+      "switch"
+    ],
+    "toggle-right": [
+      "controls",
+      "preferences",
+      "settings",
+      "switch"
+    ],
+    "toilet": [
+      "bathroom",
+      "lavatory",
+      "restroom",
+      "water closet"
+    ],
+    "toilet-paper": [
+      "bathroom",
+      "lavatory",
+      "restroom",
+      "water closet"
+    ],
+    "toolbox": [
+      "carpentry",
+      "construction",
+      "tools"
+    ],
+    "tooth": [
+      "cavity",
+      "dentistry",
+      "doctor",
+      "medical",
+      "medicine",
+      "teeth"
+    ],
+    "tornado": [
+      "disaster",
+      "meteorology",
+      "storm",
+      "twister",
+      "wind"
+    ],
+    "tote": [
+      "baggage",
+      "portfolios",
+      "suitcases",
+      "tote-bag",
+      "valises"
+    ],
+    "tote-simple": [
+      "baggage",
+      "portfolios",
+      "suitcases",
+      "tote-bag",
+      "valises"
+    ],
+    "towel": [
+      "bath",
+      "beach",
+      "clothing",
+      "hotel",
+      "linen",
+      "pool",
+      "shower",
+      "swimming"
+    ],
+    "tractor": [
+      "agriculture",
+      "farmer",
+      "farming",
+      "field",
+      "vehicles"
+    ],
+    "trademark": [
+      "intellectual property",
+      "tm",
+      "®",
+      "™"
+    ],
+    "trademark-registered": [
+      "intellectual property",
+      "®",
+      "™"
+    ],
+    "traffic-cone": [
+      "pylon",
+      "safety",
+      "transit",
+      "transportation"
+    ],
+    "traffic-sign": [
+      "road signs",
+      "transit",
+      "transportation"
+    ],
+    "traffic-signal": [
+      "safety",
+      "stop light",
+      "transit",
+      "transportation"
+    ],
+    "train": [
+      "commuter",
+      "light rail",
+      "locations",
+      "places",
+      "public transit",
+      "subway",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "train-regional": [
+      "commuter",
+      "freight",
+      "locations",
+      "places",
+      "public transit",
+      "railroad",
+      "shipping",
+      "subway",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "train-simple": [
+      "commuter",
+      "light rail",
+      "locations",
+      "places",
+      "public transit",
+      "subway",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "tram": [
+      "commuter",
+      "light rail",
+      "locations",
+      "places",
+      "public transit",
+      "railroad",
+      "shipping",
+      "subway",
+      "transportation",
+      "traveling",
+      "vehicles"
+    ],
+    "translate": [
+      "i18n",
+      "internationalization",
+      "languages",
+      "speech",
+      "translation"
+    ],
+    "trash": [
+      "delete",
+      "destroy",
+      "garbage",
+      "recycle",
+      "recycling",
+      "remove"
+    ],
+    "trash-simple": [
+      "delete",
+      "destroy",
+      "garbage",
+      "recycle",
+      "recycling",
+      "remove"
+    ],
+    "tray": [
+      "bin",
+      "inbox",
+      "mailbox"
+    ],
+    "tray-arrow-down": [
+      "archival",
+      "archived",
+      "archiving",
+      "downloaded",
+      "downloading",
+      "inbox",
+      "saved",
+      "saving"
+    ],
+    "tray-arrow-up": [
+      "archival",
+      "outbox",
+      "unarchive",
+      "uploaded",
+      "uploading"
+    ],
+    "treasure-chest": [
+      "gaming",
+      "inventory",
+      "loot",
+      "lootbox",
+      "pirate",
+      "rewards"
+    ],
+    "tree": [
+      "branches",
+      "environmental",
+      "green",
+      "leaves",
+      "plants"
+    ],
+    "tree-evergreen": [
+      "branches",
+      "conifer",
+      "environmental",
+      "green",
+      "leaves",
+      "pine",
+      "plants"
+    ],
+    "tree-palm": [
+      "beach",
+      "branches",
+      "environmental",
+      "green",
+      "leaves",
+      "plants",
+      "tropical"
+    ],
+    "tree-structure": [
+      "charts",
+      "data structures",
+      "family tree",
+      "flowchart",
+      "genealogy",
+      "hierarchy",
+      "taxonomy"
+    ],
+    "tree-view": [
+      "hierarchy"
+    ],
+    "trend-down": [
+      "analysis",
+      "analyze",
+      "arrows",
+      "charts",
+      "decrease",
+      "graphing",
+      "graphs",
+      "statistics"
+    ],
+    "trend-up": [
+      "analysis",
+      "analyze",
+      "arrows",
+      "charts",
+      "graphing",
+      "graphs",
+      "increase",
+      "statistics"
+    ],
+    "triangle": [
+      "3",
+      "polygons",
+      "shapes"
+    ],
+    "triangle-dashed": [
+      "3",
+      "missing",
+      "polygons",
+      "shapes"
+    ],
+    "trolley": [
+      "airport",
+      "baggage",
+      "briefcase",
+      "valise"
+    ],
+    "trolley-suitcase": [
+      "airport",
+      "baggage",
+      "briefcase",
+      "valise"
+    ],
+    "trophy": [
+      "awards",
+      "medals",
+      "prize",
+      "ribbons",
+      "victory",
+      "winning"
+    ],
+    "truck": [
+      "automobile",
+      "cars",
+      "delivery",
+      "shipping",
+      "trucks",
+      "vehicles"
+    ],
+    "truck-trailer": [
+      "automobile",
+      "semi",
+      "shipping",
+      "tractor",
+      "vehicles"
+    ],
+    "tumblr-logo": [
+      "logos",
+      "social media"
+    ],
+    "twitch-logo": [
+      "gaming",
+      "livestream",
+      "logos",
+      "social media",
+      "streaming",
+      "video games"
+    ],
+    "twitter-logo": [
+      "birds",
+      "logos",
+      "social media",
+      "tweets"
+    ],
+    "umbrella": [
+      "insurance",
+      "raining",
+      "rainy"
+    ],
+    "umbrella-simple": [
+      "insurance",
+      "raining",
+      "rainy"
+    ],
+    "union": [
+      "arithmetic",
+      "calculator",
+      "mathematics",
+      "member",
+      "set",
+      "union",
+      "∪"
+    ],
+    "unite": [
+      "combine",
+      "intersecting",
+      "intersection",
+      "join",
+      "merge",
+      "round",
+      "union"
+    ],
+    "unite-square": [
+      "combine",
+      "intersecting",
+      "intersection",
+      "join",
+      "merge",
+      "union"
+    ],
+    "upload": [
+      "archival",
+      "archived",
+      "archiving",
+      "disk",
+      "hard drive",
+      "saved",
+      "saving",
+      "uploaded",
+      "uploading"
+    ],
+    "upload-simple": [
+      "archival",
+      "archived",
+      "archiving",
+      "disk",
+      "hard drive",
+      "saved",
+      "saving",
+      "uploaded",
+      "uploading"
+    ],
+    "usb": [
+      "device",
+      "peripheral",
+      "plug",
+      "port",
+      "serial"
+    ],
+    "user": [
+      "account",
+      "contact",
+      "login",
+      "person",
+      "profile",
+      "users"
+    ],
+    "user-check": [
+      "account",
+      "contact",
+      "login",
+      "person",
+      "profile",
+      "users",
+      "verified"
+    ],
+    "user-circle": [
+      "account",
+      "contact",
+      "login",
+      "person",
+      "profile",
+      "users"
+    ],
+    "user-circle-check": [
+      "account",
+      "contact",
+      "login",
+      "person",
+      "profile",
+      "users",
+      "verified"
+    ],
+    "user-circle-dashed": [
+      "account",
+      "contact",
+      "login",
+      "missing",
+      "pending",
+      "person",
+      "profile",
+      "removed",
+      "users"
+    ],
+    "user-circle-gear": [
+      "account",
+      "contact",
+      "person",
+      "preferences",
+      "profile",
+      "settings",
+      "users"
+    ],
+    "user-circle-minus": [
+      "-",
+      "account",
+      "contact",
+      "delete",
+      "person",
+      "profile",
+      "remove",
+      "users"
+    ],
+    "user-circle-plus": [
+      "+",
+      "account",
+      "add",
+      "contact",
+      "create",
+      "person",
+      "profile",
+      "users"
+    ],
+    "user-focus": [
+      "account",
+      "autofocus",
+      "biometrics",
+      "facial recognition",
+      "identification",
+      "person",
+      "profile"
+    ],
+    "user-gear": [
+      "account",
+      "contact",
+      "person",
+      "preferences",
+      "profile",
+      "settings",
+      "users"
+    ],
+    "user-list": [
+      "accounts",
+      "address book",
+      "members",
+      "person",
+      "profiles",
+      "users"
+    ],
+    "user-minus": [
+      "-",
+      "account",
+      "contact",
+      "delete",
+      "person",
+      "profile",
+      "remove",
+      "users"
+    ],
+    "user-plus": [
+      "+",
+      "account",
+      "add",
+      "contact",
+      "create",
+      "person",
+      "profile",
+      "users"
+    ],
+    "user-rectangle": [
+      "account",
+      "contact",
+      "login",
+      "person",
+      "profile",
+      "users"
+    ],
+    "user-sound": [
+      "person",
+      "profile",
+      "speaking",
+      "speech",
+      "users",
+      "voice"
+    ],
+    "user-square": [
+      "account",
+      "contact",
+      "login",
+      "person",
+      "profile",
+      "users"
+    ],
+    "user-switch": [
+      "account",
+      "login",
+      "logout",
+      "person",
+      "preferences",
+      "profile",
+      "settings",
+      "signin",
+      "signout",
+      "users"
+    ],
+    "users": [
+      "accounts",
+      "contacts",
+      "group",
+      "people",
+      "profiles",
+      "team",
+      "user"
+    ],
+    "users-four": [
+      "accounts",
+      "community",
+      "contacts",
+      "department",
+      "group",
+      "people",
+      "profiles",
+      "team",
+      "user"
+    ],
+    "users-three": [
+      "accounts",
+      "community",
+      "contacts",
+      "group",
+      "people",
+      "profiles",
+      "team",
+      "user"
+    ],
+    "van": [
+      "automobile",
+      "cars",
+      "microbus",
+      "transit",
+      "transportation",
+      "traveling",
+      "vanagon",
+      "vehicles",
+      "westfalia"
+    ],
+    "vault": [
+      "authenticated",
+      "authentication",
+      "bank",
+      "encrypted",
+      "encryption",
+      "locked",
+      "safe",
+      "secured",
+      "security"
+    ],
+    "vector-three": [
+      "3d",
+      "cartesian",
+      "coordinates",
+      "dimensions",
+      "mathematics",
+      "plane",
+      "volume",
+      "xyz"
+    ],
+    "vector-two": [
+      "2d",
+      "cartesian",
+      "coordinates",
+      "dimensions",
+      "mathematics",
+      "plane",
+      "xy"
+    ],
+    "vibrate": [
+      "audio",
+      "calls",
+      "ringer",
+      "silenced",
+      "silent",
+      "viration",
+      "volume"
+    ],
+    "video": [
+      "course",
+      "education",
+      "training",
+      "tutorial"
+    ],
+    "video-camera": [
+      "films",
+      "movies",
+      "recording",
+      "videography"
+    ],
+    "video-camera-slash": [
+      "disabled",
+      "films",
+      "movies",
+      "recording",
+      "videography"
+    ],
+    "video-conference": [
+      "discord",
+      "facetime",
+      "meeting",
+      "skype",
+      "video call",
+      "zoom"
+    ],
+    "vignette": [
+      "analog",
+      "darkroom",
+      "movie",
+      "photography"
+    ],
+    "vinyl-record": [
+      "album",
+      "audio",
+      "ep",
+      "lp",
+      "music",
+      "recording"
+    ],
+    "virtual-reality": [
+      "headset",
+      "metaverse",
+      "virtual reality",
+      "vr"
+    ],
+    "virus": [
+      "disease",
+      "germs",
+      "illness"
+    ],
+    "visor": [
+      "goggles",
+      "vision"
+    ],
+    "voicemail": [
+      "landline",
+      "missed",
+      "phonecalls",
+      "recording",
+      "telephone"
+    ],
+    "volleyball": [
+      "sports"
+    ],
+    "wall": [
+      "blocks",
+      "bricks",
+      "firewall",
+      "secured",
+      "security"
+    ],
+    "wallet": [
+      "money",
+      "paying",
+      "payment",
+      "purchase"
+    ],
+    "warehouse": [
+      "buildings",
+      "industry",
+      "locations",
+      "manufacture",
+      "places",
+      "storage"
+    ],
+    "warning": [
+      "alert",
+      "caution",
+      "danger",
+      "dangerous",
+      "errors"
+    ],
+    "warning-circle": [
+      "alert",
+      "caution",
+      "danger",
+      "dangerous",
+      "errors",
+      "round"
+    ],
+    "warning-diamond": [
+      "alert",
+      "caution",
+      "danger",
+      "dangerous",
+      "errors"
+    ],
+    "warning-octagon": [
+      "8",
+      "alert",
+      "caution",
+      "danger",
+      "dangerous",
+      "eight",
+      "errors"
+    ],
+    "washing-machine": [
+      "cleaning",
+      "clothing",
+      "laundry"
+    ],
+    "watch": [
+      "alarm",
+      "clock",
+      "events",
+      "schedule",
+      "timer",
+      "times",
+      "wearable",
+      "wristwatch"
+    ],
+    "wave-sawtooth": [
+      "audio",
+      "music",
+      "sound",
+      "synth",
+      "synthesizer",
+      "waveform"
+    ],
+    "wave-sine": [
+      "audio",
+      "music",
+      "sound",
+      "synth",
+      "synthesizer",
+      "waveform"
+    ],
+    "wave-square": [
+      "audio",
+      "music",
+      "sound",
+      "synth",
+      "synthesizer",
+      "waveform"
+    ],
+    "wave-triangle": [
+      "audio",
+      "music",
+      "sound",
+      "synth",
+      "synthesizer",
+      "waveform"
+    ],
+    "waveform": [
+      "audio",
+      "music",
+      "sound",
+      "spectrograph",
+      "spectrum"
+    ],
+    "waveform-slash": [
+      "audio",
+      "music",
+      "sound",
+      "spectrograph",
+      "spectrum"
+    ],
+    "waves": [
+      "ocean",
+      "surf",
+      "tides"
+    ],
+    "webcam": [
+      "camera",
+      "video conference"
+    ],
+    "webcam-slash": [
+      "camera",
+      "video conference"
+    ],
+    "webhooks-logo": [
+      "api"
+    ],
+    "wechat-logo": [
+      "logos",
+      "weixin"
+    ],
+    "whatsapp-logo": [
+      "logos",
+      "messages",
+      "messaging"
+    ],
+    "wheelchair": [
+      "a11y",
+      "accessibility",
+      "accessible",
+      "differently abled",
+      "disabled",
+      "handicapped",
+      "medical"
+    ],
+    "wheelchair-motion": [
+      "a11y",
+      "accessibility",
+      "accessible",
+      "differently abled",
+      "disabled",
+      "handicapped",
+      "medical"
+    ],
+    "wifi-high": [
+      "connection",
+      "connectivity",
+      "internet",
+      "network",
+      "wireless"
+    ],
+    "wifi-low": [
+      "connection",
+      "connectivity",
+      "internet",
+      "network",
+      "wireless"
+    ],
+    "wifi-medium": [
+      "connection",
+      "connectivity",
+      "internet",
+      "network",
+      "wireless"
+    ],
+    "wifi-none": [
+      "connection",
+      "connectivity",
+      "internet",
+      "network",
+      "wireless"
+    ],
+    "wifi-slash": [
+      "connection",
+      "connectivity",
+      "disabled",
+      "disconnected",
+      "internet",
+      "network",
+      "wireless"
+    ],
+    "wifi-x": [
+      "connection",
+      "connectivity",
+      "disconnected",
+      "errors",
+      "internet",
+      "network",
+      "wireless"
+    ],
+    "wind": [
+      "air",
+      "blustery",
+      "gusty",
+      "meteorology",
+      "stormy",
+      "windy"
+    ],
+    "windmill": [
+      "buildings",
+      "countryside",
+      "energy",
+      "green",
+      "landscape",
+      "power",
+      "renewable",
+      "sustainability",
+      "turbine"
+    ],
+    "windows-logo": [
+      "computers",
+      "microsoft"
+    ],
+    "wine": [
+      "bars",
+      "beverages",
+      "dining",
+      "drinks",
+      "food",
+      "locations",
+      "places",
+      "restaurants",
+      "vineyard"
+    ],
+    "wrench": [
+      "machinery",
+      "mechanical",
+      "preferences",
+      "repairs",
+      "settings",
+      "setup",
+      "tools"
+    ],
+    "x": [
+      "arithmetic",
+      "calculator",
+      "cancelled",
+      "closed",
+      "dismissed",
+      "mathematics",
+      "mulitplication",
+      "multiply",
+      "product",
+      "times",
+      "×"
+    ],
+    "x-circle": [
+      "cancelled",
+      "closed",
+      "dismissed",
+      "round"
+    ],
+    "x-logo": [
+      "logos",
+      "social media",
+      "tweets",
+      "twitter"
+    ],
+    "x-square": [
+      "cancelled",
+      "closed",
+      "dismissed"
+    ],
+    "yarn": [
+      "knitting",
+      "sewing"
+    ],
+    "yin-yang": [
+      "black",
+      "evil",
+      "good",
+      "symbol",
+      "white"
+    ],
+    "youtube-logo": [
+      "google",
+      "logos",
+      "movies",
+      "social media",
+      "videos"
+    ]
+  },
+  "aliases": {},
+  "deprecated": []
+}

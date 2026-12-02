@@ -1,0 +1,10555 @@
+{
+  "name": "Simple Icons",
+  "description": "Logos of popular brands, one colour. Brand logos are trademarks of their owners.",
+  "license": "CC0-1.0",
+  "authors": [
+    {
+      "name": "Simple Icons Collaborators",
+      "url": "https://simpleicons.org"
+    }
+  ],
+  "source": "https://github.com/simple-icons/simple-icons",
+  "tags": {
+    "42": [
+      "42"
+    ],
+    "1001tracklists": [
+      "1001tracklists"
+    ],
+    "1and1": [
+      "1&1"
+    ],
+    "1dot1dot1dot1": [
+      "1.1.1.1"
+    ],
+    "1panel": [
+      "1panel"
+    ],
+    "1password": [
+      "1password"
+    ],
+    "2fas": [
+      "2fas"
+    ],
+    "2k": [
+      "2k"
+    ],
+    "30secondsofcode": [
+      "30 seconds of code"
+    ],
+    "365datascience": [
+      "365 data science"
+    ],
+    "3m": [
+      "3m"
+    ],
+    "4chan": [
+      "4chan"
+    ],
+    "4d": [
+      "4d"
+    ],
+    "500px": [
+      "500px"
+    ],
+    "7zip": [
+      "7zip"
+    ],
+    "99designs": [
+      "99designs"
+    ],
+    "9gag": [
+      "9gag"
+    ],
+    "abb": [
+      "abb"
+    ],
+    "abbott": [
+      "abbott"
+    ],
+    "abbvie": [
+      "abbvie"
+    ],
+    "abdownloadmanager": [
+      "ab download manager",
+      "abdm"
+    ],
+    "aboutdotme": [
+      "about.me"
+    ],
+    "abstract": [
+      "abstract"
+    ],
+    "abusedotch": [
+      "abuse.ch"
+    ],
+    "academia": [
+      "academia"
+    ],
+    "accenture": [
+      "accenture"
+    ],
+    "accusoft": [
+      "accusoft"
+    ],
+    "accuweather": [
+      "accuweather"
+    ],
+    "acer": [
+      "acer"
+    ],
+    "acm": [
+      "acm"
+    ],
+    "acode": [
+      "acode"
+    ],
+    "actigraph": [
+      "actigraph"
+    ],
+    "activeloop": [
+      "activeloop"
+    ],
+    "activision": [
+      "activision"
+    ],
+    "activitypub": [
+      "activitypub"
+    ],
+    "actix": [
+      "actix"
+    ],
+    "actualbudget": [
+      "actual budget"
+    ],
+    "acura": [
+      "acura"
+    ],
+    "ada": [
+      "ada"
+    ],
+    "adafruit": [
+      "adafruit"
+    ],
+    "adaway": [
+      "adaway"
+    ],
+    "adblock": [
+      "adblock"
+    ],
+    "adblockplus": [
+      "adblock plus"
+    ],
+    "addydotio": [
+      "addy.io"
+    ],
+    "adguard": [
+      "adguard"
+    ],
+    "adidas": [
+      "adidas"
+    ],
+    "adminer": [
+      "adminer"
+    ],
+    "adonisjs": [
+      "adonisjs"
+    ],
+    "adp": [
+      "adp"
+    ],
+    "adroll": [
+      "adroll"
+    ],
+    "adventofcode": [
+      "advent of code"
+    ],
+    "adyen": [
+      "adyen"
+    ],
+    "aegisauthenticator": [
+      "aegis authenticator"
+    ],
+    "aeroflot": [
+      "aeroflot"
+    ],
+    "aeromexico": [
+      "aeroméxico"
+    ],
+    "afdian": [
+      "afdian"
+    ],
+    "affine": [
+      "affine"
+    ],
+    "aframe": [
+      "a-frame"
+    ],
+    "afterpay": [
+      "afterpay"
+    ],
+    "aftership": [
+      "aftership"
+    ],
+    "agentskills": [
+      "agent skills"
+    ],
+    "agora": [
+      "agora"
+    ],
+    "aib": [
+      "aib",
+      "allied irish banks"
+    ],
+    "aidungeon": [
+      "ai dungeon"
+    ],
+    "aiohttp": [
+      "aiohttp"
+    ],
+    "aiqfome": [
+      "aiqfome"
+    ],
+    "airasia": [
+      "airasia"
+    ],
+    "airbnb": [
+      "airbnb"
+    ],
+    "airbrake": [
+      "airbrake"
+    ],
+    "airbus": [
+      "airbus"
+    ],
+    "airbyte": [
+      "airbyte"
+    ],
+    "aircall": [
+      "aircall"
+    ],
+    "aircanada": [
+      "air canada"
+    ],
+    "airchina": [
+      "air china"
+    ],
+    "airfrance": [
+      "air france"
+    ],
+    "airindia": [
+      "air india"
+    ],
+    "airplayaudio": [
+      "airplay audio"
+    ],
+    "airplayvideo": [
+      "airplay video"
+    ],
+    "airserbia": [
+      "air serbia"
+    ],
+    "airtable": [
+      "airtable"
+    ],
+    "airtel": [
+      "airtel"
+    ],
+    "airtransat": [
+      "air transat"
+    ],
+    "aisdk": [
+      "ai sdk"
+    ],
+    "ajv": [
+      "ajv"
+    ],
+    "akamai": [
+      "akamai"
+    ],
+    "akasaair": [
+      "akasa air"
+    ],
+    "akaunting": [
+      "akaunting"
+    ],
+    "akiflow": [
+      "akiflow"
+    ],
+    "alacritty": [
+      "alacritty"
+    ],
+    "alamy": [
+      "alamy"
+    ],
+    "albertheijn": [
+      "albert heijn"
+    ],
+    "albumoftheyear": [
+      "album of the year"
+    ],
+    "alby": [
+      "alby"
+    ],
+    "alchemy": [
+      "alchemy"
+    ],
+    "aldinord": [
+      "aldi nord"
+    ],
+    "aldisud": [
+      "aldi süd"
+    ],
+    "alfred": [
+      "alfred"
+    ],
+    "algolia": [
+      "algolia"
+    ],
+    "algorand": [
+      "algorand"
+    ],
+    "alibabacloud": [
+      "alibaba cloud"
+    ],
+    "alibabadotcom": [
+      "alibaba.com"
+    ],
+    "alienware": [
+      "alienware"
+    ],
+    "aliexpress": [
+      "aliexpress"
+    ],
+    "alipay": [
+      "alipay"
+    ],
+    "alist": [
+      "alist"
+    ],
+    "allegro": [
+      "allegro"
+    ],
+    "alliedmodders": [
+      "alliedmodders"
+    ],
+    "alltrails": [
+      "alltrails"
+    ],
+    "almalinux": [
+      "almalinux"
+    ],
+    "alphaxiv": [
+      "alphaxiv"
+    ],
+    "alpinedotjs": [
+      "alpine.js"
+    ],
+    "alpinelinux": [
+      "alpine linux"
+    ],
+    "alternativeto": [
+      "alternativeto"
+    ],
+    "alwaysdata": [
+      "alwaysdata"
+    ],
+    "amd": [
+      "amd"
+    ],
+    "ameba": [
+      "ameba",
+      "ameba blog",
+      "ameblo"
+    ],
+    "americanairlines": [
+      "american airlines"
+    ],
+    "americanexpress": [
+      "american express"
+    ],
+    "amg": [
+      "amg"
+    ],
+    "amp": [
+      "amp"
+    ],
+    "amul": [
+      "amul"
+    ],
+    "ana": [
+      "ana"
+    ],
+    "anaconda": [
+      "anaconda"
+    ],
+    "analogue": [
+      "analogue"
+    ],
+    "andela": [
+      "andela"
+    ],
+    "android": [
+      "android"
+    ],
+    "androidauto": [
+      "android auto"
+    ],
+    "androidstudio": [
+      "android studio"
+    ],
+    "angular": [
+      "angular"
+    ],
+    "anichart": [
+      "anichart"
+    ],
+    "anilist": [
+      "anilist"
+    ],
+    "animalplanet": [
+      "animal planet"
+    ],
+    "animedotjs": [
+      "anime.js"
+    ],
+    "ankermake": [
+      "ankermake"
+    ],
+    "anki": [
+      "anki"
+    ],
+    "ansible": [
+      "ansible"
+    ],
+    "answer": [
+      "answer"
+    ],
+    "ansys": [
+      "ansys"
+    ],
+    "anta": [
+      "anta"
+    ],
+    "antdesign": [
+      "ant design"
+    ],
+    "antena3": [
+      "antena 3"
+    ],
+    "antennapod": [
+      "antennapod"
+    ],
+    "anthropic": [
+      "anthropic"
+    ],
+    "antv": [
+      "antv"
+    ],
+    "anycubic": [
+      "anycubic"
+    ],
+    "anydesk": [
+      "anydesk"
+    ],
+    "anytype": [
+      "anytype"
+    ],
+    "apache": [
+      "apache"
+    ],
+    "apacheairflow": [
+      "apache airflow"
+    ],
+    "apacheant": [
+      "apache ant"
+    ],
+    "apachearrow": [
+      "apache arrow"
+    ],
+    "apacheavro": [
+      "apache avro"
+    ],
+    "apachecassandra": [
+      "apache cassandra"
+    ],
+    "apachecloudstack": [
+      "apache cloudstack"
+    ],
+    "apachecordova": [
+      "apache cordova"
+    ],
+    "apachecouchdb": [
+      "apache couchdb"
+    ],
+    "apachedolphinscheduler": [
+      "apache dolphinscheduler"
+    ],
+    "apachedoris": [
+      "apache doris"
+    ],
+    "apachedruid": [
+      "apache druid"
+    ],
+    "apacheecharts": [
+      "apache echarts"
+    ],
+    "apacheflink": [
+      "apache flink"
+    ],
+    "apachefreemarker": [
+      "apache freemarker"
+    ],
+    "apachegroovy": [
+      "apache groovy"
+    ],
+    "apacheguacamole": [
+      "apache guacamole"
+    ],
+    "apachehadoop": [
+      "apache hadoop"
+    ],
+    "apachehbase": [
+      "apache hbase"
+    ],
+    "apachehive": [
+      "apache hive"
+    ],
+    "apachejmeter": [
+      "apache jmeter"
+    ],
+    "apachekafka": [
+      "apache kafka"
+    ],
+    "apachekylin": [
+      "apache kylin"
+    ],
+    "apachelucene": [
+      "apache lucene"
+    ],
+    "apachemaven": [
+      "apache maven"
+    ],
+    "apachenetbeanside": [
+      "apache netbeans ide"
+    ],
+    "apachenifi": [
+      "apache nifi"
+    ],
+    "apacheopenoffice": [
+      "apache openoffice"
+    ],
+    "apacheparquet": [
+      "apache parquet"
+    ],
+    "apachepdfbox": [
+      "apache pdfbox"
+    ],
+    "apachepulsar": [
+      "apache pulsar"
+    ],
+    "apacherocketmq": [
+      "apache rocketmq"
+    ],
+    "apachesolr": [
+      "apache solr"
+    ],
+    "apachespark": [
+      "apache spark"
+    ],
+    "apachestorm": [
+      "apache storm"
+    ],
+    "apachesuperset": [
+      "apache superset"
+    ],
+    "apachetomcat": [
+      "apache tomcat"
+    ],
+    "aparat": [
+      "aparat"
+    ],
+    "apifox": [
+      "apifox"
+    ],
+    "apmterminals": [
+      "apm terminals"
+    ],
+    "apollographql": [
+      "apollo graphql"
+    ],
+    "apostrophe": [
+      "apostrophe"
+    ],
+    "appgallery": [
+      "appgallery",
+      "huawei appgallery"
+    ],
+    "appian": [
+      "appian"
+    ],
+    "appimage": [
+      "appimage"
+    ],
+    "appium": [
+      "appium"
+    ],
+    "apple": [
+      "apple"
+    ],
+    "applearcade": [
+      "apple arcade"
+    ],
+    "applemusic": [
+      "apple music"
+    ],
+    "applenews": [
+      "apple news"
+    ],
+    "applepay": [
+      "apple pay"
+    ],
+    "applepodcasts": [
+      "apple podcasts"
+    ],
+    "appletv": [
+      "apple tv"
+    ],
+    "appmanager": [
+      "appmanager"
+    ],
+    "appsignal": [
+      "appsignal"
+    ],
+    "appsmith": [
+      "appsmith"
+    ],
+    "appstore": [
+      "app store"
+    ],
+    "appveyor": [
+      "appveyor"
+    ],
+    "appwrite": [
+      "appwrite"
+    ],
+    "aqua": [
+      "aqua"
+    ],
+    "aral": [
+      "aral"
+    ],
+    "arangodb": [
+      "arangodb"
+    ],
+    "arc": [
+      "arc"
+    ],
+    "arcgis": [
+      "arcgis"
+    ],
+    "archicad": [
+      "archicad"
+    ],
+    "archiveofourown": [
+      "archive of our own"
+    ],
+    "archlinux": [
+      "arch linux"
+    ],
+    "ardour": [
+      "ardour"
+    ],
+    "arduino": [
+      "arduino"
+    ],
+    "argo": [
+      "argo"
+    ],
+    "argos": [
+      "argos"
+    ],
+    "ariakit": [
+      "ariakit"
+    ],
+    "arkecosystem": [
+      "ark ecosystem"
+    ],
+    "arlo": [
+      "arlo"
+    ],
+    "arm": [
+      "arm"
+    ],
+    "armkeil": [
+      "arm keil"
+    ],
+    "arstechnica": [
+      "ars technica"
+    ],
+    "artifacthub": [
+      "artifact hub"
+    ],
+    "artixlinux": [
+      "artix linux"
+    ],
+    "artstation": [
+      "artstation"
+    ],
+    "arxiv": [
+      "arxiv"
+    ],
+    "asahilinux": [
+      "asahi linux"
+    ],
+    "asana": [
+      "asana"
+    ],
+    "asciidoctor": [
+      "asciidoctor"
+    ],
+    "asciinema": [
+      "asciinema"
+    ],
+    "asda": [
+      "asda"
+    ],
+    "aseprite": [
+      "aseprite"
+    ],
+    "aspire": [
+      "aspire"
+    ],
+    "assemblyscript": [
+      "assemblyscript"
+    ],
+    "asterisk": [
+      "asterisk"
+    ],
+    "astonmartin": [
+      "aston martin"
+    ],
+    "astra": [
+      "astra"
+    ],
+    "astral": [
+      "astral"
+    ],
+    "astro": [
+      "astro"
+    ],
+    "asus": [
+      "asus"
+    ],
+    "atandt": [
+      "at&t"
+    ],
+    "atari": [
+      "atari"
+    ],
+    "atlasos": [
+      "atlasos"
+    ],
+    "atlassian": [
+      "atlassian"
+    ],
+    "atomgit": [
+      "atomgit"
+    ],
+    "auchan": [
+      "auchan"
+    ],
+    "audacity": [
+      "audacity"
+    ],
+    "audi": [
+      "audi"
+    ],
+    "audible": [
+      "audible"
+    ],
+    "audiobookshelf": [
+      "audiobookshelf"
+    ],
+    "audioboom": [
+      "audioboom"
+    ],
+    "audiomack": [
+      "audiomack"
+    ],
+    "audiotechnica": [
+      "audio-technica"
+    ],
+    "aurelia": [
+      "aurelia"
+    ],
+    "autentique": [
+      "autentique"
+    ],
+    "auth0": [
+      "auth0"
+    ],
+    "authelia": [
+      "authelia"
+    ],
+    "authentik": [
+      "authentik"
+    ],
+    "autocad": [
+      "autocad"
+    ],
+    "autocannon": [
+      "autocannon"
+    ],
+    "autodesk": [
+      "autodesk"
+    ],
+    "autodeskmaya": [
+      "autodesk maya"
+    ],
+    "autodeskrevit": [
+      "autodesk revit"
+    ],
+    "autohotkey": [
+      "autohotkey"
+    ],
+    "autoit": [
+      "autoit"
+    ],
+    "automattic": [
+      "automattic"
+    ],
+    "autoprefixer": [
+      "autoprefixer"
+    ],
+    "autozone": [
+      "autozone"
+    ],
+    "avajs": [
+      "avajs"
+    ],
+    "avaloniaui": [
+      "avaloniaui"
+    ],
+    "avast": [
+      "avast"
+    ],
+    "avianca": [
+      "avianca"
+    ],
+    "avira": [
+      "avira"
+    ],
+    "avm": [
+      "avm"
+    ],
+    "await": [
+      "await"
+    ],
+    "awesomelists": [
+      "awesome lists"
+    ],
+    "awesomewm": [
+      "awesomewm"
+    ],
+    "awwwards": [
+      "awwwards"
+    ],
+    "axios": [
+      "axios"
+    ],
+    "axisbank": [
+      "axis bank"
+    ],
+    "b4x": [
+      "b4x"
+    ],
+    "babel": [
+      "babel"
+    ],
+    "babelio": [
+      "babelio"
+    ],
+    "babylondotjs": [
+      "babylon.js"
+    ],
+    "backblaze": [
+      "backblaze"
+    ],
+    "backbone": [
+      "backbone"
+    ],
+    "backbonedotjs": [
+      "backbone.js"
+    ],
+    "backendless": [
+      "backendless"
+    ],
+    "backstage": [
+      "backstage"
+    ],
+    "backstage-casting": [
+      "backstage"
+    ],
+    "badoo": [
+      "badoo"
+    ],
+    "baidu": [
+      "baidu"
+    ],
+    "bakalari": [
+      "bakaláři"
+    ],
+    "bamboo": [
+      "bamboo"
+    ],
+    "bambulab": [
+      "bambu lab"
+    ],
+    "bandcamp": [
+      "bandcamp"
+    ],
+    "bandlab": [
+      "bandlab"
+    ],
+    "bandrautomation": [
+      "b&r automation"
+    ],
+    "bandsintown": [
+      "bandsintown"
+    ],
+    "bankofamerica": [
+      "bank of america"
+    ],
+    "barclays": [
+      "barclays"
+    ],
+    "baremetrics": [
+      "baremetrics"
+    ],
+    "barmenia": [
+      "barmenia"
+    ],
+    "basecamp": [
+      "basecamp"
+    ],
+    "baserow": [
+      "baserow"
+    ],
+    "baseui": [
+      "base ui"
+    ],
+    "basicattentiontoken": [
+      "basic attention token",
+      "bat"
+    ],
+    "bastyon": [
+      "bastyon",
+      "pocketnet"
+    ],
+    "bat": [
+      "bat"
+    ],
+    "bata": [
+      "bata"
+    ],
+    "battledotnet": [
+      "battle.net"
+    ],
+    "bazel": [
+      "bazel"
+    ],
+    "beatport": [
+      "beatport"
+    ],
+    "beats": [
+      "beats"
+    ],
+    "beatsbydre": [
+      "beats by dre"
+    ],
+    "beatstars": [
+      "beatstars"
+    ],
+    "beekeeperstudio": [
+      "beekeeper studio"
+    ],
+    "behance": [
+      "behance"
+    ],
+    "beijingsubway": [
+      "beijing subway"
+    ],
+    "bem": [
+      "bem"
+    ],
+    "bentley": [
+      "bentley"
+    ],
+    "bento": [
+      "bento"
+    ],
+    "bentobox": [
+      "bentobox"
+    ],
+    "bentoml": [
+      "bentoml"
+    ],
+    "bereal": [
+      "bereal"
+    ],
+    "betfair": [
+      "betfair"
+    ],
+    "betterauth": [
+      "better auth"
+    ],
+    "betterdiscord": [
+      "betterdiscord"
+    ],
+    "betterstack": [
+      "better stack"
+    ],
+    "bevy": [
+      "bevy"
+    ],
+    "bigbasket": [
+      "bigbasket"
+    ],
+    "bigbluebutton": [
+      "bigbluebutton"
+    ],
+    "bigcartel": [
+      "big cartel"
+    ],
+    "bigcommerce": [
+      "bigcommerce"
+    ],
+    "bilibili": [
+      "bilibili"
+    ],
+    "billboard": [
+      "billboard"
+    ],
+    "bim": [
+      "bim"
+    ],
+    "binance": [
+      "binance"
+    ],
+    "bioconductor": [
+      "bioconductor"
+    ],
+    "biolink": [
+      "bio link"
+    ],
+    "biome": [
+      "biome"
+    ],
+    "bisecthosting": [
+      "bisecthosting"
+    ],
+    "bit": [
+      "bit"
+    ],
+    "bitbucket": [
+      "bitbucket"
+    ],
+    "bitcoin": [
+      "bitcoin"
+    ],
+    "bitcoincash": [
+      "bitcoin cash"
+    ],
+    "bitcoinsv": [
+      "bitcoin sv"
+    ],
+    "bitcomet": [
+      "bitcomet"
+    ],
+    "bitdefender": [
+      "bitdefender"
+    ],
+    "bitly": [
+      "bitly"
+    ],
+    "bitrise": [
+      "bitrise"
+    ],
+    "bitsy": [
+      "bitsy"
+    ],
+    "bittorrent": [
+      "bittorrent"
+    ],
+    "bitwarden": [
+      "bitwarden"
+    ],
+    "bitwig": [
+      "bitwig"
+    ],
+    "black": [
+      "black"
+    ],
+    "blackberry": [
+      "blackberry"
+    ],
+    "blackmagicdesign": [
+      "blackmagic design"
+    ],
+    "blazemeter": [
+      "blazemeter"
+    ],
+    "blazor": [
+      "blazor"
+    ],
+    "blender": [
+      "blender"
+    ],
+    "blibli": [
+      "blibli"
+    ],
+    "blockbench": [
+      "blockbench"
+    ],
+    "blockchaindotcom": [
+      "blockchain.com"
+    ],
+    "blogger": [
+      "blogger"
+    ],
+    "bloglovin": [
+      "bloglovin"
+    ],
+    "blueprint": [
+      "blueprint"
+    ],
+    "bluesky": [
+      "bluesky",
+      "bsky"
+    ],
+    "bluesound": [
+      "bluesound"
+    ],
+    "bluetooth": [
+      "bluetooth"
+    ],
+    "bmcsoftware": [
+      "bmc software"
+    ],
+    "bmw": [
+      "bmw"
+    ],
+    "bnbchain": [
+      "bnb chain"
+    ],
+    "boardgamegeek": [
+      "boardgamegeek"
+    ],
+    "boat": [
+      "boat"
+    ],
+    "boehringeringelheim": [
+      "boehringer ingelheim"
+    ],
+    "boeing": [
+      "boeing"
+    ],
+    "bohemiainteractive": [
+      "bohemia interactive"
+    ],
+    "bombardier": [
+      "bombardier"
+    ],
+    "bookalope": [
+      "bookalope"
+    ],
+    "bookbub": [
+      "bookbub"
+    ],
+    "bookingdotcom": [
+      "booking.com"
+    ],
+    "bookmeter": [
+      "bookmeter"
+    ],
+    "bookmyshow": [
+      "bookmyshow"
+    ],
+    "bookstack": [
+      "bookstack"
+    ],
+    "boost": [
+      "boost"
+    ],
+    "boosty": [
+      "boosty"
+    ],
+    "boots": [
+      "boots"
+    ],
+    "bootstrap": [
+      "bootstrap"
+    ],
+    "borgbackup": [
+      "borgbackup"
+    ],
+    "bosch": [
+      "bosch"
+    ],
+    "bose": [
+      "bose"
+    ],
+    "botblecms": [
+      "botble cms"
+    ],
+    "boulanger": [
+      "boulanger"
+    ],
+    "bower": [
+      "bower"
+    ],
+    "box": [
+      "box"
+    ],
+    "boxysvg": [
+      "boxy svg"
+    ],
+    "braintree": [
+      "braintree"
+    ],
+    "braintrust": [
+      "braintrust"
+    ],
+    "brandfetch": [
+      "brandfetch"
+    ],
+    "brandfolder": [
+      "brandfolder"
+    ],
+    "brave": [
+      "brave"
+    ],
+    "breaker": [
+      "breaker"
+    ],
+    "brenntag": [
+      "brenntag"
+    ],
+    "brevo": [
+      "brevo"
+    ],
+    "brex": [
+      "brex"
+    ],
+    "bricks": [
+      "bricks"
+    ],
+    "britishairways": [
+      "british airways"
+    ],
+    "broadcom": [
+      "broadcom"
+    ],
+    "browserslist": [
+      "browserslist"
+    ],
+    "bruno": [
+      "bruno"
+    ],
+    "bsd": [
+      "bsd"
+    ],
+    "bspwm": [
+      "bspwm"
+    ],
+    "bt": [
+      "bt"
+    ],
+    "buddy": [
+      "buddy"
+    ],
+    "budibase": [
+      "budibase"
+    ],
+    "buefy": [
+      "buefy"
+    ],
+    "buffer": [
+      "buffer"
+    ],
+    "bugatti": [
+      "bugatti"
+    ],
+    "bugcrowd": [
+      "bugcrowd"
+    ],
+    "buhl": [
+      "buhl"
+    ],
+    "buildkite": [
+      "buildkite"
+    ],
+    "builtbybit": [
+      "builtbybit"
+    ],
+    "bukalapak": [
+      "bukalapak"
+    ],
+    "bulma": [
+      "bulma"
+    ],
+    "bun": [
+      "bun"
+    ],
+    "bungie": [
+      "bungie"
+    ],
+    "bunnydotnet": [
+      "bunny.net"
+    ],
+    "bunq": [
+      "bunq"
+    ],
+    "burgerking": [
+      "burger king"
+    ],
+    "burpsuite": [
+      "burp suite"
+    ],
+    "burton": [
+      "burton"
+    ],
+    "buymeacoffee": [
+      "buy me a coffee"
+    ],
+    "buysellads": [
+      "buysellads"
+    ],
+    "buzzfeed": [
+      "buzzfeed"
+    ],
+    "bvg": [
+      "berliner verkehrsbetriebe",
+      "bvg"
+    ],
+    "byjus": [
+      "byju's"
+    ],
+    "bytedance": [
+      "bytedance"
+    ],
+    "c": [
+      "c"
+    ],
+    "cachet": [
+      "cachet"
+    ],
+    "cachyos": [
+      "cachyos"
+    ],
+    "caddy": [
+      "caddy"
+    ],
+    "cadillac": [
+      "cadillac"
+    ],
+    "cafepress": [
+      "cafepress"
+    ],
+    "cairographics": [
+      "cairo graphics"
+    ],
+    "cairometro": [
+      "cairo metro"
+    ],
+    "caixabank": [
+      "caixabank"
+    ],
+    "cakephp": [
+      "cakephp"
+    ],
+    "caldotcom": [
+      "cal.com"
+    ],
+    "calendly": [
+      "calendly"
+    ],
+    "calibreweb": [
+      "calibre-web"
+    ],
+    "campaignmonitor": [
+      "campaign monitor"
+    ],
+    "camunda": [
+      "camunda"
+    ],
+    "canonical": [
+      "canonical"
+    ],
+    "canvas": [
+      "canvas"
+    ],
+    "capacitor": [
+      "capacitor"
+    ],
+    "caprover": [
+      "caprover"
+    ],
+    "cardano": [
+      "cardano"
+    ],
+    "cardmarket": [
+      "cardmarket"
+    ],
+    "carlsberggroup": [
+      "carlsberg group"
+    ],
+    "carrd": [
+      "carrd"
+    ],
+    "carrefour": [
+      "carrefour"
+    ],
+    "carthrottle": [
+      "car throttle"
+    ],
+    "carto": [
+      "carto"
+    ],
+    "cashapp": [
+      "cash app"
+    ],
+    "castbox": [
+      "castbox"
+    ],
+    "castorama": [
+      "castorama"
+    ],
+    "castro": [
+      "castro"
+    ],
+    "caterpillar": [
+      "caterpillar"
+    ],
+    "cbc": [
+      "canadian broadcasting company",
+      "cbc"
+    ],
+    "cbs": [
+      "cbs"
+    ],
+    "ccc": [
+      "ccc",
+      "china compulsory certificate"
+    ],
+    "ccleaner": [
+      "ccleaner"
+    ],
+    "cdprojekt": [
+      "cd projekt"
+    ],
+    "ce": [
+      "ce"
+    ],
+    "celery": [
+      "celery"
+    ],
+    "celestron": [
+      "celestron"
+    ],
+    "centos": [
+      "centos"
+    ],
+    "ceph": [
+      "ceph"
+    ],
+    "cesium": [
+      "cesium"
+    ],
+    "chai": [
+      "chai"
+    ],
+    "chainguard": [
+      "chainguard"
+    ],
+    "chainlink": [
+      "chainlink"
+    ],
+    "chakraui": [
+      "chakra ui"
+    ],
+    "changedetection": [
+      "change detection"
+    ],
+    "channel4": [
+      "channel 4"
+    ],
+    "charles": [
+      "charles"
+    ],
+    "chartdotjs": [
+      "chart.js"
+    ],
+    "chartmogul": [
+      "chartmogul"
+    ],
+    "chase": [
+      "chase"
+    ],
+    "chatbot": [
+      "chatbot"
+    ],
+    "chatwoot": [
+      "chatwoot"
+    ],
+    "checkio": [
+      "checkio"
+    ],
+    "checkmarx": [
+      "checkmarx"
+    ],
+    "checkmk": [
+      "checkmk"
+    ],
+    "chedraui": [
+      "chedraui"
+    ],
+    "cheerio": [
+      "cheerio"
+    ],
+    "chef": [
+      "chef"
+    ],
+    "chemex": [
+      "chemex"
+    ],
+    "chessdotcom": [
+      "chess.com"
+    ],
+    "chevrolet": [
+      "chevrolet"
+    ],
+    "chianetwork": [
+      "chia network"
+    ],
+    "chinaeasternairlines": [
+      "china eastern airlines"
+    ],
+    "chinarailway": [
+      "china railway"
+    ],
+    "chinasouthernairlines": [
+      "china southern airlines"
+    ],
+    "chocolatey": [
+      "chocolatey"
+    ],
+    "chromatic": [
+      "chromatic"
+    ],
+    "chromewebstore": [
+      "chrome web store"
+    ],
+    "chrysler": [
+      "chrysler"
+    ],
+    "chupachups": [
+      "chupa chups"
+    ],
+    "cilium": [
+      "cilium"
+    ],
+    "cinema4d": [
+      "cinema 4d"
+    ],
+    "cinnamon": [
+      "cinnamon"
+    ],
+    "cinny": [
+      "cinny"
+    ],
+    "circle": [
+      "circle"
+    ],
+    "circleci": [
+      "circleci"
+    ],
+    "circuitverse": [
+      "circuitverse"
+    ],
+    "cirrusci": [
+      "cirrus ci"
+    ],
+    "cisco": [
+      "cisco"
+    ],
+    "citrix": [
+      "citrix"
+    ],
+    "citroen": [
+      "citroën"
+    ],
+    "civicrm": [
+      "civicrm"
+    ],
+    "civo": [
+      "civo"
+    ],
+    "clarifai": [
+      "clarifai"
+    ],
+    "claris": [
+      "claris"
+    ],
+    "clarivate": [
+      "clarivate"
+    ],
+    "claude": [
+      "claude"
+    ],
+    "claudecode": [
+      "claude code"
+    ],
+    "clerk": [
+      "clerk"
+    ],
+    "clevercloud": [
+      "clever cloud"
+    ],
+    "clickhouse": [
+      "clickhouse"
+    ],
+    "clickup": [
+      "clickup"
+    ],
+    "cline": [
+      "cline"
+    ],
+    "clion": [
+      "clion"
+    ],
+    "clockify": [
+      "clockify"
+    ],
+    "clojure": [
+      "clojure"
+    ],
+    "cloud66": [
+      "cloud 66"
+    ],
+    "cloudbees": [
+      "cloudbees"
+    ],
+    "cloudcannon": [
+      "cloudcannon"
+    ],
+    "cloudera": [
+      "cloudera"
+    ],
+    "cloudflare": [
+      "cloudflare"
+    ],
+    "cloudflarepages": [
+      "cloudflare pages"
+    ],
+    "cloudflareworkers": [
+      "cloudflare workers"
+    ],
+    "cloudfoundry": [
+      "cloud foundry"
+    ],
+    "cloudinary": [
+      "cloudinary"
+    ],
+    "cloudnativebuild": [
+      "cloud native build"
+    ],
+    "cloudron": [
+      "cloudron"
+    ],
+    "cloudsmith": [
+      "cloudsmith"
+    ],
+    "cloudways": [
+      "cloudways"
+    ],
+    "clubforce": [
+      "clubforce"
+    ],
+    "clubhouse": [
+      "clubhouse"
+    ],
+    "clyp": [
+      "clyp"
+    ],
+    "cmake": [
+      "cmake"
+    ],
+    "cncf": [
+      "cncf"
+    ],
+    "cnes": [
+      "cnes"
+    ],
+    "cnet": [
+      "cnet"
+    ],
+    "cnn": [
+      "cnn"
+    ],
+    "cobalt": [
+      "cobalt"
+    ],
+    "cocacola": [
+      "coca-cola"
+    ],
+    "cockpit": [
+      "cockpit"
+    ],
+    "cockroachlabs": [
+      "cockroach labs"
+    ],
+    "cocoapods": [
+      "cocoapods"
+    ],
+    "cocos": [
+      "cocos"
+    ],
+    "coda": [
+      "coda"
+    ],
+    "codacy": [
+      "codacy"
+    ],
+    "codeberg": [
+      "codeberg"
+    ],
+    "codeblocks": [
+      "code::blocks"
+    ],
+    "codebuddy": [
+      "codebuddy"
+    ],
+    "codecademy": [
+      "codecademy"
+    ],
+    "codeceptjs": [
+      "codeceptjs"
+    ],
+    "codechef": [
+      "codechef"
+    ],
+    "codeclimate": [
+      "code climate"
+    ],
+    "codecov": [
+      "codecov"
+    ],
+    "codecrafters": [
+      "codecrafters"
+    ],
+    "codefactor": [
+      "codefactor"
+    ],
+    "codeforces": [
+      "codeforces"
+    ],
+    "codefresh": [
+      "codefresh"
+    ],
+    "codeigniter": [
+      "codeigniter"
+    ],
+    "codemagic": [
+      "codemagic"
+    ],
+    "codementor": [
+      "codementor"
+    ],
+    "codemirror": [
+      "codemirror"
+    ],
+    "codenewbie": [
+      "codenewbie"
+    ],
+    "codeproject": [
+      "codeproject"
+    ],
+    "coder": [
+      "coder"
+    ],
+    "coderabbit": [
+      "coderabbit"
+    ],
+    "codersrank": [
+      "codersrank"
+    ],
+    "coderwall": [
+      "coderwall"
+    ],
+    "codesandbox": [
+      "codesandbox"
+    ],
+    "codeship": [
+      "codeship"
+    ],
+    "codesignal": [
+      "codesignal"
+    ],
+    "codestream": [
+      "codestream"
+    ],
+    "codewars": [
+      "codewars"
+    ],
+    "codingame": [
+      "codingame"
+    ],
+    "codingninjas": [
+      "coding ninjas"
+    ],
+    "codio": [
+      "codio"
+    ],
+    "coffeescript": [
+      "coffeescript"
+    ],
+    "coggle": [
+      "coggle"
+    ],
+    "coinbase": [
+      "coinbase"
+    ],
+    "coinmarketcap": [
+      "coinmarketcap"
+    ],
+    "collaboraonline": [
+      "collabora office",
+      "collabora online",
+      "collabora productivity"
+    ],
+    "comicfury": [
+      "comicfury"
+    ],
+    "comma": [
+      "comma"
+    ],
+    "commerzbank": [
+      "commerzbank"
+    ],
+    "commitlint": [
+      "commitlint"
+    ],
+    "commodore": [
+      "commodore"
+    ],
+    "commonlisp": [
+      "common lisp"
+    ],
+    "commonworkflowlanguage": [
+      "common workflow language"
+    ],
+    "compilerexplorer": [
+      "compiler explorer"
+    ],
+    "composer": [
+      "composer"
+    ],
+    "comptia": [
+      "comptia"
+    ],
+    "comsol": [
+      "comsol"
+    ],
+    "conan": [
+      "conan"
+    ],
+    "concourse": [
+      "concourse"
+    ],
+    "condaforge": [
+      "conda-forge"
+    ],
+    "conekta": [
+      "conekta"
+    ],
+    "confluence": [
+      "confluence"
+    ],
+    "construct3": [
+      "construct 3"
+    ],
+    "consul": [
+      "consul"
+    ],
+    "contabo": [
+      "contabo"
+    ],
+    "contactlesspayment": [
+      "contactless payment"
+    ],
+    "containerd": [
+      "containerd"
+    ],
+    "contao": [
+      "contao"
+    ],
+    "contensis": [
+      "contensis"
+    ],
+    "contentful": [
+      "contentful"
+    ],
+    "contentstack": [
+      "contentstack"
+    ],
+    "continente": [
+      "continente"
+    ],
+    "contributorcovenant": [
+      "contributor covenant"
+    ],
+    "conventionalcommits": [
+      "conventional commits"
+    ],
+    "convertio": [
+      "convertio"
+    ],
+    "convex": [
+      "convex"
+    ],
+    "cookiecutter": [
+      "cookiecutter"
+    ],
+    "coolermaster": [
+      "cooler master"
+    ],
+    "coolify": [
+      "coolify"
+    ],
+    "coop": [
+      "co-op"
+    ],
+    "copaairlines": [
+      "copa airlines"
+    ],
+    "coppel": [
+      "coppel"
+    ],
+    "cora": [
+      "cora"
+    ],
+    "coreboot": [
+      "coreboot"
+    ],
+    "coreldraw": [
+      "coreldraw"
+    ],
+    "coronaengine": [
+      "corona engine"
+    ],
+    "coronarenderer": [
+      "corona renderer"
+    ],
+    "corsair": [
+      "corsair"
+    ],
+    "couchbase": [
+      "couchbase"
+    ],
+    "counterstrike": [
+      "counter-strike"
+    ],
+    "countingworkspro": [
+      "countingworks pro"
+    ],
+    "coursera": [
+      "coursera"
+    ],
+    "coveralls": [
+      "coveralls"
+    ],
+    "coze": [
+      "coze"
+    ],
+    "cpanel": [
+      "cpanel"
+    ],
+    "cplusplus": [
+      "c++"
+    ],
+    "cplusplusbuilder": [
+      "c++ builder"
+    ],
+    "craftcms": [
+      "craft cms"
+    ],
+    "craftsman": [
+      "craftsman"
+    ],
+    "cratedb": [
+      "cratedb"
+    ],
+    "crayon": [
+      "crayon"
+    ],
+    "creality": [
+      "creality"
+    ],
+    "createreactapp": [
+      "create react app"
+    ],
+    "creativecommons": [
+      "creative commons"
+    ],
+    "creativetechnology": [
+      "creative technology"
+    ],
+    "credly": [
+      "credly"
+    ],
+    "crehana": [
+      "crehana"
+    ],
+    "crewai": [
+      "crewai"
+    ],
+    "crewunited": [
+      "crew united"
+    ],
+    "criticalrole": [
+      "critical role"
+    ],
+    "crowdin": [
+      "crowdin"
+    ],
+    "crowdsource": [
+      "crowdsource"
+    ],
+    "crunchbase": [
+      "crunchbase"
+    ],
+    "crunchyroll": [
+      "crunchyroll"
+    ],
+    "cryengine": [
+      "cryengine"
+    ],
+    "cryptomator": [
+      "cryptomator"
+    ],
+    "cryptpad": [
+      "cryptpad"
+    ],
+    "crystal": [
+      "crystal"
+    ],
+    "csdn": [
+      "csdn"
+    ],
+    "css": [
+      "css"
+    ],
+    "cssdesignawards": [
+      "css design awards"
+    ],
+    "cssmodules": [
+      "css modules"
+    ],
+    "csswizardry": [
+      "css wizardry"
+    ],
+    "cts": [
+      "compagnie des transports strasbourgeois",
+      "cts"
+    ],
+    "cucumber": [
+      "cucumber"
+    ],
+    "cultura": [
+      "cultura"
+    ],
+    "curl": [
+      "curl"
+    ],
+    "curseforge": [
+      "curseforge"
+    ],
+    "cursor": [
+      "cursor"
+    ],
+    "customink": [
+      "custom ink"
+    ],
+    "cyberdefenders": [
+      "cyberdefenders"
+    ],
+    "cycling74": [
+      "cycling '74"
+    ],
+    "cypress": [
+      "cypress"
+    ],
+    "cytoscapedotjs": [
+      "cytoscape.js"
+    ],
+    "d": [
+      "d"
+    ],
+    "d3": [
+      "d3",
+      "d3.js"
+    ],
+    "dacia": [
+      "dacia"
+    ],
+    "daf": [
+      "daf"
+    ],
+    "dailydotdev": [
+      "daily.dev"
+    ],
+    "dailymotion": [
+      "dailymotion"
+    ],
+    "daisyui": [
+      "daisyui"
+    ],
+    "dapr": [
+      "dapr"
+    ],
+    "darkreader": [
+      "dark reader"
+    ],
+    "dart": [
+      "dart"
+    ],
+    "darty": [
+      "darty"
+    ],
+    "daserste": [
+      "das erste"
+    ],
+    "dash": [
+      "dash"
+    ],
+    "dash0": [
+      "dash0"
+    ],
+    "dashlane": [
+      "dashlane"
+    ],
+    "dask": [
+      "dask"
+    ],
+    "dassaultsystemes": [
+      "dassault systèmes"
+    ],
+    "databricks": [
+      "databricks"
+    ],
+    "datacamp": [
+      "datacamp"
+    ],
+    "datadog": [
+      "datadog"
+    ],
+    "datadotai": [
+      "data.ai"
+    ],
+    "datagrip": [
+      "datagrip"
+    ],
+    "dataiku": [
+      "dataiku"
+    ],
+    "datastax": [
+      "datastax"
+    ],
+    "datefns": [
+      "date-fns"
+    ],
+    "datev": [
+      "datev"
+    ],
+    "datocms": [
+      "datocms"
+    ],
+    "datto": [
+      "datto"
+    ],
+    "davinciresolve": [
+      "davinci resolve"
+    ],
+    "dazhongdianping": [
+      "dazhong dianping"
+    ],
+    "dazn": [
+      "dazn"
+    ],
+    "dbeaver": [
+      "dbeaver"
+    ],
+    "dblp": [
+      "dblp"
+    ],
+    "dcentertainment": [
+      "dc entertainment"
+    ],
+    "debian": [
+      "debian"
+    ],
+    "debridlink": [
+      "debrid-link"
+    ],
+    "decapcms": [
+      "decap cms"
+    ],
+    "decentraland": [
+      "decentraland"
+    ],
+    "dedge": [
+      "d-edge"
+    ],
+    "deepcool": [
+      "deepcool"
+    ],
+    "deepgram": [
+      "deepgram"
+    ],
+    "deepin": [
+      "deepin"
+    ],
+    "deepl": [
+      "deepl"
+    ],
+    "deepmind": [
+      "deepmind",
+      "google deepmind"
+    ],
+    "deepnote": [
+      "deepnote"
+    ],
+    "deepseek": [
+      "deepseek"
+    ],
+    "deezer": [
+      "deezer"
+    ],
+    "deliveroo": [
+      "deliveroo"
+    ],
+    "dell": [
+      "dell"
+    ],
+    "delonghi": [
+      "de'longhi"
+    ],
+    "delphi": [
+      "delphi"
+    ],
+    "delta": [
+      "delta"
+    ],
+    "deluge": [
+      "deluge"
+    ],
+    "deno": [
+      "deno"
+    ],
+    "denodeploy": [
+      "deno deploy"
+    ],
+    "denon": [
+      "denon"
+    ],
+    "dependabot": [
+      "dependabot"
+    ],
+    "dependencycheck": [
+      "owasp dependency-check"
+    ],
+    "depositphotos": [
+      "depositphotos"
+    ],
+    "derspiegel": [
+      "der spiegel"
+    ],
+    "deutschebahn": [
+      "deutsche bahn"
+    ],
+    "deutschebank": [
+      "deutsche bank"
+    ],
+    "deutschepost": [
+      "deutsche post"
+    ],
+    "deutschetelekom": [
+      "deutsche telekom",
+      "t-mobile"
+    ],
+    "deutschewelle": [
+      "deutsche welle"
+    ],
+    "devbox": [
+      "devbox"
+    ],
+    "devdotto": [
+      "dev.to"
+    ],
+    "developmentcontainers": [
+      "devcontainers",
+      "development containers"
+    ],
+    "devexpress": [
+      "devexpress"
+    ],
+    "deviantart": [
+      "deviantart"
+    ],
+    "devpost": [
+      "devpost"
+    ],
+    "devrant": [
+      "devrant"
+    ],
+    "devuan": [
+      "devuan"
+    ],
+    "dgraph": [
+      "dgraph"
+    ],
+    "dhl": [
+      "dhl"
+    ],
+    "diagramsdotnet": [
+      "diagrams.net",
+      "draw.io"
+    ],
+    "dialogflow": [
+      "dialogflow"
+    ],
+    "diaspora": [
+      "diaspora"
+    ],
+    "dicebear": [
+      "dicebear"
+    ],
+    "dictionarydotcom": [
+      "dictionary.com"
+    ],
+    "dify": [
+      "dify"
+    ],
+    "digg": [
+      "digg"
+    ],
+    "digikeyelectronics": [
+      "digi-key electronics"
+    ],
+    "digitalocean": [
+      "digitalocean"
+    ],
+    "dinersclub": [
+      "diners club"
+    ],
+    "dior": [
+      "dior"
+    ],
+    "directus": [
+      "directus"
+    ],
+    "discogs": [
+      "discogs"
+    ],
+    "discord": [
+      "discord"
+    ],
+    "discorddotjs": [
+      "discord.js"
+    ],
+    "discourse": [
+      "discourse"
+    ],
+    "discover": [
+      "discover"
+    ],
+    "disqus": [
+      "disqus"
+    ],
+    "disroot": [
+      "disroot"
+    ],
+    "distrobox": [
+      "distrobox"
+    ],
+    "distrokid": [
+      "distrokid"
+    ],
+    "django": [
+      "django"
+    ],
+    "dji": [
+      "dji"
+    ],
+    "dlib": [
+      "dlib"
+    ],
+    "dlna": [
+      "dlna"
+    ],
+    "dlthub": [
+      "dlthub"
+    ],
+    "dm": [
+      "dm",
+      "dm-drogerie markt"
+    ],
+    "dmm": [
+      "dmm"
+    ],
+    "docker": [
+      "docker"
+    ],
+    "docsdotrs": [
+      "docs.rs"
+    ],
+    "docsify": [
+      "docsify"
+    ],
+    "doctrine": [
+      "doctrine"
+    ],
+    "docusaurus": [
+      "docusaurus"
+    ],
+    "dodopayments": [
+      "dodo payments"
+    ],
+    "dogecoin": [
+      "dogecoin"
+    ],
+    "doi": [
+      "doi"
+    ],
+    "dolby": [
+      "dolby"
+    ],
+    "dolibarr": [
+      "dolibarr"
+    ],
+    "dolphin": [
+      "dolphin"
+    ],
+    "doordash": [
+      "doordash"
+    ],
+    "dota2": [
+      "dota 2"
+    ],
+    "dotenv": [
+      ".env",
+      "dotenv"
+    ],
+    "dotnet": [
+      ".net"
+    ],
+    "douban": [
+      "douban"
+    ],
+    "doubanread": [
+      "douban read"
+    ],
+    "dovecot": [
+      "dovecot"
+    ],
+    "dovetail": [
+      "dovetail"
+    ],
+    "downdetector": [
+      "downdetector"
+    ],
+    "doxygen": [
+      "doxygen"
+    ],
+    "dpd": [
+      "dpd"
+    ],
+    "dragonframe": [
+      "dragonframe"
+    ],
+    "draugiemdotlv": [
+      "draugiem.lv"
+    ],
+    "dreamstime": [
+      "dreamstime"
+    ],
+    "dribbble": [
+      "dribbble"
+    ],
+    "drizzle": [
+      "drizzle"
+    ],
+    "drone": [
+      "drone"
+    ],
+    "drooble": [
+      "drooble"
+    ],
+    "dropbox": [
+      "dropbox"
+    ],
+    "drupal": [
+      "drupal"
+    ],
+    "dsautomobiles": [
+      "ds automobiles"
+    ],
+    "dts": [
+      "dts"
+    ],
+    "dtube": [
+      "dtube"
+    ],
+    "ducati": [
+      "ducati"
+    ],
+    "duckdb": [
+      "duckdb"
+    ],
+    "duckduckgo": [
+      "duckduckgo"
+    ],
+    "dungeonsanddragons": [
+      "d&d",
+      "dungeons & dragons"
+    ],
+    "dunked": [
+      "dunked"
+    ],
+    "dunzo": [
+      "dunzo"
+    ],
+    "duolingo": [
+      "duolingo"
+    ],
+    "duplicati": [
+      "duplicati"
+    ],
+    "dvc": [
+      "data version control",
+      "dvc"
+    ],
+    "dwavesystems": [
+      "d-wave systems"
+    ],
+    "dwm": [
+      "dwm"
+    ],
+    "dynatrace": [
+      "dynatrace"
+    ],
+    "e": [
+      "/e/"
+    ],
+    "e3": [
+      "e3",
+      "electronic entertainment expo"
+    ],
+    "ea": [
+      "ea"
+    ],
+    "eac": [
+      "eac",
+      "eurasian conformity"
+    ],
+    "eagle": [
+      "eagle"
+    ],
+    "easyeda": [
+      "easyeda"
+    ],
+    "easyjet": [
+      "easyjet"
+    ],
+    "ebay": [
+      "ebay"
+    ],
+    "ebox": [
+      "ebox"
+    ],
+    "eclipseadoptium": [
+      "eclipse adoptium"
+    ],
+    "eclipseche": [
+      "eclipse che"
+    ],
+    "eclipseide": [
+      "eclipse ide"
+    ],
+    "eclipsejetty": [
+      "eclipse jetty"
+    ],
+    "eclipsemosquitto": [
+      "eclipse mosquitto"
+    ],
+    "eclipsevertdotx": [
+      "eclipse vert.x"
+    ],
+    "ecosia": [
+      "ecosia"
+    ],
+    "ecovacs": [
+      "ecovacs"
+    ],
+    "edeka": [
+      "edeka"
+    ],
+    "edgeimpulse": [
+      "edge impulse"
+    ],
+    "editorconfig": [
+      "editorconfig"
+    ],
+    "edotleclerc": [
+      "e.leclerc"
+    ],
+    "educative": [
+      "educative"
+    ],
+    "edx": [
+      "edx"
+    ],
+    "effect": [
+      "effect"
+    ],
+    "egghead": [
+      "egghead"
+    ],
+    "egnyte": [
+      "egnyte"
+    ],
+    "eight": [
+      "eight"
+    ],
+    "eightsleep": [
+      "eight sleep"
+    ],
+    "ejs": [
+      "ejs"
+    ],
+    "elastic": [
+      "elastic"
+    ],
+    "elasticcloud": [
+      "elastic cloud"
+    ],
+    "elasticsearch": [
+      "elasticsearch"
+    ],
+    "elasticstack": [
+      "elastic stack"
+    ],
+    "elavon": [
+      "elavon"
+    ],
+    "electron": [
+      "electron"
+    ],
+    "electronbuilder": [
+      "electron-builder"
+    ],
+    "electronfiddle": [
+      "electron fiddle"
+    ],
+    "elegoo": [
+      "elegoo"
+    ],
+    "element": [
+      "element"
+    ],
+    "elementary": [
+      "elementary"
+    ],
+    "elementor": [
+      "elementor"
+    ],
+    "elevenlabs": [
+      "elevenlabs"
+    ],
+    "eleventy": [
+      "11ty",
+      "eleventy"
+    ],
+    "elgato": [
+      "elgato"
+    ],
+    "elixir": [
+      "elixir"
+    ],
+    "elk": [
+      "elk"
+    ],
+    "elm": [
+      "elm"
+    ],
+    "elsevier": [
+      "elsevier"
+    ],
+    "embarcadero": [
+      "embarcadero"
+    ],
+    "embark": [
+      "embark"
+    ],
+    "emberdotjs": [
+      "ember.js"
+    ],
+    "emby": [
+      "emby"
+    ],
+    "emirates": [
+      "emirates"
+    ],
+    "emlakjet": [
+      "emlakjet"
+    ],
+    "endeavouros": [
+      "endeavouros"
+    ],
+    "enpass": [
+      "enpass"
+    ],
+    "ens": [
+      "ens"
+    ],
+    "ente": [
+      "ente"
+    ],
+    "enterprisedb": [
+      "enterprisedb"
+    ],
+    "envato": [
+      "envato"
+    ],
+    "envoyproxy": [
+      "envoy proxy"
+    ],
+    "epel": [
+      "epel"
+    ],
+    "epicgames": [
+      "epic games"
+    ],
+    "epson": [
+      "epson"
+    ],
+    "equinixmetal": [
+      "equinix metal"
+    ],
+    "eraser": [
+      "eraser"
+    ],
+    "ericsson": [
+      "ericsson"
+    ],
+    "erlang": [
+      "erlang"
+    ],
+    "erpnext": [
+      "erpnext"
+    ],
+    "esbuild": [
+      "esbuild"
+    ],
+    "esea": [
+      "esea"
+    ],
+    "eslgaming": [
+      "eslgaming"
+    ],
+    "eslint": [
+      "eslint"
+    ],
+    "esotericsoftware": [
+      "esoteric software"
+    ],
+    "esphome": [
+      "esphome"
+    ],
+    "espressif": [
+      "espressif"
+    ],
+    "esri": [
+      "esri"
+    ],
+    "etcd": [
+      "etcd"
+    ],
+    "ethereum": [
+      "ethereum"
+    ],
+    "ethers": [
+      "ethers"
+    ],
+    "ethiopianairlines": [
+      "ethiopian airlines"
+    ],
+    "etihadairways": [
+      "etihad airways"
+    ],
+    "etsy": [
+      "etsy"
+    ],
+    "europeanunion": [
+      "eu",
+      "european union"
+    ],
+    "eve": [
+      "eve"
+    ],
+    "eventstore": [
+      "event store"
+    ],
+    "evernote": [
+      "evernote"
+    ],
+    "everydotorg": [
+      "every.org"
+    ],
+    "excalidraw": [
+      "excalidraw"
+    ],
+    "exercism": [
+      "exercism"
+    ],
+    "exordo": [
+      "exordo"
+    ],
+    "exoscale": [
+      "exoscale"
+    ],
+    "expedia": [
+      "expedia"
+    ],
+    "expensify": [
+      "expensify"
+    ],
+    "expertsexchange": [
+      "experts exchange"
+    ],
+    "expo": [
+      "expo"
+    ],
+    "express": [
+      "express",
+      "express.js"
+    ],
+    "expressdotcom": [
+      "express.com"
+    ],
+    "expressvpn": [
+      "expressvpn"
+    ],
+    "eyeem": [
+      "eyeem"
+    ],
+    "f1": [
+      "f1"
+    ],
+    "f5": [
+      "f5"
+    ],
+    "facebook": [
+      "facebook"
+    ],
+    "facebookgaming": [
+      "facebook gaming"
+    ],
+    "facebooklive": [
+      "facebook live"
+    ],
+    "faceit": [
+      "faceit"
+    ],
+    "facepunch": [
+      "facepunch"
+    ],
+    "fairphone": [
+      "fairphone"
+    ],
+    "faker": [
+      "faker"
+    ],
+    "falco": [
+      "falco"
+    ],
+    "falcon": [
+      "falcon"
+    ],
+    "fampay": [
+      "fampay"
+    ],
+    "fandango": [
+      "fandango"
+    ],
+    "fandom": [
+      "fandom"
+    ],
+    "fanfou": [
+      "fanfou"
+    ],
+    "fantom": [
+      "fantom"
+    ],
+    "farcaster": [
+      "farcaster"
+    ],
+    "fareharbor": [
+      "fareharbor"
+    ],
+    "farfetch": [
+      "farfetch"
+    ],
+    "fastapi": [
+      "fastapi"
+    ],
+    "fastify": [
+      "fastify"
+    ],
+    "fastlane": [
+      "fastlane"
+    ],
+    "fastly": [
+      "fastly"
+    ],
+    "fathom": [
+      "fathom"
+    ],
+    "fauna": [
+      "fauna"
+    ],
+    "favro": [
+      "favro"
+    ],
+    "fawry": [
+      "fawry"
+    ],
+    "fcc": [
+      "fcc",
+      "federal communications commission"
+    ],
+    "fdroid": [
+      "f-droid"
+    ],
+    "fedex": [
+      "fedex"
+    ],
+    "fedora": [
+      "fedora"
+    ],
+    "feedly": [
+      "feedly"
+    ],
+    "ferrari": [
+      "ferrari"
+    ],
+    "ferrarinv": [
+      "ferrari n.v."
+    ],
+    "ferretdb": [
+      "ferretdb"
+    ],
+    "ffmpeg": [
+      "ffmpeg"
+    ],
+    "fi": [
+      "epifi",
+      "fi",
+      "fi.money"
+    ],
+    "fiat": [
+      "fiat"
+    ],
+    "fidoalliance": [
+      "fido alliance"
+    ],
+    "fifa": [
+      "fifa"
+    ],
+    "fig": [
+      "fig"
+    ],
+    "figma": [
+      "figma"
+    ],
+    "figshare": [
+      "figshare"
+    ],
+    "fila": [
+      "fila"
+    ],
+    "filament": [
+      "filament"
+    ],
+    "filedotio": [
+      "file.io"
+    ],
+    "filen": [
+      "filen"
+    ],
+    "files": [
+      "files"
+    ],
+    "filezilla": [
+      "filezilla"
+    ],
+    "fillout": [
+      "fillout"
+    ],
+    "fineco": [
+      "fineco"
+    ],
+    "fing": [
+      "fing"
+    ],
+    "firebase": [
+      "firebase"
+    ],
+    "firefish": [
+      "firefish"
+    ],
+    "fireflyiii": [
+      "firefly iii"
+    ],
+    "firefox": [
+      "firefox"
+    ],
+    "firefoxbrowser": [
+      "firefox browser"
+    ],
+    "fireship": [
+      "fireship"
+    ],
+    "firewalla": [
+      "firewalla"
+    ],
+    "first": [
+      "first"
+    ],
+    "fishaudio": [
+      "fish audio"
+    ],
+    "fishshell": [
+      "fish shell"
+    ],
+    "fitbit": [
+      "fitbit"
+    ],
+    "fivem": [
+      "fivem"
+    ],
+    "fiverr": [
+      "fiverr"
+    ],
+    "fizz": [
+      "fizz"
+    ],
+    "flashforge": [
+      "flashforge"
+    ],
+    "flask": [
+      "flask"
+    ],
+    "flat": [
+      "flat"
+    ],
+    "flathub": [
+      "flathub"
+    ],
+    "flatpak": [
+      "flatpak"
+    ],
+    "flickr": [
+      "flickr"
+    ],
+    "flightaware": [
+      "flightaware"
+    ],
+    "flipboard": [
+      "flipboard"
+    ],
+    "floatplane": [
+      "floatplane"
+    ],
+    "flood": [
+      "flood"
+    ],
+    "floorp": [
+      "floorp"
+    ],
+    "flower": [
+      "flower"
+    ],
+    "fluentbit": [
+      "fluent bit"
+    ],
+    "fluentd": [
+      "fluentd"
+    ],
+    "fluke": [
+      "fluke"
+    ],
+    "flutter": [
+      "flutter"
+    ],
+    "flux": [
+      "flux"
+    ],
+    "fluxer": [
+      "fluxer"
+    ],
+    "flydotio": [
+      "fly.io"
+    ],
+    "flyway": [
+      "flyway"
+    ],
+    "fmod": [
+      "fmod"
+    ],
+    "fnac": [
+      "fnac"
+    ],
+    "folium": [
+      "folium"
+    ],
+    "folo": [
+      "folo"
+    ],
+    "fonoma": [
+      "fonoma"
+    ],
+    "fontawesome": [
+      "font awesome"
+    ],
+    "fontbase": [
+      "fontbase"
+    ],
+    "fontforge": [
+      "fontforge"
+    ],
+    "foobar2000": [
+      "foobar2000"
+    ],
+    "foodpanda": [
+      "foodpanda"
+    ],
+    "ford": [
+      "ford"
+    ],
+    "forgejo": [
+      "forgejo"
+    ],
+    "formbricks": [
+      "formbricks"
+    ],
+    "formik": [
+      "formik"
+    ],
+    "formspree": [
+      "formspree"
+    ],
+    "formstack": [
+      "formstack"
+    ],
+    "fortinet": [
+      "fortinet"
+    ],
+    "fortnite": [
+      "fortnite"
+    ],
+    "fortran": [
+      "fortran"
+    ],
+    "fossa": [
+      "fossa"
+    ],
+    "fossilscm": [
+      "fossil scm"
+    ],
+    "foundryvirtualtabletop": [
+      "foundry virtual tabletop"
+    ],
+    "foursquare": [
+      "foursquare"
+    ],
+    "fox": [
+      "fox"
+    ],
+    "foxtel": [
+      "foxtel"
+    ],
+    "fozzy": [
+      "fozzy"
+    ],
+    "framer": [
+      "framer"
+    ],
+    "framework": [
+      "framework"
+    ],
+    "framework7": [
+      "framework7"
+    ],
+    "franprix": [
+      "franprix"
+    ],
+    "frappe": [
+      "frappe"
+    ],
+    "fraunhofergesellschaft": [
+      "fraunhofer-gesellschaft"
+    ],
+    "freebsd": [
+      "freebsd"
+    ],
+    "freecad": [
+      "freecad"
+    ],
+    "freecodecamp": [
+      "freecodecamp"
+    ],
+    "freedesktopdotorg": [
+      "freedesktop.org"
+    ],
+    "freelancer": [
+      "freelancer"
+    ],
+    "freelancermap": [
+      "freelancermap"
+    ],
+    "freenas": [
+      "freenas"
+    ],
+    "freenet": [
+      "freenet"
+    ],
+    "freepik": [
+      "freepik"
+    ],
+    "freetube": [
+      "freetube"
+    ],
+    "fresh": [
+      "fresh"
+    ],
+    "freshrss": [
+      "freshrss"
+    ],
+    "frigate": [
+      "frigate"
+    ],
+    "fritz": [
+      "fritz!"
+    ],
+    "frontendmentor": [
+      "frontend mentor"
+    ],
+    "frontify": [
+      "frontify"
+    ],
+    "fsharp": [
+      "f sharp",
+      "f#"
+    ],
+    "fubo": [
+      "fubo"
+    ],
+    "fueler": [
+      "fueler"
+    ],
+    "fugacloud": [
+      "fuga cloud"
+    ],
+    "fujifilm": [
+      "fujifilm"
+    ],
+    "fujitsu": [
+      "fujitsu"
+    ],
+    "furaffinity": [
+      "fur affinity"
+    ],
+    "furrynetwork": [
+      "furry network"
+    ],
+    "fusionauth": [
+      "fusionauth"
+    ],
+    "futurelearn": [
+      "futurelearn"
+    ],
+    "fyle": [
+      "fyle"
+    ],
+    "g2": [
+      "g2"
+    ],
+    "g2a": [
+      "g2a"
+    ],
+    "g2g": [
+      "g2g"
+    ],
+    "galaxus": [
+      "galaxus"
+    ],
+    "gamebanana": [
+      "gamebanana"
+    ],
+    "gamedeveloper": [
+      "gamasutra",
+      "game developer"
+    ],
+    "gamejolt": [
+      "game jolt"
+    ],
+    "gameloft": [
+      "gameloft"
+    ],
+    "gamemaker": [
+      "gamemaker"
+    ],
+    "gamescience": [
+      "game science"
+    ],
+    "gandi": [
+      "gandi"
+    ],
+    "garmin": [
+      "garmin"
+    ],
+    "garudalinux": [
+      "garuda linux"
+    ],
+    "gatling": [
+      "gatling"
+    ],
+    "gatsby": [
+      "gatsby"
+    ],
+    "gcore": [
+      "gcore"
+    ],
+    "gdal": [
+      "gdal"
+    ],
+    "geeksforgeeks": [
+      "geeksforgeeks"
+    ],
+    "generalelectric": [
+      "general electric"
+    ],
+    "generalmotors": [
+      "general motors"
+    ],
+    "genius": [
+      "genius"
+    ],
+    "gentoo": [
+      "gentoo"
+    ],
+    "geocaching": [
+      "geocaching"
+    ],
+    "geode": [
+      "geode"
+    ],
+    "geopandas": [
+      "geopandas"
+    ],
+    "gerrit": [
+      "gerrit"
+    ],
+    "getx": [
+      "getx"
+    ],
+    "ghost": [
+      "ghost"
+    ],
+    "ghostery": [
+      "ghostery"
+    ],
+    "ghostfolio": [
+      "ghostfolio"
+    ],
+    "ghostty": [
+      "ghostty"
+    ],
+    "gimp": [
+      "gimp",
+      "gnu image manipulation program"
+    ],
+    "gin": [
+      "gin"
+    ],
+    "giphy": [
+      "giphy"
+    ],
+    "git": [
+      "git"
+    ],
+    "gitbook": [
+      "gitbook"
+    ],
+    "gitcode": [
+      "gitcode"
+    ],
+    "gitconnected": [
+      "gitconnected"
+    ],
+    "gitea": [
+      "gitea"
+    ],
+    "gitee": [
+      "gitee"
+    ],
+    "gitextensions": [
+      "git extensions"
+    ],
+    "gitforwindows": [
+      "git for windows"
+    ],
+    "github": [
+      "github"
+    ],
+    "githubactions": [
+      "github actions"
+    ],
+    "githubcopilot": [
+      "github copilot"
+    ],
+    "githubpages": [
+      "github pages"
+    ],
+    "githubsponsors": [
+      "github sponsors"
+    ],
+    "gitignoredotio": [
+      "gitignore.io"
+    ],
+    "gitkraken": [
+      "gitkraken"
+    ],
+    "gitlab": [
+      "gitlab"
+    ],
+    "gitlfs": [
+      "git lfs"
+    ],
+    "gitpod": [
+      "gitpod"
+    ],
+    "gitter": [
+      "gitter"
+    ],
+    "glance": [
+      "glance"
+    ],
+    "glass": [
+      "glass"
+    ],
+    "glassdoor": [
+      "glassdoor"
+    ],
+    "gldotinet": [
+      "gl.inet"
+    ],
+    "gleam": [
+      "gleam"
+    ],
+    "glide": [
+      "glide"
+    ],
+    "glitch": [
+      "glitch"
+    ],
+    "globus": [
+      "globus"
+    ],
+    "glovo": [
+      "glovo"
+    ],
+    "gltf": [
+      "gltf"
+    ],
+    "gmail": [
+      "gmail"
+    ],
+    "gmx": [
+      "gmx"
+    ],
+    "gnome": [
+      "gnome"
+    ],
+    "gnometerminal": [
+      "gnome terminal"
+    ],
+    "gnu": [
+      "gnu"
+    ],
+    "gnubash": [
+      "gnu bash"
+    ],
+    "gnuemacs": [
+      "gnu emacs"
+    ],
+    "gnuicecat": [
+      "gnu icecat"
+    ],
+    "gnuprivacyguard": [
+      "gnu privacy guard"
+    ],
+    "gnusocial": [
+      "gnu social"
+    ],
+    "go": [
+      "go"
+    ],
+    "gocd": [
+      "gocd"
+    ],
+    "godaddy": [
+      "godaddy"
+    ],
+    "godotengine": [
+      "godot engine"
+    ],
+    "godox": [
+      "godox"
+    ],
+    "gofundme": [
+      "gofundme"
+    ],
+    "gogdotcom": [
+      "gog.com"
+    ],
+    "gojek": [
+      "gojek"
+    ],
+    "goland": [
+      "goland"
+    ],
+    "goldmansachs": [
+      "goldman sachs"
+    ],
+    "goodreads": [
+      "goodreads"
+    ],
+    "google": [
+      "google"
+    ],
+    "googleadmob": [
+      "google admob"
+    ],
+    "googleads": [
+      "google ads"
+    ],
+    "googleadsense": [
+      "google adsense"
+    ],
+    "googleanalytics": [
+      "google analytics"
+    ],
+    "googleappsscript": [
+      "google apps script"
+    ],
+    "googleassistant": [
+      "google assistant"
+    ],
+    "googleauthenticator": [
+      "google authenticator"
+    ],
+    "googlebigquery": [
+      "google bigquery"
+    ],
+    "googlebigtable": [
+      "google bigtable"
+    ],
+    "googlecalendar": [
+      "google calendar"
+    ],
+    "googlecampaignmanager360": [
+      "google campaign manager 360"
+    ],
+    "googlecardboard": [
+      "google cardboard"
+    ],
+    "googlecast": [
+      "google cast"
+    ],
+    "googlechat": [
+      "google chat"
+    ],
+    "googlechrome": [
+      "google chrome"
+    ],
+    "googlechronicle": [
+      "google chronicle"
+    ],
+    "googleclassroom": [
+      "google classroom"
+    ],
+    "googlecloud": [
+      "google cloud"
+    ],
+    "googlecloudcomposer": [
+      "google cloud composer"
+    ],
+    "googlecloudspanner": [
+      "google cloud spanner"
+    ],
+    "googlecloudstorage": [
+      "google cloud storage"
+    ],
+    "googlecolab": [
+      "google colab"
+    ],
+    "googlecontaineroptimizedos": [
+      "google container optimized os"
+    ],
+    "googledataflow": [
+      "google dataflow"
+    ],
+    "googledataproc": [
+      "google dataproc"
+    ],
+    "googledisplayandvideo360": [
+      "google display & video 360"
+    ],
+    "googledocs": [
+      "google docs"
+    ],
+    "googledrive": [
+      "google drive"
+    ],
+    "googleearth": [
+      "google earth"
+    ],
+    "googleearthengine": [
+      "google earth engine"
+    ],
+    "googlefonts": [
+      "google fonts"
+    ],
+    "googleforms": [
+      "google forms"
+    ],
+    "googlegemini": [
+      "google gemini"
+    ],
+    "googlehome": [
+      "google home"
+    ],
+    "googlejules": [
+      "google jules"
+    ],
+    "googlekeep": [
+      "google keep"
+    ],
+    "googlelens": [
+      "google lens"
+    ],
+    "googlemaps": [
+      "google maps"
+    ],
+    "googlemarketingplatform": [
+      "google marketing platform"
+    ],
+    "googlemeet": [
+      "google meet"
+    ],
+    "googlemessages": [
+      "google messages"
+    ],
+    "googlenearby": [
+      "google nearby"
+    ],
+    "googlenews": [
+      "google news"
+    ],
+    "googlepay": [
+      "google pay"
+    ],
+    "googlephotos": [
+      "google photos"
+    ],
+    "googleplay": [
+      "google play"
+    ],
+    "googlepubsub": [
+      "google pub/sub"
+    ],
+    "googlescholar": [
+      "google scholar"
+    ],
+    "googlesearchconsole": [
+      "google search console"
+    ],
+    "googlesheets": [
+      "google sheets"
+    ],
+    "googleslides": [
+      "google slides"
+    ],
+    "googlestreetview": [
+      "google street view"
+    ],
+    "googlesummerofcode": [
+      "google summer of code",
+      "gsoc"
+    ],
+    "googletagmanager": [
+      "google tag manager"
+    ],
+    "googletasks": [
+      "google tasks"
+    ],
+    "googletranslate": [
+      "google translate"
+    ],
+    "googletv": [
+      "google tv"
+    ],
+    "gotomeeting": [
+      "gotomeeting"
+    ],
+    "gplv3": [
+      "gplv3"
+    ],
+    "grab": [
+      "grab"
+    ],
+    "gradio": [
+      "gradio"
+    ],
+    "gradle": [
+      "gradle"
+    ],
+    "gradleplaypublisher": [
+      "gpp",
+      "gradle play publisher",
+      "triple-t"
+    ],
+    "grafana": [
+      "grafana"
+    ],
+    "grammarly": [
+      "grammarly"
+    ],
+    "grandfrais": [
+      "grand frais"
+    ],
+    "grapheneos": [
+      "grapheneos"
+    ],
+    "graphite": [
+      "graphite"
+    ],
+    "graphite-editor": [
+      "graphite"
+    ],
+    "graphql": [
+      "graphql"
+    ],
+    "grav": [
+      "grav"
+    ],
+    "gravatar": [
+      "gravatar"
+    ],
+    "graylog": [
+      "graylog"
+    ],
+    "greasyfork": [
+      "greasy fork"
+    ],
+    "greatlearning": [
+      "great learning"
+    ],
+    "greenhouse": [
+      "greenhouse"
+    ],
+    "greensock": [
+      "greensock"
+    ],
+    "greptimedb": [
+      "greptimedb"
+    ],
+    "griddotai": [
+      "grid.ai"
+    ],
+    "gridsome": [
+      "gridsome"
+    ],
+    "grocy": [
+      "grocy"
+    ],
+    "groupme": [
+      "groupme"
+    ],
+    "groupon": [
+      "groupon"
+    ],
+    "grunt": [
+      "grunt"
+    ],
+    "gsap": [
+      "greensock animation platform",
+      "gsap"
+    ],
+    "gsk": [
+      "glaxosmithkline",
+      "gsk"
+    ],
+    "gsma": [
+      "gsma"
+    ],
+    "gsmarenadotcom": [
+      "gsmarena.com"
+    ],
+    "gstreamer": [
+      "gstreamer"
+    ],
+    "gtk": [
+      "gtk"
+    ],
+    "guangzhoumetro": [
+      "guangzhou metro"
+    ],
+    "guilded": [
+      "guilded"
+    ],
+    "guitarpro": [
+      "guitar pro"
+    ],
+    "gulp": [
+      "gulp"
+    ],
+    "gumroad": [
+      "gumroad"
+    ],
+    "gumtree": [
+      "gumtree"
+    ],
+    "gunicorn": [
+      "gunicorn"
+    ],
+    "gurobi": [
+      "gurobi"
+    ],
+    "gusto": [
+      "gusto"
+    ],
+    "gutenberg": [
+      "gutenberg"
+    ],
+    "h2database": [
+      "h2 database"
+    ],
+    "h3": [
+      "h3"
+    ],
+    "habr": [
+      "habr"
+    ],
+    "hackaday": [
+      "hackaday"
+    ],
+    "hackclub": [
+      "hack club"
+    ],
+    "hackerearth": [
+      "hackerearth"
+    ],
+    "hackernoon": [
+      "hacker noon"
+    ],
+    "hackerone": [
+      "hackerone"
+    ],
+    "hackerrank": [
+      "hackerrank"
+    ],
+    "hackmd": [
+      "hackmd"
+    ],
+    "hackster": [
+      "hackster"
+    ],
+    "hackthebox": [
+      "hack the box"
+    ],
+    "hal": [
+      "hal"
+    ],
+    "handlebarsdotjs": [
+      "handlebars.js"
+    ],
+    "handm": [
+      "h&m"
+    ],
+    "handshake": [
+      "handshake"
+    ],
+    "handshake-protocol": [
+      "handshake"
+    ],
+    "happycow": [
+      "happycow"
+    ],
+    "haproxy": [
+      "haproxy"
+    ],
+    "harbor": [
+      "harbor"
+    ],
+    "harmonyos": [
+      "harmonyos",
+      "hmos"
+    ],
+    "hashcat": [
+      "hashcat"
+    ],
+    "hashicorp": [
+      "hashicorp"
+    ],
+    "hashnode": [
+      "hashnode"
+    ],
+    "haskell": [
+      "haskell"
+    ],
+    "hasura": [
+      "hasura"
+    ],
+    "hatenabookmark": [
+      "hatena bookmark"
+    ],
+    "haveibeenpwned": [
+      "have i been pwned",
+      "hibp"
+    ],
+    "havells": [
+      "havells"
+    ],
+    "haxe": [
+      "haxe"
+    ],
+    "haystack": [
+      "haystack"
+    ],
+    "hbo": [
+      "hbo"
+    ],
+    "hbomax": [
+      "hbo max"
+    ],
+    "hcl": [
+      "hcl"
+    ],
+    "hdfcbank": [
+      "hdb",
+      "hdfc bank"
+    ],
+    "headlessui": [
+      "headless ui"
+    ],
+    "headphonezone": [
+      "headphone zone"
+    ],
+    "headspace": [
+      "headspace"
+    ],
+    "hearth": [
+      "hearth"
+    ],
+    "hearthisdotat": [
+      "hearthis.at"
+    ],
+    "hedera": [
+      "hedera"
+    ],
+    "hedgedoc": [
+      "hedgedoc"
+    ],
+    "helium": [
+      "helium"
+    ],
+    "heliumbrowser": [
+      "helium browser"
+    ],
+    "helix": [
+      "helix"
+    ],
+    "hellofresh": [
+      "hellofresh"
+    ],
+    "hellyhansen": [
+      "helly hansen"
+    ],
+    "helm": [
+      "helm"
+    ],
+    "helpdesk": [
+      "helpdesk"
+    ],
+    "helpscout": [
+      "help scout"
+    ],
+    "hepsiemlak": [
+      "hepsiemlak"
+    ],
+    "here": [
+      "here"
+    ],
+    "hermes": [
+      "hermes"
+    ],
+    "heroicgameslauncher": [
+      "heroic games launcher"
+    ],
+    "heroui": [
+      "heroui"
+    ],
+    "hetzner": [
+      "hetzner"
+    ],
+    "hevy": [
+      "hevy"
+    ],
+    "hexlet": [
+      "hexlet"
+    ],
+    "hexo": [
+      "hexo"
+    ],
+    "hey": [
+      "hey"
+    ],
+    "hibernate": [
+      "hibernate"
+    ],
+    "hibob": [
+      "bob",
+      "hi bob"
+    ],
+    "hilton": [
+      "hilton"
+    ],
+    "hiltonhotelsandresorts": [
+      "hilton hotels & resorts"
+    ],
+    "hitachi": [
+      "hitachi"
+    ],
+    "hive": [
+      "hive"
+    ],
+    "hive-blockchain": [
+      "hive"
+    ],
+    "hivemq": [
+      "hivemq"
+    ],
+    "homarr": [
+      "homarr"
+    ],
+    "homeadvisor": [
+      "homeadvisor"
+    ],
+    "homeassistant": [
+      "home assistant"
+    ],
+    "homeassistantcommunitystore": [
+      "home assistant community store"
+    ],
+    "homebrew": [
+      "homebrew"
+    ],
+    "homebridge": [
+      "homebridge"
+    ],
+    "homepage": [
+      "homepage"
+    ],
+    "homify": [
+      "homify"
+    ],
+    "honda": [
+      "honda"
+    ],
+    "honey": [
+      "honey"
+    ],
+    "honeybadger": [
+      "honeybadger"
+    ],
+    "honeygain": [
+      "honeygain"
+    ],
+    "hono": [
+      "hono"
+    ],
+    "honor": [
+      "honor"
+    ],
+    "hootsuite": [
+      "hootsuite"
+    ],
+    "hoppscotch": [
+      "hoppscotch"
+    ],
+    "hostinger": [
+      "hostinger"
+    ],
+    "hotelsdotcom": [
+      "hotels.com"
+    ],
+    "hotjar": [
+      "hotjar"
+    ],
+    "hotwire": [
+      "hotwire"
+    ],
+    "houdini": [
+      "houdini"
+    ],
+    "houzz": [
+      "houzz"
+    ],
+    "hp": [
+      "hp"
+    ],
+    "hsbc": [
+      "hsbc"
+    ],
+    "htc": [
+      "htc"
+    ],
+    "htcvive": [
+      "htc vive"
+    ],
+    "html5": [
+      "html5"
+    ],
+    "htmlacademy": [
+      "html academy"
+    ],
+    "htmx": [
+      "htmx"
+    ],
+    "htop": [
+      "htop"
+    ],
+    "httpie": [
+      "httpie"
+    ],
+    "huawei": [
+      "huawei"
+    ],
+    "hubspot": [
+      "hubspot"
+    ],
+    "huggingface": [
+      "hugging face"
+    ],
+    "hugo": [
+      "hugo"
+    ],
+    "humblebundle": [
+      "humble bundle"
+    ],
+    "humhub": [
+      "humhub"
+    ],
+    "hungryjacks": [
+      "hungry jack's"
+    ],
+    "husqvarna": [
+      "husqvarna"
+    ],
+    "hyper": [
+      "hyper"
+    ],
+    "hyperskill": [
+      "hyperskill"
+    ],
+    "hyperx": [
+      "hyperx"
+    ],
+    "hypit": [
+      "hypit"
+    ],
+    "hypothesis": [
+      "hypothesis"
+    ],
+    "hyprland": [
+      "hyprland"
+    ],
+    "hyundai": [
+      "hyundai"
+    ],
+    "i18next": [
+      "i18next"
+    ],
+    "i3": [
+      "i3"
+    ],
+    "iata": [
+      "iata"
+    ],
+    "ibeacon": [
+      "ibeacon"
+    ],
+    "iberia": [
+      "iberia"
+    ],
+    "iced": [
+      "iced"
+    ],
+    "iceland": [
+      "iceland"
+    ],
+    "icicibank": [
+      "icici bank"
+    ],
+    "icinga": [
+      "icinga"
+    ],
+    "icloud": [
+      "icloud"
+    ],
+    "icomoon": [
+      "icomoon"
+    ],
+    "icon": [
+      "icon"
+    ],
+    "iconfinder": [
+      "iconfinder"
+    ],
+    "iconify": [
+      "iconify"
+    ],
+    "iconjar": [
+      "iconjar"
+    ],
+    "icons8": [
+      "icons8"
+    ],
+    "icq": [
+      "icq"
+    ],
+    "ieee": [
+      "ieee"
+    ],
+    "ifixit": [
+      "ifixit"
+    ],
+    "ifood": [
+      "ifood"
+    ],
+    "ifttt": [
+      "ifttt"
+    ],
+    "igdb": [
+      "igdb"
+    ],
+    "ign": [
+      "ign"
+    ],
+    "iheartradio": [
+      "iheartradio"
+    ],
+    "ikea": [
+      "ikea"
+    ],
+    "iledefrancemobilites": [
+      "île-de-france mobilités"
+    ],
+    "ilovepdf": [
+      "ilovepdf"
+    ],
+    "imagedotsc": [
+      "image.sc"
+    ],
+    "imagej": [
+      "imagej"
+    ],
+    "imagetoolbox": [
+      "image toolbox"
+    ],
+    "imdb": [
+      "imdb"
+    ],
+    "imessage": [
+      "imessage"
+    ],
+    "imgur": [
+      "imgur"
+    ],
+    "immer": [
+      "immer"
+    ],
+    "immersivetranslate": [
+      "immersive translate"
+    ],
+    "immich": [
+      "immich"
+    ],
+    "imou": [
+      "imou"
+    ],
+    "improvmx": [
+      "improvmx"
+    ],
+    "indeed": [
+      "indeed"
+    ],
+    "indiansuperleague": [
+      "indian super league"
+    ],
+    "indiehackers": [
+      "indie hackers"
+    ],
+    "indieweb": [
+      "indieweb"
+    ],
+    "indigo": [
+      "indigo"
+    ],
+    "inductiveautomation": [
+      "inductive automation"
+    ],
+    "inertia": [
+      "inertia"
+    ],
+    "infiniti": [
+      "infiniti"
+    ],
+    "infinityfree": [
+      "infinityfree"
+    ],
+    "influxdb": [
+      "influxdb"
+    ],
+    "infomaniak": [
+      "infomaniak"
+    ],
+    "infoq": [
+      "infoq"
+    ],
+    "infosys": [
+      "infosys"
+    ],
+    "infracost": [
+      "infracost"
+    ],
+    "infuse": [
+      "infuse"
+    ],
+    "ingress": [
+      "ingress"
+    ],
+    "inkdrop": [
+      "inkdrop"
+    ],
+    "inkscape": [
+      "inkscape"
+    ],
+    "inoreader": [
+      "inoreader"
+    ],
+    "inquirer": [
+      "inquirer"
+    ],
+    "insomnia": [
+      "insomnia"
+    ],
+    "inspire": [
+      "inspire"
+    ],
+    "insta360": [
+      "insta360"
+    ],
+    "instacart": [
+      "instacart"
+    ],
+    "instagram": [
+      "instagram"
+    ],
+    "instapaper": [
+      "instapaper"
+    ],
+    "instatus": [
+      "instatus"
+    ],
+    "instructables": [
+      "instructables"
+    ],
+    "instructure": [
+      "instructure"
+    ],
+    "intel": [
+      "intel"
+    ],
+    "intellijidea": [
+      "intellij idea"
+    ],
+    "interactiondesignfoundation": [
+      "interaction design foundation"
+    ],
+    "interactjs": [
+      "interactjs"
+    ],
+    "interbase": [
+      "interbase"
+    ],
+    "intercom": [
+      "intercom"
+    ],
+    "intermarche": [
+      "intermarche"
+    ],
+    "internetarchive": [
+      "internet archive"
+    ],
+    "internetcomputer": [
+      "internet computer",
+      "internet computer protocol"
+    ],
+    "intigriti": [
+      "intigriti"
+    ],
+    "intuit": [
+      "intuit"
+    ],
+    "invidious": [
+      "invidious"
+    ],
+    "invoiceninja": [
+      "invoice ninja"
+    ],
+    "iobroker": [
+      "iobroker"
+    ],
+    "ionic": [
+      "ionic"
+    ],
+    "ionos": [
+      "ionos"
+    ],
+    "ios": [
+      "ios"
+    ],
+    "iota": [
+      "iota"
+    ],
+    "ipfs": [
+      "ipfs"
+    ],
+    "iris": [
+      "iris"
+    ],
+    "irobot": [
+      "irobot"
+    ],
+    "isc2": [
+      "(isc)²",
+      "isc2"
+    ],
+    "isro": [
+      "indian space research organization",
+      "isro"
+    ],
+    "issuu": [
+      "issuu"
+    ],
+    "istio": [
+      "istio"
+    ],
+    "itchdotio": [
+      "itch.io"
+    ],
+    "iterm2": [
+      "iterm2"
+    ],
+    "itunes": [
+      "itunes"
+    ],
+    "itvx": [
+      "itvx"
+    ],
+    "iveco": [
+      "iveco"
+    ],
+    "jabber": [
+      "jabber"
+    ],
+    "jaeger": [
+      "jaeger"
+    ],
+    "jameson": [
+      "jameson"
+    ],
+    "jamstack": [
+      "jamstack"
+    ],
+    "japanairlines": [
+      "japan airlines"
+    ],
+    "jasmine": [
+      "jasmine"
+    ],
+    "javascript": [
+      "javascript"
+    ],
+    "jbl": [
+      "jbl"
+    ],
+    "jcb": [
+      "jcb"
+    ],
+    "jdoodle": [
+      "jdoodle"
+    ],
+    "jeep": [
+      "jeep"
+    ],
+    "jekyll": [
+      "jekyll"
+    ],
+    "jellyfin": [
+      "jellyfin"
+    ],
+    "jenkins": [
+      "jenkins"
+    ],
+    "jest": [
+      "jest"
+    ],
+    "jet": [
+      "jet"
+    ],
+    "jetblue": [
+      "jetblue"
+    ],
+    "jetbrains": [
+      "jetbrains"
+    ],
+    "jetpackcompose": [
+      "jetpack compose"
+    ],
+    "jfrog": [
+      "jfrog"
+    ],
+    "jfrogpipelines": [
+      "jfrog pipelines"
+    ],
+    "jhipster": [
+      "jhipster"
+    ],
+    "jinja": [
+      "jinja"
+    ],
+    "jio": [
+      "jio"
+    ],
+    "jira": [
+      "jira"
+    ],
+    "jirasoftware": [
+      "jira software"
+    ],
+    "jitpack": [
+      "jitpack"
+    ],
+    "jitsi": [
+      "jitsi"
+    ],
+    "johndeere": [
+      "john deere"
+    ],
+    "joomla": [
+      "joomla"
+    ],
+    "joplin": [
+      "joplin"
+    ],
+    "jordan": [
+      "jordan"
+    ],
+    "jouav": [
+      "jouav"
+    ],
+    "jovian": [
+      "jovian"
+    ],
+    "jpeg": [
+      "jpeg"
+    ],
+    "jquery": [
+      "jquery"
+    ],
+    "jrgroup": [
+      "jr group"
+    ],
+    "jsdelivr": [
+      "jsdelivr"
+    ],
+    "jsfiddle": [
+      "jsfiddle"
+    ],
+    "json": [
+      "json"
+    ],
+    "jsonwebtokens": [
+      "json web tokens"
+    ],
+    "jsr": [
+      "jsr"
+    ],
+    "jss": [
+      "jss"
+    ],
+    "juce": [
+      "juce"
+    ],
+    "juejin": [
+      "juejin"
+    ],
+    "juke": [
+      "juke"
+    ],
+    "julia": [
+      "julia"
+    ],
+    "junipernetworks": [
+      "juniper networks"
+    ],
+    "junit5": [
+      "junit5"
+    ],
+    "jupyter": [
+      "jupyter"
+    ],
+    "just": [
+      "just"
+    ],
+    "justeat": [
+      "just eat",
+      "just eat takeaway.com"
+    ],
+    "justgiving": [
+      "justgiving"
+    ],
+    "k3s": [
+      "k3s"
+    ],
+    "k6": [
+      "grafana k6",
+      "k6"
+    ],
+    "kaggle": [
+      "kaggle"
+    ],
+    "kagi": [
+      "kagi"
+    ],
+    "kahoot": [
+      "kahoot!"
+    ],
+    "kaios": [
+      "kaios"
+    ],
+    "kakao": [
+      "kakao"
+    ],
+    "kakaotalk": [
+      "kakaotalk"
+    ],
+    "kalilinux": [
+      "kali linux"
+    ],
+    "kamailio": [
+      "kamailio"
+    ],
+    "kando": [
+      "kando"
+    ],
+    "kaniko": [
+      "kaniko"
+    ],
+    "karakeep": [
+      "karakeep"
+    ],
+    "karlsruherverkehrsverbund": [
+      "karlsruher verkehrsverbund"
+    ],
+    "kasasmart": [
+      "kasa smart"
+    ],
+    "kashflow": [
+      "kashflow"
+    ],
+    "kaspersky": [
+      "kaspersky"
+    ],
+    "katana": [
+      "katana"
+    ],
+    "kaufland": [
+      "kaufland"
+    ],
+    "kde": [
+      "kde"
+    ],
+    "kdeneon": [
+      "kde neon"
+    ],
+    "kdenlive": [
+      "kdenlive"
+    ],
+    "kdeplasma": [
+      "kde plasma"
+    ],
+    "kedro": [
+      "kedro"
+    ],
+    "keenetic": [
+      "keenetic"
+    ],
+    "keepachangelog": [
+      "keep a changelog"
+    ],
+    "keepassxc": [
+      "keepassxc"
+    ],
+    "keeper": [
+      "keeper"
+    ],
+    "keeweb": [
+      "keeweb"
+    ],
+    "kenmei": [
+      "kenmei"
+    ],
+    "kentico": [
+      "kentico"
+    ],
+    "keploy": [
+      "keploy"
+    ],
+    "keras": [
+      "keras"
+    ],
+    "keybase": [
+      "keybase"
+    ],
+    "keycdn": [
+      "keycdn"
+    ],
+    "keycloak": [
+      "keycloak"
+    ],
+    "keystone": [
+      "keystone"
+    ],
+    "kfc": [
+      "kentucky fried chicken",
+      "kfc"
+    ],
+    "khanacademy": [
+      "khan academy"
+    ],
+    "khronosgroup": [
+      "khronos group"
+    ],
+    "kia": [
+      "kia"
+    ],
+    "kibana": [
+      "kibana"
+    ],
+    "kicad": [
+      "kicad"
+    ],
+    "kick": [
+      "kick"
+    ],
+    "kickstarter": [
+      "kickstarter"
+    ],
+    "kik": [
+      "kik"
+    ],
+    "kimi": [
+      "kimi"
+    ],
+    "kingstontechnology": [
+      "kingston",
+      "kingston technology"
+    ],
+    "kinopoisk": [
+      "kinopoisk"
+    ],
+    "kinsta": [
+      "kinsta"
+    ],
+    "kirby": [
+      "kirby"
+    ],
+    "kit": [
+      "kit"
+    ],
+    "kitsu": [
+      "kitsu"
+    ],
+    "kitty": [
+      "kitty"
+    ],
+    "kiwix": [
+      "kiwix"
+    ],
+    "klarna": [
+      "klarna"
+    ],
+    "kleinanzeigen": [
+      "ebay kleinanzeigen",
+      "kleinanzeigen"
+    ],
+    "klm": [
+      "klm"
+    ],
+    "klook": [
+      "klook"
+    ],
+    "knative": [
+      "knative"
+    ],
+    "knexdotjs": [
+      "knex.js"
+    ],
+    "knime": [
+      "knime"
+    ],
+    "knip": [
+      "knip"
+    ],
+    "knowledgebase": [
+      "knowledgebase"
+    ],
+    "known": [
+      "known"
+    ],
+    "koa": [
+      "koa"
+    ],
+    "koc": [
+      "koc"
+    ],
+    "kodak": [
+      "kodak"
+    ],
+    "kodi": [
+      "kodi"
+    ],
+    "kodular": [
+      "kodular"
+    ],
+    "koenigsegg": [
+      "koenigsegg"
+    ],
+    "kofax": [
+      "kofax"
+    ],
+    "kofi": [
+      "ko-fi"
+    ],
+    "komoot": [
+      "komoot"
+    ],
+    "konami": [
+      "konami"
+    ],
+    "kong": [
+      "kong"
+    ],
+    "kongregate": [
+      "kongregate"
+    ],
+    "konva": [
+      "konva"
+    ],
+    "koreader": [
+      "koreader"
+    ],
+    "kotlin": [
+      "kotlin"
+    ],
+    "koyeb": [
+      "koyeb"
+    ],
+    "kred": [
+      "kred"
+    ],
+    "krita": [
+      "krita"
+    ],
+    "ktm": [
+      "ktm"
+    ],
+    "ktor": [
+      "ktor"
+    ],
+    "kuaishou": [
+      "kuaishou"
+    ],
+    "kubernetes": [
+      "kubernetes"
+    ],
+    "kubespray": [
+      "kubespray"
+    ],
+    "kubuntu": [
+      "kubuntu"
+    ],
+    "kucoin": [
+      "kucoin"
+    ],
+    "kueski": [
+      "kueski"
+    ],
+    "kuma": [
+      "kuma"
+    ],
+    "kununu": [
+      "kununu"
+    ],
+    "kuula": [
+      "kuula"
+    ],
+    "kx": [
+      "kx"
+    ],
+    "kyocera": [
+      "kyocera"
+    ],
+    "labex": [
+      "labex"
+    ],
+    "labview": [
+      "labview"
+    ],
+    "lada": [
+      "lada"
+    ],
+    "lamborghini": [
+      "lamborghini"
+    ],
+    "langchain": [
+      "langchain"
+    ],
+    "langchaincorporate": [
+      "langchain corporate"
+    ],
+    "langflow": [
+      "langflow"
+    ],
+    "langgraph": [
+      "langgraph"
+    ],
+    "languagetool": [
+      "languagetool"
+    ],
+    "lapce": [
+      "lapce"
+    ],
+    "laragon": [
+      "laragon"
+    ],
+    "laravel": [
+      "laravel"
+    ],
+    "laravelhorizon": [
+      "laravel horizon"
+    ],
+    "laravelnova": [
+      "laravel nova"
+    ],
+    "lastdotfm": [
+      "last.fm"
+    ],
+    "lastpass": [
+      "lastpass"
+    ],
+    "latex": [
+      "latex"
+    ],
+    "launchpad": [
+      "launchpad"
+    ],
+    "lazarus": [
+      "lazarus"
+    ],
+    "lazyvim": [
+      "lazyvim"
+    ],
+    "lbry": [
+      "lbry"
+    ],
+    "leaderprice": [
+      "leader price"
+    ],
+    "leaflet": [
+      "leaflet"
+    ],
+    "leagueoflegends": [
+      "league of legends"
+    ],
+    "leanpub": [
+      "leanpub"
+    ],
+    "leetcode": [
+      "leetcode"
+    ],
+    "lefthook": [
+      "lefthook"
+    ],
+    "legacygames": [
+      "legacy games"
+    ],
+    "leica": [
+      "leica"
+    ],
+    "lemmy": [
+      "lemmy"
+    ],
+    "lemonsqueezy": [
+      "lemon squeezy"
+    ],
+    "lenovo": [
+      "lenovo"
+    ],
+    "lens": [
+      "lens"
+    ],
+    "leptos": [
+      "leptos"
+    ],
+    "lequipe": [
+      "l'équipe"
+    ],
+    "lerna": [
+      "lerna"
+    ],
+    "leroymerlin": [
+      "leroy merlin"
+    ],
+    "leslibraires": [
+      "les libraires"
+    ],
+    "less": [
+      "less"
+    ],
+    "letsencrypt": [
+      "let's encrypt"
+    ],
+    "letterboxd": [
+      "letterboxd"
+    ],
+    "levelsdotfyi": [
+      "levels.fyi"
+    ],
+    "lg": [
+      "lg"
+    ],
+    "liberadotchat": [
+      "libera.chat"
+    ],
+    "liberapay": [
+      "liberapay"
+    ],
+    "librariesdotio": [
+      "libraries.io"
+    ],
+    "librarything": [
+      "librarything"
+    ],
+    "libreoffice": [
+      "libreoffice"
+    ],
+    "libreofficebase": [
+      "libreoffice base"
+    ],
+    "libreofficecalc": [
+      "libreoffice calc"
+    ],
+    "libreofficedraw": [
+      "libreoffice draw"
+    ],
+    "libreofficeimpress": [
+      "libreoffice impress"
+    ],
+    "libreofficemath": [
+      "libreoffice math"
+    ],
+    "libreofficewriter": [
+      "libreoffice writer"
+    ],
+    "libretranslate": [
+      "libretranslate"
+    ],
+    "libretube": [
+      "libretube"
+    ],
+    "librewolf": [
+      "librewolf"
+    ],
+    "libuv": [
+      "libuv"
+    ],
+    "lichess": [
+      "lichess"
+    ],
+    "lidl": [
+      "lidl"
+    ],
+    "lifx": [
+      "lifx"
+    ],
+    "lightburn": [
+      "lightburn"
+    ],
+    "lighthouse": [
+      "lighthouse"
+    ],
+    "lightning": [
+      "lightning"
+    ],
+    "limesurvey": [
+      "limesurvey"
+    ],
+    "line": [
+      "line"
+    ],
+    "lineageos": [
+      "lineageos"
+    ],
+    "linear": [
+      "linear"
+    ],
+    "lining": [
+      "li-ning"
+    ],
+    "linkerd": [
+      "linkerd"
+    ],
+    "linkfire": [
+      "linkfire"
+    ],
+    "linksys": [
+      "linksys"
+    ],
+    "linktree": [
+      "linktree"
+    ],
+    "linkvertise": [
+      "linkvertise"
+    ],
+    "linphone": [
+      "linphone"
+    ],
+    "lintcode": [
+      "lintcode"
+    ],
+    "linux": [
+      "linux"
+    ],
+    "linuxcontainers": [
+      "linux containers"
+    ],
+    "linuxfoundation": [
+      "linux foundation"
+    ],
+    "linuxmint": [
+      "linux mint"
+    ],
+    "linuxprofessionalinstitute": [
+      "linux professional institute"
+    ],
+    "linuxserver": [
+      "linuxserver"
+    ],
+    "lionair": [
+      "lion air"
+    ],
+    "liquibase": [
+      "liquibase"
+    ],
+    "listenhub": [
+      "listenhub"
+    ],
+    "listmonk": [
+      "listmonk"
+    ],
+    "lit": [
+      "lit"
+    ],
+    "litecoin": [
+      "litecoin"
+    ],
+    "literal": [
+      "literal"
+    ],
+    "litiengine": [
+      "litiengine"
+    ],
+    "livechat": [
+      "livechat"
+    ],
+    "livejournal": [
+      "livejournal"
+    ],
+    "livekit": [
+      "livekit"
+    ],
+    "livewire": [
+      "livewire"
+    ],
+    "llvm": [
+      "llvm"
+    ],
+    "lmms": [
+      "lmms"
+    ],
+    "lmstudio": [
+      "bionic",
+      "lm studio",
+      "lm studio bionic",
+      "lmstudio"
+    ],
+    "lobsters": [
+      "lobsters"
+    ],
+    "local": [
+      "local"
+    ],
+    "localsend": [
+      "localsend"
+    ],
+    "localxpose": [
+      "localxpose"
+    ],
+    "locust": [
+      "locust"
+    ],
+    "lodash": [
+      "lodash"
+    ],
+    "logmein": [
+      "logmein"
+    ],
+    "logseq": [
+      "logseq"
+    ],
+    "logstash": [
+      "logstash"
+    ],
+    "longhorn": [
+      "longhorn"
+    ],
+    "looker": [
+      "looker"
+    ],
+    "loom": [
+      "loom"
+    ],
+    "loop": [
+      "loop"
+    ],
+    "loopback": [
+      "loopback"
+    ],
+    "loops": [
+      "loops"
+    ],
+    "lootcrate": [
+      "loot crate"
+    ],
+    "lospec": [
+      "lospec"
+    ],
+    "lotpolishairlines": [
+      "lot polish airlines"
+    ],
+    "lottiefiles": [
+      "lottiefiles"
+    ],
+    "ltspice": [
+      "ltspice"
+    ],
+    "lua": [
+      "lua"
+    ],
+    "luanti": [
+      "luanti"
+    ],
+    "luau": [
+      "luau"
+    ],
+    "lubuntu": [
+      "lubuntu"
+    ],
+    "lucia": [
+      "lucia"
+    ],
+    "lucid": [
+      "lucid"
+    ],
+    "lucide": [
+      "lucide"
+    ],
+    "ludwig": [
+      "ludwig"
+    ],
+    "lufthansa": [
+      "lufthansa"
+    ],
+    "lumen": [
+      "lumen"
+    ],
+    "lunacy": [
+      "lunacy"
+    ],
+    "luogu": [
+      "luogu"
+    ],
+    "lutris": [
+      "lutris"
+    ],
+    "lvgl": [
+      "light and versatile graphics library",
+      "lvgl"
+    ],
+    "lydia": [
+      "lydia"
+    ],
+    "lyft": [
+      "lyft"
+    ],
+    "m5stack": [
+      "m5stack"
+    ],
+    "maas": [
+      "maas"
+    ],
+    "macos": [
+      "macos"
+    ],
+    "macpaw": [
+      "macpaw"
+    ],
+    "macports": [
+      "macports"
+    ],
+    "macys": [
+      "macy's"
+    ],
+    "magasinsu": [
+      "magasins u"
+    ],
+    "magic": [
+      "magic"
+    ],
+    "magisk": [
+      "magisk"
+    ],
+    "mahindra": [
+      "mahindra"
+    ],
+    "mailbox": [
+      "mailbox"
+    ],
+    "mailchimp": [
+      "mailchimp"
+    ],
+    "maildotcom": [
+      "mail.com"
+    ],
+    "maildotru": [
+      "mail.ru"
+    ],
+    "mailgun": [
+      "mailgun"
+    ],
+    "mailtrap": [
+      "mailtrap"
+    ],
+    "mainwp": [
+      "mainwp"
+    ],
+    "majorleaguehacking": [
+      "major league hacking"
+    ],
+    "make": [
+      "make"
+    ],
+    "makerbot": [
+      "makerbot"
+    ],
+    "malt": [
+      "malt"
+    ],
+    "malwarebytes": [
+      "malwarebytes"
+    ],
+    "mambaui": [
+      "mamba ui"
+    ],
+    "mamp": [
+      "mamp"
+    ],
+    "man": [
+      "man"
+    ],
+    "manageiq": [
+      "manageiq"
+    ],
+    "mangacollec": [
+      "mangacollec"
+    ],
+    "mangaupdates": [
+      "baka-updates manga",
+      "mangaupdates"
+    ],
+    "manjaro": [
+      "manjaro"
+    ],
+    "mantine": [
+      "mantine"
+    ],
+    "mapbox": [
+      "mapbox"
+    ],
+    "mapillary": [
+      "mapillary"
+    ],
+    "maplibre": [
+      "maplibre"
+    ],
+    "maptiler": [
+      "maptiler"
+    ],
+    "mariadb": [
+      "mariadb"
+    ],
+    "mariadbfoundation": [
+      "mariadb foundation"
+    ],
+    "markdown": [
+      "markdown"
+    ],
+    "marko": [
+      "marko"
+    ],
+    "marriott": [
+      "marriott"
+    ],
+    "marvelapp": [
+      "marvelapp"
+    ],
+    "maserati": [
+      "maserati"
+    ],
+    "mastercard": [
+      "mastercard"
+    ],
+    "mastercomfig": [
+      "mastercomfig"
+    ],
+    "mastodon": [
+      "mastodon"
+    ],
+    "materialdesign": [
+      "material design"
+    ],
+    "materialdesignicons": [
+      "material design icons"
+    ],
+    "materialformkdocs": [
+      "material for mkdocs"
+    ],
+    "matillion": [
+      "matillion"
+    ],
+    "matomo": [
+      "matomo"
+    ],
+    "matrix": [
+      "matrix"
+    ],
+    "matterdotjs": [
+      "matter.js"
+    ],
+    "mattermost": [
+      "mattermost"
+    ],
+    "matternet": [
+      "matternet"
+    ],
+    "mautic": [
+      "mautic"
+    ],
+    "max": [
+      "max"
+    ],
+    "maxplanckgesellschaft": [
+      "max-planck-gesellschaft"
+    ],
+    "maytag": [
+      "maytag"
+    ],
+    "mazda": [
+      "mazda"
+    ],
+    "maze": [
+      "maze"
+    ],
+    "mcafee": [
+      "mcafee"
+    ],
+    "mcdonalds": [
+      "mcdonald's"
+    ],
+    "mclaren": [
+      "mclaren"
+    ],
+    "mdblist": [
+      "mdblist"
+    ],
+    "mdbook": [
+      "mdbook"
+    ],
+    "mdnwebdocs": [
+      "mdn web docs"
+    ],
+    "mdx": [
+      "mdx"
+    ],
+    "mealie": [
+      "mealie"
+    ],
+    "mediafire": [
+      "mediafire"
+    ],
+    "mediamarkt": [
+      "mediamarkt"
+    ],
+    "mediapipe": [
+      "mediapipe"
+    ],
+    "mediatek": [
+      "mediatek"
+    ],
+    "medibangpaint": [
+      "medibang paint"
+    ],
+    "medium": [
+      "medium"
+    ],
+    "medusa": [
+      "medusa"
+    ],
+    "meetup": [
+      "meetup"
+    ],
+    "mega": [
+      "mega"
+    ],
+    "meilisearch": [
+      "meilisearch"
+    ],
+    "meituan": [
+      "meituan"
+    ],
+    "meizu": [
+      "meizu"
+    ],
+    "mendeley": [
+      "mendeley"
+    ],
+    "mentorcruise": [
+      "mentorcruise"
+    ],
+    "mercadopago": [
+      "mercado pago"
+    ],
+    "merck": [
+      "merck"
+    ],
+    "mercurial": [
+      "mercurial"
+    ],
+    "mermaid": [
+      "mermaid"
+    ],
+    "messenger": [
+      "messenger"
+    ],
+    "meta": [
+      "meta"
+    ],
+    "metaai": [
+      "meta ai"
+    ],
+    "metabase": [
+      "metabase"
+    ],
+    "metacritic": [
+      "metacritic"
+    ],
+    "metafilter": [
+      "metafilter"
+    ],
+    "metager": [
+      "metager"
+    ],
+    "metasploit": [
+      "metasploit"
+    ],
+    "meteor": [
+      "meteor"
+    ],
+    "metro": [
+      "metro"
+    ],
+    "metrodelaciudaddemexico": [
+      "metro de la ciudad de méxico"
+    ],
+    "metrodemadrid": [
+      "metro de madrid"
+    ],
+    "metrodeparis": [
+      "métro de paris"
+    ],
+    "mewe": [
+      "mewe"
+    ],
+    "mezmo": [
+      "mezmo"
+    ],
+    "mg": [
+      "mg",
+      "morris garages"
+    ],
+    "microbit": [
+      "micro:bit"
+    ],
+    "microdotblog": [
+      "micro.blog"
+    ],
+    "microeditor": [
+      "micro editor"
+    ],
+    "micropython": [
+      "micropython"
+    ],
+    "microstation": [
+      "microstation"
+    ],
+    "microstrategy": [
+      "microstrategy"
+    ],
+    "midi": [
+      "midi"
+    ],
+    "migadu": [
+      "migadu"
+    ],
+    "mihon": [
+      "mihon"
+    ],
+    "mihoyo": [
+      "mihoyo"
+    ],
+    "mikrotik": [
+      "mikrotik"
+    ],
+    "milanote": [
+      "milanote"
+    ],
+    "milvus": [
+      "milvus"
+    ],
+    "minds": [
+      "minds"
+    ],
+    "mingww64": [
+      "mingw-w64"
+    ],
+    "mini": [
+      "mini"
+    ],
+    "minimax": [
+      "minimax"
+    ],
+    "minio": [
+      "minio"
+    ],
+    "mintlify": [
+      "mintlify"
+    ],
+    "minutemailer": [
+      "minutemailer"
+    ],
+    "miraheze": [
+      "miraheze"
+    ],
+    "miro": [
+      "miro"
+    ],
+    "misskey": [
+      "misskey"
+    ],
+    "mistralai": [
+      "mistral ai"
+    ],
+    "mitsubishi": [
+      "mitsubishi"
+    ],
+    "mix": [
+      "mix"
+    ],
+    "mixcloud": [
+      "mixcloud"
+    ],
+    "mixpanel": [
+      "mixpanel"
+    ],
+    "mlb": [
+      "major league baseball",
+      "mlb"
+    ],
+    "mlflow": [
+      "mlflow"
+    ],
+    "mobx": [
+      "mobx"
+    ],
+    "mobxstatetree": [
+      "mobx-state-tree"
+    ],
+    "mocha": [
+      "mocha"
+    ],
+    "mockserviceworker": [
+      "mock service worker"
+    ],
+    "modal": [
+      "modal"
+    ],
+    "modelcontextprotocol": [
+      "mcp",
+      "model context protocol"
+    ],
+    "modelscope": [
+      "modelscope"
+    ],
+    "modin": [
+      "modin"
+    ],
+    "modrinth": [
+      "modrinth"
+    ],
+    "modx": [
+      "modx"
+    ],
+    "mojeek": [
+      "mojeek"
+    ],
+    "moleculer": [
+      "moleculer"
+    ],
+    "momenteo": [
+      "momenteo"
+    ],
+    "monero": [
+      "monero"
+    ],
+    "moneygram": [
+      "moneygram"
+    ],
+    "mongodb": [
+      "mongodb"
+    ],
+    "mongoose": [
+      "mongoose"
+    ],
+    "mongoosedotws": [
+      "mongoose"
+    ],
+    "monica": [
+      "monica"
+    ],
+    "monkeytie": [
+      "monkey tie"
+    ],
+    "monkeytype": [
+      "monkeytype"
+    ],
+    "monogame": [
+      "monogame"
+    ],
+    "monoprix": [
+      "monoprix"
+    ],
+    "monster": [
+      "monster"
+    ],
+    "monzo": [
+      "monzo"
+    ],
+    "moo": [
+      "moo"
+    ],
+    "moodle": [
+      "moodle"
+    ],
+    "moonrepo": [
+      "moonrepo"
+    ],
+    "moonshotai": [
+      "moonshot ai"
+    ],
+    "moq": [
+      "moq"
+    ],
+    "moqups": [
+      "moqups"
+    ],
+    "morrisons": [
+      "morrisons"
+    ],
+    "moscowmetro": [
+      "moscow metro"
+    ],
+    "motorola": [
+      "motorola"
+    ],
+    "movistar": [
+      "movistar"
+    ],
+    "mozilla": [
+      "mozilla"
+    ],
+    "mpv": [
+      "mpv"
+    ],
+    "mqtt": [
+      "mqtt"
+    ],
+    "msi": [
+      "micro-star international",
+      "msi"
+    ],
+    "msibusiness": [
+      "msi business"
+    ],
+    "mta": [
+      "mta"
+    ],
+    "mtr": [
+      "mtr"
+    ],
+    "mubi": [
+      "mubi"
+    ],
+    "mui": [
+      "material-ui",
+      "mui"
+    ],
+    "muller": [
+      "müller"
+    ],
+    "mullvad": [
+      "mullvad",
+      "mullvad vpn"
+    ],
+    "multisim": [
+      "multisim"
+    ],
+    "mumble": [
+      "mumble"
+    ],
+    "muo": [
+      "makeuseof",
+      "muo"
+    ],
+    "mural": [
+      "mural"
+    ],
+    "musicbrainz": [
+      "musicbrainz"
+    ],
+    "mxlinux": [
+      "mx linux"
+    ],
+    "myanimelist": [
+      "mal",
+      "myanimelist"
+    ],
+    "myget": [
+      "myget"
+    ],
+    "myob": [
+      "myob"
+    ],
+    "myshows": [
+      "myshows"
+    ],
+    "myspace": [
+      "myspace"
+    ],
+    "mysql": [
+      "mysql"
+    ],
+    "n26": [
+      "n26"
+    ],
+    "n8n": [
+      "n8n"
+    ],
+    "namebase": [
+      "namebase"
+    ],
+    "namecheap": [
+      "namecheap"
+    ],
+    "namemc": [
+      "namemc"
+    ],
+    "namesilo": [
+      "namesilo"
+    ],
+    "namuwiki": [
+      "namu wiki"
+    ],
+    "nano": [
+      "nano"
+    ],
+    "nanostores": [
+      "nano stores"
+    ],
+    "napster": [
+      "napster"
+    ],
+    "nasa": [
+      "nasa"
+    ],
+    "nationalgrid": [
+      "national grid"
+    ],
+    "nationalrail": [
+      "national rail"
+    ],
+    "nativescript": [
+      "nativescript"
+    ],
+    "natsdotio": [
+      "nats.io"
+    ],
+    "naver": [
+      "naver"
+    ],
+    "nba": [
+      "nba"
+    ],
+    "nbb": [
+      "nbb"
+    ],
+    "nbc": [
+      "nbc"
+    ],
+    "ndi": [
+      "ndi"
+    ],
+    "ndr": [
+      "ndr"
+    ],
+    "near": [
+      "near"
+    ],
+    "nebula": [
+      "nebula"
+    ],
+    "nec": [
+      "nec"
+    ],
+    "nederlandsespoorwegen": [
+      "nederlandse spoorwegen"
+    ],
+    "neo4j": [
+      "neo4j"
+    ],
+    "neon": [
+      "neon"
+    ],
+    "neovim": [
+      "neovim"
+    ],
+    "neptune": [
+      "neptune"
+    ],
+    "nestjs": [
+      "nestjs"
+    ],
+    "netapp": [
+      "netapp"
+    ],
+    "netbsd": [
+      "netbsd"
+    ],
+    "netcup": [
+      "netcup"
+    ],
+    "netdata": [
+      "netdata"
+    ],
+    "neteasecloudmusic": [
+      "netease cloud music"
+    ],
+    "netflix": [
+      "netflix"
+    ],
+    "netgear": [
+      "netgear"
+    ],
+    "netim": [
+      "netim"
+    ],
+    "netlify": [
+      "netlify"
+    ],
+    "nette": [
+      "nette"
+    ],
+    "netto": [
+      "netto"
+    ],
+    "neutralinojs": [
+      "neutralinojs"
+    ],
+    "newapi": [
+      "new api"
+    ],
+    "newbalance": [
+      "new balance"
+    ],
+    "newegg": [
+      "newegg"
+    ],
+    "newgrounds": [
+      "newgrounds"
+    ],
+    "newjapanprowrestling": [
+      "new japan pro-wrestling",
+      "njpw"
+    ],
+    "newpipe": [
+      "newpipe"
+    ],
+    "newrelic": [
+      "new relic"
+    ],
+    "newyorktimes": [
+      "new york times"
+    ],
+    "nexon": [
+      "nexon"
+    ],
+    "nextbike": [
+      "nextbike"
+    ],
+    "nextbilliondotai": [
+      "nextbillion.ai"
+    ],
+    "nextcloud": [
+      "nextcloud"
+    ],
+    "nextdns": [
+      "nextdns"
+    ],
+    "nextdoor": [
+      "nextdoor"
+    ],
+    "nextdotjs": [
+      "next.js"
+    ],
+    "nextflow": [
+      "nextflow"
+    ],
+    "nextra": [
+      "nextra"
+    ],
+    "nfc": [
+      "nfc"
+    ],
+    "nfcore": [
+      "nf-core"
+    ],
+    "nginx": [
+      "nginx"
+    ],
+    "nginxproxymanager": [
+      "nginx proxy manager"
+    ],
+    "ngrok": [
+      "ngrok"
+    ],
+    "ngrx": [
+      "ngrx"
+    ],
+    "nhl": [
+      "national hockey league",
+      "nhl"
+    ],
+    "nhost": [
+      "nhost"
+    ],
+    "nicehash": [
+      "nicehash"
+    ],
+    "niconico": [
+      "niconico"
+    ],
+    "nike": [
+      "nike"
+    ],
+    "nikon": [
+      "nikon"
+    ],
+    "nim": [
+      "nim"
+    ],
+    "niri": [
+      "niri"
+    ],
+    "nissan": [
+      "nissan"
+    ],
+    "nixos": [
+      "nixos"
+    ],
+    "nobaralinux": [
+      "nobara linux"
+    ],
+    "nodebb": [
+      "nodebb"
+    ],
+    "nodedotjs": [
+      "node.js"
+    ],
+    "nodegui": [
+      "nodegui"
+    ],
+    "nodemon": [
+      "nodemon"
+    ],
+    "nodered": [
+      "node-red"
+    ],
+    "nokia": [
+      "nokia"
+    ],
+    "nomad": [
+      "nomad"
+    ],
+    "norco": [
+      "norco"
+    ],
+    "nordicsemiconductor": [
+      "nordic semiconductor"
+    ],
+    "nordvpn": [
+      "nordvpn"
+    ],
+    "normalizedotcss": [
+      "normalize.css"
+    ],
+    "norton": [
+      "norton"
+    ],
+    "norwegian": [
+      "norwegian"
+    ],
+    "note": [
+      "note"
+    ],
+    "notebooklm": [
+      "notebooklm"
+    ],
+    "notepadplusplus": [
+      "notepad++"
+    ],
+    "notesnook": [
+      "notesnook"
+    ],
+    "notion": [
+      "notion"
+    ],
+    "notist": [
+      "notist"
+    ],
+    "nounproject": [
+      "noun project"
+    ],
+    "novu": [
+      "novu"
+    ],
+    "now": [
+      "now"
+    ],
+    "npm": [
+      "npm"
+    ],
+    "nrwl": [
+      "nrwl"
+    ],
+    "nsis": [
+      "nsis",
+      "nullsoft scriptable install system"
+    ],
+    "ntfy": [
+      "ntfy"
+    ],
+    "nubank": [
+      "nubank"
+    ],
+    "nucleo": [
+      "nucleo"
+    ],
+    "nuget": [
+      "nuget"
+    ],
+    "nuke": [
+      "nuke"
+    ],
+    "numba": [
+      "numba"
+    ],
+    "numpy": [
+      "numpy"
+    ],
+    "nunjucks": [
+      "nunjucks"
+    ],
+    "nushell": [
+      "nushell"
+    ],
+    "nutanix": [
+      "nutanix"
+    ],
+    "nuxt": [
+      "nuxt",
+      "nuxt.js"
+    ],
+    "nvidia": [
+      "nvidia"
+    ],
+    "nvm": [
+      "nvm"
+    ],
+    "nx": [
+      "nx"
+    ],
+    "nxp": [
+      "nxp"
+    ],
+    "nzxt": [
+      "nzxt"
+    ],
+    "o2": [
+      "o2"
+    ],
+    "obb": [
+      "öbb",
+      "österreichische bundesbahnen"
+    ],
+    "observable": [
+      "observable"
+    ],
+    "obsidian": [
+      "obsidian"
+    ],
+    "obsstudio": [
+      "obs studio"
+    ],
+    "obtainium": [
+      "obtainium"
+    ],
+    "ocaml": [
+      "ocaml"
+    ],
+    "oceanbase": [
+      "oceanbase"
+    ],
+    "oclc": [
+      "oclc"
+    ],
+    "oclif": [
+      "oclif"
+    ],
+    "octanerender": [
+      "octane render",
+      "otoy"
+    ],
+    "octave": [
+      "octave"
+    ],
+    "octobercms": [
+      "october cms"
+    ],
+    "octoprint": [
+      "octoprint"
+    ],
+    "octopusdeploy": [
+      "octopus deploy"
+    ],
+    "oculus": [
+      "oculus"
+    ],
+    "odido": [
+      "odido"
+    ],
+    "odin": [
+      "odin"
+    ],
+    "odnoklassniki": [
+      "odnoklassniki"
+    ],
+    "odoo": [
+      "odoo"
+    ],
+    "odysee": [
+      "odysee"
+    ],
+    "ohdear": [
+      "oh dear"
+    ],
+    "okcupid": [
+      "okcupid"
+    ],
+    "okta": [
+      "okta"
+    ],
+    "okx": [
+      "okx"
+    ],
+    "ollama": [
+      "ollama"
+    ],
+    "omadacloud": [
+      "omada cloud"
+    ],
+    "omarchy": [
+      "omarchy"
+    ],
+    "oneplus": [
+      "oneplus"
+    ],
+    "onestream": [
+      "onestream"
+    ],
+    "onlyfans": [
+      "onlyfans"
+    ],
+    "onlyoffice": [
+      "onlyoffice"
+    ],
+    "onnx": [
+      "onnx"
+    ],
+    "onstar": [
+      "onstar"
+    ],
+    "oomol": [
+      "oomol"
+    ],
+    "opel": [
+      "opel"
+    ],
+    "open3d": [
+      "open3d"
+    ],
+    "openaccess": [
+      "open access"
+    ],
+    "openaigym": [
+      "openai gym"
+    ],
+    "openapiinitiative": [
+      "openapi initiative"
+    ],
+    "openbadges": [
+      "open badges"
+    ],
+    "openbao": [
+      "openbao"
+    ],
+    "openbsd": [
+      "openbsd"
+    ],
+    "openbugbounty": [
+      "open bug bounty"
+    ],
+    "opencage": [
+      "opencage"
+    ],
+    "opencode": [
+      "opencode"
+    ],
+    "opencollective": [
+      "open collective"
+    ],
+    "opencontainersinitiative": [
+      "open containers initiative"
+    ],
+    "opencritic": [
+      "opencritic"
+    ],
+    "opencv": [
+      "opencv"
+    ],
+    "openfaas": [
+      "openfaas"
+    ],
+    "opengl": [
+      "opengl"
+    ],
+    "openhab": [
+      "openhab"
+    ],
+    "openid": [
+      "openid"
+    ],
+    "openjdk": [
+      "openjdk"
+    ],
+    "openjsfoundation": [
+      "openjs foundation"
+    ],
+    "openlayers": [
+      "openlayers"
+    ],
+    "openmediavault": [
+      "openmediavault"
+    ],
+    "openmined": [
+      "openmined"
+    ],
+    "opennebula": [
+      "opennebula"
+    ],
+    "openproject": [
+      "openproject"
+    ],
+    "openrouter": [
+      "openrouter"
+    ],
+    "openscad": [
+      "openscad"
+    ],
+    "opensea": [
+      "opensea"
+    ],
+    "opensearch": [
+      "opensearch"
+    ],
+    "opensourcehardware": [
+      "open source hardware",
+      "oshwa"
+    ],
+    "opensourceinitiative": [
+      "open source initiative"
+    ],
+    "openssl": [
+      "openssl"
+    ],
+    "openstack": [
+      "openstack"
+    ],
+    "openstreetmap": [
+      "openstreetmap"
+    ],
+    "opensuse": [
+      "opensuse"
+    ],
+    "opentelemetry": [
+      "opentelemetry",
+      "otel"
+    ],
+    "opentext": [
+      "micro focus",
+      "opentext"
+    ],
+    "opentofu": [
+      "opentf",
+      "opentofu",
+      "terraform"
+    ],
+    "opentui": [
+      "opentui"
+    ],
+    "openverse": [
+      "openverse"
+    ],
+    "openvpn": [
+      "openvpn"
+    ],
+    "openvsx": [
+      "openvsx"
+    ],
+    "openwrt": [
+      "openwrt"
+    ],
+    "openzeppelin": [
+      "openzeppelin"
+    ],
+    "openzfs": [
+      "openzfs"
+    ],
+    "opera": [
+      "opera"
+    ],
+    "operagx": [
+      "opera gx"
+    ],
+    "opnsense": [
+      "opnsense"
+    ],
+    "oppo": [
+      "oppo"
+    ],
+    "opsgenie": [
+      "opsgenie"
+    ],
+    "opslevel": [
+      "opslevel"
+    ],
+    "optimism": [
+      "optimism"
+    ],
+    "optuna": [
+      "optuna"
+    ],
+    "orange": [
+      "orange"
+    ],
+    "orchardcore": [
+      "orchard core"
+    ],
+    "orcid": [
+      "orcid"
+    ],
+    "oreilly": [
+      "o'reilly"
+    ],
+    "org": [
+      "org"
+    ],
+    "organicmaps": [
+      "organic maps"
+    ],
+    "origin": [
+      "origin"
+    ],
+    "ory": [
+      "ory"
+    ],
+    "osano": [
+      "osano"
+    ],
+    "osf": [
+      "open science framework",
+      "osf"
+    ],
+    "osgeo": [
+      "osgeo"
+    ],
+    "oshkosh": [
+      "oshkosh"
+    ],
+    "osmand": [
+      "osmand"
+    ],
+    "osmc": [
+      "osmc"
+    ],
+    "osu": [
+      "osu!"
+    ],
+    "otto": [
+      "otto"
+    ],
+    "outline": [
+      "outline"
+    ],
+    "overcast": [
+      "overcast"
+    ],
+    "overleaf": [
+      "overleaf"
+    ],
+    "ovh": [
+      "ovh"
+    ],
+    "owasp": [
+      "owasp"
+    ],
+    "owncloud": [
+      "owncloud"
+    ],
+    "oxc": [
+      "oxc"
+    ],
+    "oxygen": [
+      "oxygen"
+    ],
+    "oyo": [
+      "oyo"
+    ],
+    "p5dotjs": [
+      "p5.js"
+    ],
+    "packagist": [
+      "packagist"
+    ],
+    "packer": [
+      "packer"
+    ],
+    "packt": [
+      "packt"
+    ],
+    "paddle": [
+      "paddle"
+    ],
+    "paddlepaddle": [
+      "paddlepaddle"
+    ],
+    "paddypower": [
+      "paddy power"
+    ],
+    "padlet": [
+      "padlet"
+    ],
+    "pagekit": [
+      "pagekit"
+    ],
+    "pagerduty": [
+      "pagerduty"
+    ],
+    "pagespeedinsights": [
+      "pagespeed insights"
+    ],
+    "pagseguro": [
+      "pagseguro"
+    ],
+    "palantir": [
+      "palantir"
+    ],
+    "paloaltonetworks": [
+      "palo alto networks"
+    ],
+    "paloaltosoftware": [
+      "palo alto software"
+    ],
+    "panasonic": [
+      "panasonic"
+    ],
+    "pandas": [
+      "pandas"
+    ],
+    "pandoc": [
+      "pandoc"
+    ],
+    "pandora": [
+      "pandora"
+    ],
+    "pangolin": [
+      "pangolin"
+    ],
+    "pantheon": [
+      "pantheon"
+    ],
+    "paperlessngx": [
+      "paperless-ngx"
+    ],
+    "paperspace": [
+      "paperspace"
+    ],
+    "paperswithcode": [
+      "papers with code"
+    ],
+    "paradoxinteractive": [
+      "paradox interactive"
+    ],
+    "paramountplus": [
+      "paramount+"
+    ],
+    "paritysubstrate": [
+      "parity substrate"
+    ],
+    "parrotsecurity": [
+      "parrot security"
+    ],
+    "parsedotly": [
+      "parse.ly"
+    ],
+    "passbolt": [
+      "passbolt"
+    ],
+    "passport": [
+      "passport"
+    ],
+    "pastebin": [
+      "pastebin"
+    ],
+    "patreon": [
+      "patreon"
+    ],
+    "payback": [
+      "payback"
+    ],
+    "paychex": [
+      "paychex"
+    ],
+    "payhip": [
+      "payhip"
+    ],
+    "payloadcms": [
+      "payload cms"
+    ],
+    "payoneer": [
+      "payoneer"
+    ],
+    "paypal": [
+      "paypal"
+    ],
+    "paysafe": [
+      "paysafe"
+    ],
+    "paytm": [
+      "paytm"
+    ],
+    "pcgamingwiki": [
+      "pcgamingwiki"
+    ],
+    "pdm": [
+      "pdm"
+    ],
+    "pdq": [
+      "pdq"
+    ],
+    "peakdesign": [
+      "peak design"
+    ],
+    "pearson": [
+      "pearson"
+    ],
+    "peerlist": [
+      "peerlist"
+    ],
+    "peertube": [
+      "peertube"
+    ],
+    "pegasusairlines": [
+      "pegasus airlines"
+    ],
+    "pelican": [
+      "pelican"
+    ],
+    "peloton": [
+      "peloton"
+    ],
+    "penny": [
+      "penny"
+    ],
+    "penpot": [
+      "penpot"
+    ],
+    "percy": [
+      "percy"
+    ],
+    "perforce": [
+      "perforce"
+    ],
+    "perl": [
+      "perl"
+    ],
+    "perplexity": [
+      "perplexity"
+    ],
+    "persistent": [
+      "persistent"
+    ],
+    "personio": [
+      "personio"
+    ],
+    "petsathome": [
+      "pets at home"
+    ],
+    "peugeot": [
+      "peugeot"
+    ],
+    "pexels": [
+      "pexels"
+    ],
+    "pfsense": [
+      "pfsense"
+    ],
+    "phabricator": [
+      "phabricator"
+    ],
+    "philipshue": [
+      "philips hue"
+    ],
+    "phoenixframework": [
+      "phoenix framework"
+    ],
+    "phonepe": [
+      "phonepe"
+    ],
+    "phosphoricons": [
+      "phosphor icons"
+    ],
+    "photobucket": [
+      "photobucket"
+    ],
+    "photocrowd": [
+      "photocrowd"
+    ],
+    "photon": [
+      "photon"
+    ],
+    "photopea": [
+      "photopea"
+    ],
+    "php": [
+      "php"
+    ],
+    "phpbb": [
+      "phpbb"
+    ],
+    "phpmyadmin": [
+      "phpmyadmin"
+    ],
+    "phpstorm": [
+      "phpstorm"
+    ],
+    "pi": [
+      "pi"
+    ],
+    "piaggiogroup": [
+      "piaggio group"
+    ],
+    "piapro": [
+      "piapro"
+    ],
+    "picardsurgeles": [
+      "picard surgelés"
+    ],
+    "picartodottv": [
+      "picarto.tv"
+    ],
+    "picnic": [
+      "picnic"
+    ],
+    "picpay": [
+      "picpay"
+    ],
+    "picrew": [
+      "picrew"
+    ],
+    "picsart": [
+      "picsart"
+    ],
+    "picxy": [
+      "picxy"
+    ],
+    "pihole": [
+      "pi-hole"
+    ],
+    "pimcore": [
+      "pimcore"
+    ],
+    "pinboard": [
+      "pinboard"
+    ],
+    "pinescript": [
+      "pine script"
+    ],
+    "pinetwork": [
+      "pi network"
+    ],
+    "pingdom": [
+      "pingdom"
+    ],
+    "pinia": [
+      "pinia"
+    ],
+    "pino": [
+      "pino"
+    ],
+    "pinterest": [
+      "pinterest"
+    ],
+    "pioneerdj": [
+      "pioneer dj"
+    ],
+    "pipecat": [
+      "pipecat"
+    ],
+    "piped": [
+      "piped"
+    ],
+    "pipx": [
+      "pipx"
+    ],
+    "pivotaltracker": [
+      "pivotal tracker"
+    ],
+    "piwigo": [
+      "piwigo"
+    ],
+    "pix": [
+      "pix"
+    ],
+    "pixabay": [
+      "pixabay"
+    ],
+    "pixelfed": [
+      "pixelfed"
+    ],
+    "pixiv": [
+      "pixiv"
+    ],
+    "pixlr": [
+      "pixlr"
+    ],
+    "pkgsrc": [
+      "pkgsrc"
+    ],
+    "plane": [
+      "plane"
+    ],
+    "planet": [
+      "planet"
+    ],
+    "planetscale": [
+      "planetscale"
+    ],
+    "plangrid": [
+      "plangrid"
+    ],
+    "platformdotsh": [
+      "platform.sh"
+    ],
+    "platformio": [
+      "platformio"
+    ],
+    "platzi": [
+      "platzi"
+    ],
+    "plausibleanalytics": [
+      "plausible analytics"
+    ],
+    "playcanvas": [
+      "playcanvas"
+    ],
+    "playerdotme": [
+      "player.me"
+    ],
+    "playerfm": [
+      "player fm"
+    ],
+    "playstation": [
+      "playstation"
+    ],
+    "playstation2": [
+      "playstation 2"
+    ],
+    "playstation3": [
+      "playstation 3"
+    ],
+    "playstation4": [
+      "playstation 4"
+    ],
+    "playstation5": [
+      "playstation 5"
+    ],
+    "playstationportable": [
+      "playstation portable",
+      "psp"
+    ],
+    "playstationvita": [
+      "playstation vita"
+    ],
+    "pleroma": [
+      "pleroma"
+    ],
+    "plesk": [
+      "plesk"
+    ],
+    "plex": [
+      "plex"
+    ],
+    "plotly": [
+      "plotly"
+    ],
+    "plume": [
+      "plume"
+    ],
+    "pluralsight": [
+      "pluralsight"
+    ],
+    "plurk": [
+      "plurk"
+    ],
+    "pm2": [
+      "pm2"
+    ],
+    "pnpm": [
+      "pnpm"
+    ],
+    "pocketbase": [
+      "pocketbase"
+    ],
+    "pocketcasts": [
+      "pocket casts"
+    ],
+    "podcastaddict": [
+      "podcast addict"
+    ],
+    "podcastindex": [
+      "podcast index"
+    ],
+    "podman": [
+      "podman"
+    ],
+    "poe": [
+      "poe"
+    ],
+    "poetry": [
+      "poetry"
+    ],
+    "polars": [
+      "polars"
+    ],
+    "polestar": [
+      "polestar"
+    ],
+    "polkadot": [
+      "polkadot"
+    ],
+    "poly": [
+      "poly"
+    ],
+    "polygon": [
+      "matic",
+      "polygon"
+    ],
+    "polymerproject": [
+      "polymer project"
+    ],
+    "polywork": [
+      "polywork"
+    ],
+    "pomerium": [
+      "pomerium"
+    ],
+    "pond5": [
+      "pond5"
+    ],
+    "popos": [
+      "pop!_os"
+    ],
+    "porkbun": [
+      "porkbun"
+    ],
+    "porsche": [
+      "porsche"
+    ],
+    "portableappsdotcom": [
+      "portableapps.com"
+    ],
+    "portainer": [
+      "portainer"
+    ],
+    "portswigger": [
+      "portswigger"
+    ],
+    "posit": [
+      "posit"
+    ],
+    "postcss": [
+      "postcss"
+    ],
+    "postgresql": [
+      "postgresql"
+    ],
+    "posthog": [
+      "posthog"
+    ],
+    "postiz": [
+      "postiz"
+    ],
+    "postman": [
+      "postman"
+    ],
+    "postmates": [
+      "postmates"
+    ],
+    "powers": [
+      "powers"
+    ],
+    "prdotco": [
+      "pr.co"
+    ],
+    "preact": [
+      "preact"
+    ],
+    "precommit": [
+      "pre-commit"
+    ],
+    "prefect": [
+      "prefect"
+    ],
+    "prek": [
+      "prek"
+    ],
+    "premid": [
+      "premid"
+    ],
+    "premierleague": [
+      "premier league"
+    ],
+    "prepbytes": [
+      "prepbytes"
+    ],
+    "prestashop": [
+      "prestashop"
+    ],
+    "presto": [
+      "presto"
+    ],
+    "prettier": [
+      "prettier"
+    ],
+    "pretzel": [
+      "pretzel"
+    ],
+    "prevention": [
+      "prevention"
+    ],
+    "prezi": [
+      "prezi"
+    ],
+    "primefaces": [
+      "primefaces"
+    ],
+    "primeng": [
+      "primeng"
+    ],
+    "primereact": [
+      "primereact"
+    ],
+    "primevue": [
+      "primevue"
+    ],
+    "printables": [
+      "printables"
+    ],
+    "prisma": [
+      "prisma"
+    ],
+    "prismic": [
+      "prismic"
+    ],
+    "privatedivision": [
+      "private division"
+    ],
+    "privateinternetaccess": [
+      "pia",
+      "private internet access"
+    ],
+    "probot": [
+      "probot"
+    ],
+    "processingfoundation": [
+      "processing foundation"
+    ],
+    "processon": [
+      "processon"
+    ],
+    "processwire": [
+      "processwire"
+    ],
+    "producthunt": [
+      "product hunt"
+    ],
+    "progate": [
+      "progate"
+    ],
+    "progress": [
+      "progress"
+    ],
+    "prometheus": [
+      "prometheus"
+    ],
+    "pronounsdotpage": [
+      "pronouns.page"
+    ],
+    "prosemirror": [
+      "prosemirror"
+    ],
+    "prosieben": [
+      "prosieben"
+    ],
+    "proteus": [
+      "proteus"
+    ],
+    "protocolsdotio": [
+      "protocols.io"
+    ],
+    "protodotio": [
+      "proto.io"
+    ],
+    "proton": [
+      "proton"
+    ],
+    "protoncalendar": [
+      "proton calendar"
+    ],
+    "protondb": [
+      "protondb"
+    ],
+    "protondrive": [
+      "proton drive"
+    ],
+    "protonmail": [
+      "proton mail"
+    ],
+    "protonvpn": [
+      "proton vpn"
+    ],
+    "protools": [
+      "pro tools"
+    ],
+    "protractor": [
+      "protractor"
+    ],
+    "proxmox": [
+      "proxmox"
+    ],
+    "pterodactyl": [
+      "pterodactyl"
+    ],
+    "pubg": [
+      "pubg"
+    ],
+    "publons": [
+      "publons"
+    ],
+    "pubmed": [
+      "pubmed"
+    ],
+    "pug": [
+      "pug"
+    ],
+    "pulumi": [
+      "pulumi"
+    ],
+    "puma": [
+      "puma"
+    ],
+    "puppet": [
+      "puppet"
+    ],
+    "puppeteer": [
+      "puppeteer"
+    ],
+    "purescript": [
+      "purescript"
+    ],
+    "purgecss": [
+      "purgecss"
+    ],
+    "purism": [
+      "purism"
+    ],
+    "pushbullet": [
+      "pushbullet"
+    ],
+    "pusher": [
+      "pusher"
+    ],
+    "pwa": [
+      "progressive web application",
+      "pwa"
+    ],
+    "pycharm": [
+      "pycharm"
+    ],
+    "pycqa": [
+      "pycqa"
+    ],
+    "pydantic": [
+      "pydantic"
+    ],
+    "pyg": [
+      "pyg",
+      "pytorch geometric"
+    ],
+    "pypi": [
+      "pypi"
+    ],
+    "pypy": [
+      "pypy"
+    ],
+    "pyscaffold": [
+      "pyscaffold"
+    ],
+    "pysyft": [
+      "pysyft"
+    ],
+    "pytest": [
+      "pytest"
+    ],
+    "python": [
+      "python"
+    ],
+    "pythonanywhere": [
+      "pythonanywhere"
+    ],
+    "pytorch": [
+      "pytorch"
+    ],
+    "pyup": [
+      "pyup"
+    ],
+    "qantas": [
+      "qantas"
+    ],
+    "qase": [
+      "qase"
+    ],
+    "qatarairways": [
+      "qatar airways"
+    ],
+    "qbittorrent": [
+      "qbittorrent"
+    ],
+    "qdrant": [
+      "qdrant"
+    ],
+    "qemu": [
+      "qemu"
+    ],
+    "qgis": [
+      "qgis"
+    ],
+    "qi": [
+      "qi"
+    ],
+    "qiita": [
+      "qiita"
+    ],
+    "qiskit": [
+      "qiskit"
+    ],
+    "qiwi": [
+      "qiwi"
+    ],
+    "qlik": [
+      "qlik"
+    ],
+    "qlty": [
+      "qlty"
+    ],
+    "qmk": [
+      "qmk"
+    ],
+    "qnap": [
+      "qnap",
+      "quality network appliance provider"
+    ],
+    "qodo": [
+      "qodo"
+    ],
+    "qq": [
+      "qq"
+    ],
+    "qt": [
+      "qt"
+    ],
+    "quad9": [
+      "9.9.9.9",
+      "quad9",
+      "quad9 dns"
+    ],
+    "qualcomm": [
+      "qualcomm"
+    ],
+    "qualtrics": [
+      "qualtrics"
+    ],
+    "qualys": [
+      "qualys"
+    ],
+    "quantcast": [
+      "quantcast"
+    ],
+    "quantconnect": [
+      "quantconnect"
+    ],
+    "quarkus": [
+      "quarkus"
+    ],
+    "quarto": [
+      "quarto"
+    ],
+    "quasar": [
+      "quasar"
+    ],
+    "qubesos": [
+      "qubes os"
+    ],
+    "quest": [
+      "quest"
+    ],
+    "quickbooks": [
+      "quickbooks"
+    ],
+    "quicklook": [
+      "quicklook"
+    ],
+    "quicktime": [
+      "quicktime"
+    ],
+    "quicktype": [
+      "quicktype"
+    ],
+    "quizlet": [
+      "quizlet"
+    ],
+    "quora": [
+      "quora"
+    ],
+    "qwant": [
+      "qwant"
+    ],
+    "qwen": [
+      "qwen"
+    ],
+    "qwik": [
+      "qwik"
+    ],
+    "qwiklabs": [
+      "qwiklabs"
+    ],
+    "qzone": [
+      "qzone"
+    ],
+    "r": [
+      "r"
+    ],
+    "r3": [
+      "r3"
+    ],
+    "rabbitmq": [
+      "rabbitmq"
+    ],
+    "racket": [
+      "racket"
+    ],
+    "radar": [
+      "radar"
+    ],
+    "radarr": [
+      "radarr"
+    ],
+    "radiantearth": [
+      "radiant earth"
+    ],
+    "radiofrance": [
+      "radio france"
+    ],
+    "radixui": [
+      "radix ui"
+    ],
+    "radstudio": [
+      "rad studio"
+    ],
+    "railway": [
+      "railway"
+    ],
+    "rainmeter": [
+      "rainmeter"
+    ],
+    "rainyun": [
+      "rainyun"
+    ],
+    "rakuten": [
+      "rakuten"
+    ],
+    "rakutenkobo": [
+      "rakuten kobo"
+    ],
+    "ram": [
+      "ram"
+    ],
+    "rancher": [
+      "rancher"
+    ],
+    "rapid": [
+      "rapid"
+    ],
+    "rarible": [
+      "rarible"
+    ],
+    "rasa": [
+      "rasa"
+    ],
+    "raspberrypi": [
+      "raspberry pi"
+    ],
+    "ratatui": [
+      "ratatui"
+    ],
+    "ravelry": [
+      "ravelry"
+    ],
+    "ray": [
+      "ray"
+    ],
+    "raycast": [
+      "raycast"
+    ],
+    "raylib": [
+      "raylib"
+    ],
+    "razer": [
+      "razer"
+    ],
+    "razorpay": [
+      "razorpay"
+    ],
+    "rclone": [
+      "rclone"
+    ],
+    "react": [
+      "react"
+    ],
+    "reactbootstrap": [
+      "react bootstrap"
+    ],
+    "reacthookform": [
+      "react hook form"
+    ],
+    "reactiveresume": [
+      "reactive resume"
+    ],
+    "reactivex": [
+      "reactivex"
+    ],
+    "reactos": [
+      "reactos"
+    ],
+    "reactquery": [
+      "react query"
+    ],
+    "reactrouter": [
+      "react router"
+    ],
+    "reacttable": [
+      "react table"
+    ],
+    "readdotcv": [
+      "read.cv"
+    ],
+    "readme": [
+      "readme"
+    ],
+    "readthedocs": [
+      "read the docs"
+    ],
+    "reason": [
+      "reason"
+    ],
+    "reasonstudios": [
+      "reason studios"
+    ],
+    "recoil": [
+      "recoil"
+    ],
+    "red": [
+      "red"
+    ],
+    "redash": [
+      "redash"
+    ],
+    "redbubble": [
+      "redbubble"
+    ],
+    "redbull": [
+      "red bull"
+    ],
+    "redcandlegames": [
+      "red candle games"
+    ],
+    "reddit": [
+      "reddit"
+    ],
+    "redhat": [
+      "red hat"
+    ],
+    "redhatopenshift": [
+      "red hat open shift"
+    ],
+    "redis": [
+      "redis"
+    ],
+    "redmine": [
+      "redmine"
+    ],
+    "redox": [
+      "redox"
+    ],
+    "redragon": [
+      "redragon"
+    ],
+    "redsys": [
+      "redsys"
+    ],
+    "redux": [
+      "redux"
+    ],
+    "reduxsaga": [
+      "redux-saga"
+    ],
+    "redwoodjs": [
+      "redwoodjs"
+    ],
+    "reebok": [
+      "reebok"
+    ],
+    "refine": [
+      "refine"
+    ],
+    "refinedgithub": [
+      "refined github"
+    ],
+    "reflex": [
+      "reflex"
+    ],
+    "rekaui": [
+      "reka ui"
+    ],
+    "relay": [
+      "relay"
+    ],
+    "relianceindustrieslimited": [
+      "reliance industries limited"
+    ],
+    "remark": [
+      "remark"
+    ],
+    "remedyentertainment": [
+      "remedy entertainment"
+    ],
+    "remix": [
+      "remix"
+    ],
+    "removedotbg": [
+      "remove.bg"
+    ],
+    "renault": [
+      "renault"
+    ],
+    "render": [
+      "render"
+    ],
+    "renovate": [
+      "renovate"
+    ],
+    "renpy": [
+      "ren'py"
+    ],
+    "renren": [
+      "renren"
+    ],
+    "replicate": [
+      "replicate"
+    ],
+    "replit": [
+      "replit"
+    ],
+    "republicofgamers": [
+      "asus rog",
+      "republic of gamers",
+      "rog"
+    ],
+    "rescript": [
+      "rescript"
+    ],
+    "rescuetime": [
+      "rescuetime"
+    ],
+    "researchgate": [
+      "researchgate"
+    ],
+    "resend": [
+      "resend"
+    ],
+    "resharper": [
+      "resharper"
+    ],
+    "resurrectionremixos": [
+      "resurrection remix os"
+    ],
+    "retool": [
+      "retool"
+    ],
+    "retroachievements": [
+      "retro achievements"
+    ],
+    "retroarch": [
+      "retroarch"
+    ],
+    "retropie": [
+      "retropie"
+    ],
+    "revanced": [
+      "revanced"
+    ],
+    "revealdotjs": [
+      "reveal.js"
+    ],
+    "revenuecat": [
+      "revenuecat"
+    ],
+    "reverbnation": [
+      "reverbnation"
+    ],
+    "revoltdotchat": [
+      "revolt",
+      "revolt.chat"
+    ],
+    "revolut": [
+      "revolut"
+    ],
+    "rewe": [
+      "rewe"
+    ],
+    "rezgo": [
+      "rezgo"
+    ],
+    "rhinoceros": [
+      "rhinoceros"
+    ],
+    "rich": [
+      "rich"
+    ],
+    "rider": [
+      "rider"
+    ],
+    "rimacautomobili": [
+      "rimac automobili"
+    ],
+    "rime": [
+      "rime"
+    ],
+    "ring": [
+      "ring"
+    ],
+    "riotgames": [
+      "riot games"
+    ],
+    "ripple": [
+      "ripple"
+    ],
+    "riscv": [
+      "risc-v"
+    ],
+    "riseup": [
+      "riseup"
+    ],
+    "ritzcarlton": [
+      "ritz carlton"
+    ],
+    "rive": [
+      "rive"
+    ],
+    "roadmapdotsh": [
+      "roadmap.sh"
+    ],
+    "roamresearch": [
+      "roam research"
+    ],
+    "robinhood": [
+      "robinhood"
+    ],
+    "roblox": [
+      "roblox"
+    ],
+    "robloxstudio": [
+      "roblox studio"
+    ],
+    "roboflow": [
+      "roboflow"
+    ],
+    "robotframework": [
+      "robot framework"
+    ],
+    "rocket": [
+      "rocket"
+    ],
+    "rocketdotchat": [
+      "rocket.chat"
+    ],
+    "rocksdb": [
+      "rocksdb"
+    ],
+    "rockstargames": [
+      "rockstar games"
+    ],
+    "rockwellautomation": [
+      "rockwell automation"
+    ],
+    "rockylinux": [
+      "rocky linux"
+    ],
+    "roku": [
+      "roku"
+    ],
+    "roll20": [
+      "roll20"
+    ],
+    "rollbar": [
+      "rollbar"
+    ],
+    "rolldown": [
+      "rolldown"
+    ],
+    "rollsroyce": [
+      "rolls-royce"
+    ],
+    "rollupdotjs": [
+      "rollup.js"
+    ],
+    "rook": [
+      "rook"
+    ],
+    "roon": [
+      "roon"
+    ],
+    "root": [
+      "root"
+    ],
+    "rootme": [
+      "root me"
+    ],
+    "roots": [
+      "roots"
+    ],
+    "rootsbedrock": [
+      "roots bedrock"
+    ],
+    "rootssage": [
+      "roots sage"
+    ],
+    "ros": [
+      "ros"
+    ],
+    "rossmann": [
+      "rossmann"
+    ],
+    "rotaryinternational": [
+      "rotary international"
+    ],
+    "rottentomatoes": [
+      "rotten tomatoes"
+    ],
+    "roundcube": [
+      "roundcube"
+    ],
+    "rsocket": [
+      "rsocket"
+    ],
+    "rss": [
+      "rss"
+    ],
+    "rstudioide": [
+      "rstudio ide"
+    ],
+    "rte": [
+      "rté"
+    ],
+    "rtl": [
+      "rtl"
+    ],
+    "rtlzwei": [
+      "rtlzwei"
+    ],
+    "rtm": [
+      "rtm",
+      "régie des transports métropolitains"
+    ],
+    "rubocop": [
+      "rubocop"
+    ],
+    "ruby": [
+      "ruby"
+    ],
+    "rubygems": [
+      "rubygems"
+    ],
+    "rubymine": [
+      "rubymine"
+    ],
+    "rubyonrails": [
+      "ruby on rails"
+    ],
+    "rubysinatra": [
+      "ruby sinatra"
+    ],
+    "ruff": [
+      "ruff"
+    ],
+    "rumahweb": [
+      "rumahweb"
+    ],
+    "rumble": [
+      "rumble"
+    ],
+    "rundeck": [
+      "rundeck"
+    ],
+    "runkeeper": [
+      "runkeeper"
+    ],
+    "runkit": [
+      "runkit"
+    ],
+    "runrundotit": [
+      "runrun.it"
+    ],
+    "rust": [
+      "rust"
+    ],
+    "rustdesk": [
+      "rustdesk"
+    ],
+    "rustfs": [
+      "rustfs"
+    ],
+    "rxdb": [
+      "rxdb"
+    ],
+    "ryanair": [
+      "ryanair"
+    ],
+    "rye": [
+      "rye"
+    ],
+    "s7airlines": [
+      "s7 airlines"
+    ],
+    "sabanci": [
+      "sabanci"
+    ],
+    "safari": [
+      "safari"
+    ],
+    "sage": [
+      "sage"
+    ],
+    "sagemath": [
+      "sagemath"
+    ],
+    "sahibinden": [
+      "sahibinden"
+    ],
+    "sailfishos": [
+      "sailfish os"
+    ],
+    "sailsdotjs": [
+      "sails.js"
+    ],
+    "salla": [
+      "salla"
+    ],
+    "saltproject": [
+      "salt project"
+    ],
+    "samsclub": [
+      "sam's club"
+    ],
+    "samsung": [
+      "samsung"
+    ],
+    "samsungpay": [
+      "samsung pay"
+    ],
+    "sanfranciscomunicipalrailway": [
+      "san francisco municipal railway"
+    ],
+    "sanic": [
+      "sanic"
+    ],
+    "sanity": [
+      "sanity"
+    ],
+    "saopaulometro": [
+      "são paulo metro"
+    ],
+    "sap": [
+      "sap"
+    ],
+    "sartorius": [
+      "sartorius"
+    ],
+    "sass": [
+      "sass"
+    ],
+    "sat1": [
+      "sat.1"
+    ],
+    "satellite": [
+      "satellite"
+    ],
+    "saturn": [
+      "saturn"
+    ],
+    "saucelabs": [
+      "sauce labs"
+    ],
+    "saudia": [
+      "saudia"
+    ],
+    "scala": [
+      "scala"
+    ],
+    "scalar": [
+      "scalar"
+    ],
+    "scaleway": [
+      "scaleway"
+    ],
+    "scan": [
+      "scan"
+    ],
+    "scania": [
+      "scania"
+    ],
+    "schneiderelectric": [
+      "schneider electric"
+    ],
+    "scikitlearn": [
+      "scikit-learn"
+    ],
+    "scilab": [
+      "scilab"
+    ],
+    "scipy": [
+      "scipy"
+    ],
+    "scopus": [
+      "scopus"
+    ],
+    "scpfoundation": [
+      "scp foundation"
+    ],
+    "scrapbox": [
+      "scrapbox"
+    ],
+    "scrapy": [
+      "scrapy"
+    ],
+    "scratch": [
+      "scratch"
+    ],
+    "screencastify": [
+      "screencastify"
+    ],
+    "scrimba": [
+      "scrimba"
+    ],
+    "scrollreveal": [
+      "scrollreveal"
+    ],
+    "scrumalliance": [
+      "scrum alliance"
+    ],
+    "scrutinizerci": [
+      "scrutinizer ci"
+    ],
+    "scylladb": [
+      "scylladb"
+    ],
+    "seafile": [
+      "seafile"
+    ],
+    "seagate": [
+      "seagate"
+    ],
+    "searxng": [
+      "searxng"
+    ],
+    "seat": [
+      "seat"
+    ],
+    "seatgeek": [
+      "seatgeek"
+    ],
+    "securityscorecard": [
+      "securityscorecard"
+    ],
+    "sefaria": [
+      "sefaria"
+    ],
+    "sega": [
+      "sega"
+    ],
+    "selenium": [
+      "selenium"
+    ],
+    "sellfy": [
+      "sellfy"
+    ],
+    "semanticrelease": [
+      "semantic-release"
+    ],
+    "semanticscholar": [
+      "semantic scholar"
+    ],
+    "semanticui": [
+      "semantic ui"
+    ],
+    "semanticuireact": [
+      "semantic ui react"
+    ],
+    "semanticweb": [
+      "semantic web"
+    ],
+    "semaphoreci": [
+      "semaphore ci"
+    ],
+    "semrush": [
+      "semrush"
+    ],
+    "semver": [
+      "semver"
+    ],
+    "sencha": [
+      "sencha"
+    ],
+    "sennheiser": [
+      "sennheiser"
+    ],
+    "sensu": [
+      "sensu"
+    ],
+    "sentry": [
+      "sentry"
+    ],
+    "sepa": [
+      "sepa"
+    ],
+    "sequelize": [
+      "sequelize"
+    ],
+    "servbay": [
+      "servbay"
+    ],
+    "serverfault": [
+      "server fault"
+    ],
+    "serverless": [
+      "serverless"
+    ],
+    "session": [
+      "session"
+    ],
+    "sessionize": [
+      "sessionize"
+    ],
+    "setapp": [
+      "setapp"
+    ],
+    "setuptools": [
+      "setuptools"
+    ],
+    "sfml": [
+      "sfml"
+    ],
+    "shadcnui": [
+      "shadcn/ui"
+    ],
+    "shadow": [
+      "shadow"
+    ],
+    "shanghaimetro": [
+      "shanghai metro"
+    ],
+    "sharex": [
+      "sharex"
+    ],
+    "sharp": [
+      "sharp"
+    ],
+    "shazam": [
+      "shazam"
+    ],
+    "shell": [
+      "shell"
+    ],
+    "shelly": [
+      "shelly"
+    ],
+    "shenzhenmetro": [
+      "shenzhen metro"
+    ],
+    "shieldsdotio": [
+      "shields.io"
+    ],
+    "shikimori": [
+      "shikimori"
+    ],
+    "shopee": [
+      "shopee"
+    ],
+    "shopify": [
+      "shopify"
+    ],
+    "shopware": [
+      "shopware"
+    ],
+    "shortcut": [
+      "shortcut"
+    ],
+    "showpad": [
+      "showpad"
+    ],
+    "showtime": [
+      "showtime"
+    ],
+    "showwcase": [
+      "showwcase"
+    ],
+    "sidekiq": [
+      "sidekiq"
+    ],
+    "sidequest": [
+      "sidequest"
+    ],
+    "siemens": [
+      "siemens"
+    ],
+    "sifive": [
+      "sifive"
+    ],
+    "signal": [
+      "signal"
+    ],
+    "silverairways": [
+      "silver airways"
+    ],
+    "similarweb": [
+      "similarweb"
+    ],
+    "simkl": [
+      "simkl"
+    ],
+    "simpleanalytics": [
+      "simple analytics"
+    ],
+    "simpleicons": [
+      "simple icons"
+    ],
+    "simpleiconscdn": [
+      "simple icons cdn"
+    ],
+    "simplelocalize": [
+      "simplelocalize"
+    ],
+    "simplelogin": [
+      "simplelogin"
+    ],
+    "simplenote": [
+      "simplenote"
+    ],
+    "simplex": [
+      "simplex"
+    ],
+    "sinaweibo": [
+      "sina weibo"
+    ],
+    "singaporeairlines": [
+      "singapore airlines"
+    ],
+    "singlestore": [
+      "singlestore"
+    ],
+    "sitecore": [
+      "sitecore"
+    ],
+    "sitepoint": [
+      "sitepoint"
+    ],
+    "siyuan": [
+      "siyuan",
+      "sy"
+    ],
+    "skaffold": [
+      "skaffold"
+    ],
+    "skeleton": [
+      "skeleton"
+    ],
+    "sketch": [
+      "sketch"
+    ],
+    "sketchfab": [
+      "sketchfab"
+    ],
+    "sketchup": [
+      "sketchup"
+    ],
+    "skillshare": [
+      "skillshare"
+    ],
+    "skoda": [
+      "škoda"
+    ],
+    "sky": [
+      "sky"
+    ],
+    "skypack": [
+      "skypack"
+    ],
+    "slackware": [
+      "slackware"
+    ],
+    "slashdot": [
+      "slashdot"
+    ],
+    "slickpic": [
+      "slickpic"
+    ],
+    "slides": [
+      "slides"
+    ],
+    "slideshare": [
+      "slideshare"
+    ],
+    "slint": [
+      "slint"
+    ],
+    "smart": [
+      "smart"
+    ],
+    "smartthings": [
+      "smartthings"
+    ],
+    "smashingmagazine": [
+      "smashing magazine"
+    ],
+    "smoothcomp": [
+      "smoothcomp"
+    ],
+    "smrt": [
+      "smrt"
+    ],
+    "smugmug": [
+      "smugmug"
+    ],
+    "snapchat": [
+      "snapchat"
+    ],
+    "snapcraft": [
+      "snapcraft"
+    ],
+    "snapdragon": [
+      "qualcomm snapdragon",
+      "snapdragon"
+    ],
+    "sncf": [
+      "sncf"
+    ],
+    "snort": [
+      "snort"
+    ],
+    "snowflake": [
+      "snowflake"
+    ],
+    "snowpack": [
+      "snowpack"
+    ],
+    "snyk": [
+      "snyk"
+    ],
+    "socialblade": [
+      "social blade"
+    ],
+    "society6": [
+      "society6"
+    ],
+    "socket": [
+      "socket"
+    ],
+    "socketdotio": [
+      "socket.io"
+    ],
+    "softcatala": [
+      "softcatalà"
+    ],
+    "softpedia": [
+      "softpedia"
+    ],
+    "sogou": [
+      "sogou"
+    ],
+    "solana": [
+      "solana"
+    ],
+    "solid": [
+      "solid"
+    ],
+    "solidity": [
+      "solidity"
+    ],
+    "sololearn": [
+      "sololearn"
+    ],
+    "solus": [
+      "solus"
+    ],
+    "solveddotac": [
+      "solved.ac"
+    ],
+    "sonar": [
+      "sonar"
+    ],
+    "sonarqubecloud": [
+      "sonarqube cloud"
+    ],
+    "sonarqubeforide": [
+      "sonarqube for ide"
+    ],
+    "sonarqubeserver": [
+      "sonarqube server"
+    ],
+    "sonarr": [
+      "sonarr"
+    ],
+    "sonatype": [
+      "sonatype"
+    ],
+    "songkick": [
+      "songkick"
+    ],
+    "songoda": [
+      "songoda"
+    ],
+    "sonicwall": [
+      "sonicwall"
+    ],
+    "sonos": [
+      "sonos"
+    ],
+    "sony": [
+      "sony"
+    ],
+    "soriana": [
+      "soriana"
+    ],
+    "soundcharts": [
+      "soundcharts"
+    ],
+    "soundcloud": [
+      "soundcloud"
+    ],
+    "sourceengine": [
+      "source engine"
+    ],
+    "sourceforge": [
+      "sourceforge"
+    ],
+    "sourcehut": [
+      "sourcehut"
+    ],
+    "sourcetree": [
+      "sourcetree"
+    ],
+    "southwestairlines": [
+      "southwest airlines"
+    ],
+    "spacemacs": [
+      "spacemacs"
+    ],
+    "spaceship": [
+      "spaceship"
+    ],
+    "spacex": [
+      "spacex"
+    ],
+    "spacy": [
+      "spacy"
+    ],
+    "sparkar": [
+      "spark ar"
+    ],
+    "sparkasse": [
+      "sparkasse"
+    ],
+    "sparkfun": [
+      "sparkfun"
+    ],
+    "sparkpost": [
+      "sparkpost"
+    ],
+    "spdx": [
+      "spdx"
+    ],
+    "speakerdeck": [
+      "speaker deck"
+    ],
+    "spectrum": [
+      "spectrum"
+    ],
+    "speedtest": [
+      "speedtest"
+    ],
+    "speedypage": [
+      "speedypage"
+    ],
+    "sphinx": [
+      "sphinx"
+    ],
+    "spidermonkey": [
+      "spidermonkey"
+    ],
+    "spigotmc": [
+      "spigotmc"
+    ],
+    "spine": [
+      "spine"
+    ],
+    "spinnaker": [
+      "spinnaker"
+    ],
+    "splunk": [
+      "splunk"
+    ],
+    "spoj": [
+      "sphere online judge",
+      "spoj"
+    ],
+    "spond": [
+      "spond"
+    ],
+    "spotify": [
+      "spotify"
+    ],
+    "spotlight": [
+      "spotlight"
+    ],
+    "spreadshirt": [
+      "spreadshirt"
+    ],
+    "spreaker": [
+      "spreaker"
+    ],
+    "spring": [
+      "spring"
+    ],
+    "spring-creators": [
+      "spring"
+    ],
+    "springboot": [
+      "spring boot"
+    ],
+    "springsecurity": [
+      "spring security"
+    ],
+    "spyderide": [
+      "spyder ide"
+    ],
+    "sqlalchemy": [
+      "sqlalchemy"
+    ],
+    "sqlite": [
+      "sqlite"
+    ],
+    "square": [
+      "square"
+    ],
+    "squareenix": [
+      "square enix"
+    ],
+    "squarespace": [
+      "squarespace"
+    ],
+    "srgssr": [
+      "srg ssr"
+    ],
+    "ssrn": [
+      "ssrn"
+    ],
+    "sst": [
+      "sst"
+    ],
+    "stackbit": [
+      "stackbit"
+    ],
+    "stackblitz": [
+      "stackblitz"
+    ],
+    "stackedit": [
+      "stackedit"
+    ],
+    "stackexchange": [
+      "stack exchange"
+    ],
+    "stackhawk": [
+      "stackhawk"
+    ],
+    "stackoverflow": [
+      "stack overflow"
+    ],
+    "stackshare": [
+      "stackshare"
+    ],
+    "stadia": [
+      "stadia"
+    ],
+    "staffbase": [
+      "staffbase"
+    ],
+    "stagetimer": [
+      "stagetimer"
+    ],
+    "standardjs": [
+      "standardjs"
+    ],
+    "standardresume": [
+      "standard resume"
+    ],
+    "starbucks": [
+      "starbucks"
+    ],
+    "stardock": [
+      "stardock"
+    ],
+    "starlingbank": [
+      "starling bank"
+    ],
+    "starship": [
+      "starship"
+    ],
+    "startdotgg": [
+      "start.gg"
+    ],
+    "startpage": [
+      "startpage"
+    ],
+    "startrek": [
+      "star trek"
+    ],
+    "starz": [
+      "starz"
+    ],
+    "statamic": [
+      "statamic"
+    ],
+    "statista": [
+      "statista"
+    ],
+    "statuspage": [
+      "statuspage"
+    ],
+    "statuspal": [
+      "statuspal"
+    ],
+    "steam": [
+      "steam"
+    ],
+    "steamdb": [
+      "steamdb"
+    ],
+    "steamdeck": [
+      "steam deck"
+    ],
+    "steamworks": [
+      "steamworks"
+    ],
+    "steelseries": [
+      "steelseries"
+    ],
+    "steem": [
+      "steem"
+    ],
+    "steemit": [
+      "steemit"
+    ],
+    "steinberg": [
+      "steinberg"
+    ],
+    "stellar": [
+      "stellar"
+    ],
+    "stencil": [
+      "stencil"
+    ],
+    "stencyl": [
+      "stencyl"
+    ],
+    "stimulus": [
+      "stimulus"
+    ],
+    "stmicroelectronics": [
+      "stmicroelectronics"
+    ],
+    "stockx": [
+      "stockx"
+    ],
+    "stopstalk": [
+      "stopstalk"
+    ],
+    "storyblok": [
+      "storyblok"
+    ],
+    "storybook": [
+      "storybook"
+    ],
+    "strapi": [
+      "strapi"
+    ],
+    "strava": [
+      "strava"
+    ],
+    "streamlabs": [
+      "streamlabs"
+    ],
+    "streamlit": [
+      "streamlit"
+    ],
+    "streamrunners": [
+      "streamrunners"
+    ],
+    "stremio": [
+      "stremio"
+    ],
+    "stripe": [
+      "stripe"
+    ],
+    "strongswan": [
+      "strongswan"
+    ],
+    "stryker": [
+      "stryker"
+    ],
+    "stubhub": [
+      "stubhub"
+    ],
+    "studio3t": [
+      "studio 3t"
+    ],
+    "styledcomponents": [
+      "styled-components"
+    ],
+    "stylelint": [
+      "stylelint"
+    ],
+    "styleshare": [
+      "styleshare"
+    ],
+    "stylus": [
+      "stylus"
+    ],
+    "subaru": [
+      "subaru"
+    ],
+    "sublimetext": [
+      "sublime text"
+    ],
+    "substack": [
+      "substack"
+    ],
+    "subtitleedit": [
+      "subtitle edit"
+    ],
+    "subversion": [
+      "subversion"
+    ],
+    "suckless": [
+      "suckless"
+    ],
+    "sui": [
+      "sui"
+    ],
+    "suitest": [
+      "suitest"
+    ],
+    "sumologic": [
+      "sumo logic"
+    ],
+    "sumup": [
+      "sumup"
+    ],
+    "suno": [
+      "suno"
+    ],
+    "sunrise": [
+      "sunrise"
+    ],
+    "supabase": [
+      "supabase"
+    ],
+    "supercell": [
+      "supercell"
+    ],
+    "supercrease": [
+      "supercrease"
+    ],
+    "supermicro": [
+      "supermicro"
+    ],
+    "superuser": [
+      "super user"
+    ],
+    "surfshark": [
+      "surfshark"
+    ],
+    "surrealdb": [
+      "surrealdb"
+    ],
+    "surveymonkey": [
+      "surveymonkey"
+    ],
+    "suse": [
+      "suse"
+    ],
+    "suzuki": [
+      "suzuki"
+    ],
+    "svelte": [
+      "svelte"
+    ],
+    "svg": [
+      "svg"
+    ],
+    "svgdotjs": [
+      "svg.js"
+    ],
+    "svgo": [
+      "svgo"
+    ],
+    "svgtrace": [
+      "svgtrace"
+    ],
+    "swagger": [
+      "swagger"
+    ],
+    "swarm": [
+      "swarm"
+    ],
+    "sway": [
+      "sway",
+      "swaywm"
+    ],
+    "swc": [
+      "swc"
+    ],
+    "swift": [
+      "swift"
+    ],
+    "swiggy": [
+      "swiggy"
+    ],
+    "swiper": [
+      "swiper"
+    ],
+    "swisscows": [
+      "swisscows"
+    ],
+    "swr": [
+      "swr"
+    ],
+    "symantec": [
+      "symantec"
+    ],
+    "symbolab": [
+      "symbolab"
+    ],
+    "symfony": [
+      "symfony"
+    ],
+    "symphony": [
+      "symphony"
+    ],
+    "sympy": [
+      "sympy"
+    ],
+    "syncthing": [
+      "syncthing"
+    ],
+    "synology": [
+      "synology"
+    ],
+    "system76": [
+      "system76"
+    ],
+    "tabelog": [
+      "tabelog"
+    ],
+    "tablecheck": [
+      "tablecheck"
+    ],
+    "tacobell": [
+      "taco bell"
+    ],
+    "tado": [
+      "tado°"
+    ],
+    "taichigraphics": [
+      "taichi graphics"
+    ],
+    "taichilang": [
+      "taichi lang"
+    ],
+    "tails": [
+      "tails"
+    ],
+    "tailscale": [
+      "tailscale"
+    ],
+    "tailwindcss": [
+      "tailwind css"
+    ],
+    "taipy": [
+      "taipy"
+    ],
+    "taketwointeractivesoftware": [
+      "take-two interactive software"
+    ],
+    "talend": [
+      "talend"
+    ],
+    "talenthouse": [
+      "talenthouse"
+    ],
+    "talos": [
+      "talos"
+    ],
+    "tamiya": [
+      "tamiya"
+    ],
+    "tampermonkey": [
+      "tampermonkey"
+    ],
+    "tangled": [
+      "tangled"
+    ],
+    "tanstack": [
+      "tanstack"
+    ],
+    "taobao": [
+      "taobao"
+    ],
+    "tapas": [
+      "tapas"
+    ],
+    "target": [
+      "target"
+    ],
+    "tarom": [
+      "tarom"
+    ],
+    "tarteaucitron": [
+      "tarteaucitron"
+    ],
+    "task": [
+      "task"
+    ],
+    "tasmota": [
+      "tasmota"
+    ],
+    "tata": [
+      "tata"
+    ],
+    "tauri": [
+      "tauri"
+    ],
+    "taxbuzz": [
+      "taxbuzz"
+    ],
+    "tcs": [
+      "tata consultancy services",
+      "tcs"
+    ],
+    "teal": [
+      "teal"
+    ],
+    "teamcity": [
+      "teamcity"
+    ],
+    "teamspeak": [
+      "teamspeak"
+    ],
+    "teamviewer": [
+      "teamviewer"
+    ],
+    "techcrunch": [
+      "techcrunch"
+    ],
+    "ted": [
+      "ted"
+    ],
+    "teepublic": [
+      "teepublic"
+    ],
+    "teespring": [
+      "teespring"
+    ],
+    "tekton": [
+      "tekton"
+    ],
+    "tele5": [
+      "tele 5"
+    ],
+    "telefonica": [
+      "telefónica"
+    ],
+    "telegram": [
+      "telegram"
+    ],
+    "telegraph": [
+      "telegraph"
+    ],
+    "telenor": [
+      "telenor"
+    ],
+    "telequebec": [
+      "télé-québec"
+    ],
+    "temporal": [
+      "temporal"
+    ],
+    "tencenthy": [
+      "tencent hy"
+    ],
+    "tensorflow": [
+      "tensorflow"
+    ],
+    "teradata": [
+      "teradata"
+    ],
+    "teratail": [
+      "teratail"
+    ],
+    "termius": [
+      "termius"
+    ],
+    "terraform": [
+      "terraform"
+    ],
+    "tesco": [
+      "tesco"
+    ],
+    "tesla": [
+      "tesla"
+    ],
+    "testcafe": [
+      "testcafe"
+    ],
+    "testin": [
+      "testin"
+    ],
+    "testinglibrary": [
+      "testing library"
+    ],
+    "testrail": [
+      "testrail"
+    ],
+    "tether": [
+      "tether",
+      "usdt"
+    ],
+    "textpattern": [
+      "textpattern"
+    ],
+    "textual": [
+      "textual"
+    ],
+    "tga": [
+      "tga",
+      "the game awards"
+    ],
+    "thangs": [
+      "thangs"
+    ],
+    "thanos": [
+      "thanos"
+    ],
+    "thealgorithms": [
+      "the algorithms"
+    ],
+    "theboringcompany": [
+      "the boring company"
+    ],
+    "theconversation": [
+      "the conversation"
+    ],
+    "thefinals": [
+      "the finals"
+    ],
+    "theguardian": [
+      "the guardian"
+    ],
+    "theirishtimes": [
+      "the irish times"
+    ],
+    "themighty": [
+      "the mighty"
+    ],
+    "themodelsresource": [
+      "the models resource"
+    ],
+    "themoviedatabase": [
+      "the movie database",
+      "tmdb"
+    ],
+    "thenorthface": [
+      "the north face"
+    ],
+    "theodinproject": [
+      "the odin project"
+    ],
+    "theplanetarysociety": [
+      "the planetary society"
+    ],
+    "theregister": [
+      "the register"
+    ],
+    "thesoundsresource": [
+      "the sounds resource"
+    ],
+    "thespritersresource": [
+      "the spriters resource"
+    ],
+    "thestorygraph": [
+      "the storygraph"
+    ],
+    "thewashingtonpost": [
+      "the washington post"
+    ],
+    "theweatherchannel": [
+      "the weather channel",
+      "weather.com"
+    ],
+    "thingiverse": [
+      "thingiverse"
+    ],
+    "things": [
+      "things"
+    ],
+    "thinkpad": [
+      "thinkpad"
+    ],
+    "thirdweb": [
+      "thirdweb"
+    ],
+    "threadless": [
+      "threadless"
+    ],
+    "threads": [
+      "threads"
+    ],
+    "threedotjs": [
+      "three.js"
+    ],
+    "threema": [
+      "threema"
+    ],
+    "thumbtack": [
+      "thumbtack"
+    ],
+    "thunderbird": [
+      "thunderbird"
+    ],
+    "thunderstore": [
+      "thunderstore"
+    ],
+    "thurgauerkantonalbank": [
+      "thurgauer kantonalbank"
+    ],
+    "thymeleaf": [
+      "thymeleaf"
+    ],
+    "ticketmaster": [
+      "ticketmaster"
+    ],
+    "tickettailor": [
+      "ticket tailor"
+    ],
+    "ticktick": [
+      "ticktick"
+    ],
+    "tidal": [
+      "tidal"
+    ],
+    "tidb": [
+      "tidb"
+    ],
+    "tiddlywiki": [
+      "tiddlywiki"
+    ],
+    "tide": [
+      "tide"
+    ],
+    "tidyverse": [
+      "tidyverse"
+    ],
+    "tietoevry": [
+      "tietoevry"
+    ],
+    "tiktok": [
+      "tiktok"
+    ],
+    "tildapublishing": [
+      "tilda publishing"
+    ],
+    "tile": [
+      "tile"
+    ],
+    "timescale": [
+      "timescale"
+    ],
+    "tina": [
+      "tina"
+    ],
+    "tinder": [
+      "tinder"
+    ],
+    "tindie": [
+      "tindie"
+    ],
+    "tinkercad": [
+      "tinkercad"
+    ],
+    "tinygrad": [
+      "tinygrad"
+    ],
+    "tinyletter": [
+      "tinyletter"
+    ],
+    "tistory": [
+      "tistory"
+    ],
+    "tldraw": [
+      "tldraw"
+    ],
+    "tmux": [
+      "tmux"
+    ],
+    "todoist": [
+      "todoist"
+    ],
+    "toggl": [
+      "toggl"
+    ],
+    "toggltrack": [
+      "toggl track"
+    ],
+    "tokio": [
+      "tokio"
+    ],
+    "tokyometro": [
+      "tokyo metro"
+    ],
+    "toll": [
+      "toll"
+    ],
+    "toml": [
+      "toml"
+    ],
+    "tomorrowland": [
+      "tomorrowland"
+    ],
+    "tomtom": [
+      "tomtom"
+    ],
+    "ton": [
+      "ton"
+    ],
+    "topcoder": [
+      "topcoder"
+    ],
+    "topdotgg": [
+      "top.gg"
+    ],
+    "toptal": [
+      "toptal"
+    ],
+    "torbrowser": [
+      "tor browser"
+    ],
+    "torizon": [
+      "torizon"
+    ],
+    "torproject": [
+      "tor project"
+    ],
+    "toshiba": [
+      "toshiba"
+    ],
+    "totvs": [
+      "totvs"
+    ],
+    "tourbox": [
+      "tourbox"
+    ],
+    "tower": [
+      "tower"
+    ],
+    "toyota": [
+      "toyota"
+    ],
+    "tplink": [
+      "tp-link"
+    ],
+    "tqdm": [
+      "tqdm"
+    ],
+    "traccar": [
+      "traccar"
+    ],
+    "tradingview": [
+      "tradingview"
+    ],
+    "trae": [
+      "trae"
+    ],
+    "traefikmesh": [
+      "traefik mesh"
+    ],
+    "traefikproxy": [
+      "traefik proxy"
+    ],
+    "trafficdotcv": [
+      "traffic.cv"
+    ],
+    "trailforks": [
+      "trailforks"
+    ],
+    "trainerroad": [
+      "trainerroad"
+    ],
+    "trakt": [
+      "trakt"
+    ],
+    "transifex": [
+      "transifex"
+    ],
+    "transmission": [
+      "transmission"
+    ],
+    "transportforireland": [
+      "transport for ireland"
+    ],
+    "transportforlondon": [
+      "transport for london"
+    ],
+    "travisci": [
+      "travis ci"
+    ],
+    "traxsource": [
+      "traxsource"
+    ],
+    "treehouse": [
+      "treehouse"
+    ],
+    "trello": [
+      "trello"
+    ],
+    "trendmicro": [
+      "trend micro"
+    ],
+    "tresorit": [
+      "tresorit"
+    ],
+    "treyarch": [
+      "treyarch"
+    ],
+    "trezor": [
+      "trezor"
+    ],
+    "tricentis": [
+      "tricentis"
+    ],
+    "trilium": [
+      "trilium"
+    ],
+    "triller": [
+      "triller"
+    ],
+    "trillertv": [
+      "trillertv"
+    ],
+    "trimble": [
+      "trimble"
+    ],
+    "trino": [
+      "trino"
+    ],
+    "tripadvisor": [
+      "tripadvisor"
+    ],
+    "tripdotcom": [
+      "trip.com"
+    ],
+    "trivago": [
+      "trivago"
+    ],
+    "trivy": [
+      "trivy"
+    ],
+    "trmnl": [
+      "trmnl"
+    ],
+    "trove": [
+      "trove"
+    ],
+    "trpc": [
+      "trpc"
+    ],
+    "truenas": [
+      "truenas"
+    ],
+    "trueup": [
+      "trueup"
+    ],
+    "trulia": [
+      "trulia"
+    ],
+    "trustedshops": [
+      "trusted shops"
+    ],
+    "trustpilot": [
+      "trustpilot"
+    ],
+    "tryhackme": [
+      "tryhackme"
+    ],
+    "tryitonline": [
+      "try it online"
+    ],
+    "tsnode": [
+      "ts-node"
+    ],
+    "tubi": [
+      "tubi"
+    ],
+    "tui": [
+      "tui"
+    ],
+    "tumblr": [
+      "tumblr"
+    ],
+    "turbo": [
+      "turbo"
+    ],
+    "turborepo": [
+      "turborepo"
+    ],
+    "turbosquid": [
+      "turbosquid"
+    ],
+    "turkishairlines": [
+      "turkish airlines"
+    ],
+    "turso": [
+      "turso"
+    ],
+    "tuta": [
+      "tuta",
+      "tutanota"
+    ],
+    "tuxedocomputers": [
+      "tuxedo computers"
+    ],
+    "tv4play": [
+      "tv4 play"
+    ],
+    "tvtime": [
+      "tv time"
+    ],
+    "twenty": [
+      "twenty"
+    ],
+    "twinkly": [
+      "twinkly"
+    ],
+    "twinmotion": [
+      "twinmotion"
+    ],
+    "twitch": [
+      "twitch"
+    ],
+    "ty": [
+      "ty"
+    ],
+    "typeform": [
+      "typeform"
+    ],
+    "typeorm": [
+      "typeorm"
+    ],
+    "typer": [
+      "typer"
+    ],
+    "typescript": [
+      "typescript"
+    ],
+    "typo3": [
+      "typo3"
+    ],
+    "typst": [
+      "typst"
+    ],
+    "uber": [
+      "uber"
+    ],
+    "ubereats": [
+      "uber eats"
+    ],
+    "ubiquiti": [
+      "ubiquiti"
+    ],
+    "ubisoft": [
+      "ubisoft"
+    ],
+    "ublockorigin": [
+      "ublock origin"
+    ],
+    "ubuntu": [
+      "ubuntu"
+    ],
+    "ubuntumate": [
+      "ubuntu mate"
+    ],
+    "udacity": [
+      "udacity"
+    ],
+    "udemy": [
+      "udemy"
+    ],
+    "udotsdotnews": [
+      "u.s. news"
+    ],
+    "ufc": [
+      "ufc"
+    ],
+    "uikit": [
+      "uikit"
+    ],
+    "uipath": [
+      "uipath"
+    ],
+    "ukca": [
+      "ukca"
+    ],
+    "ultralytics": [
+      "ultralytics"
+    ],
+    "ulule": [
+      "ulule"
+    ],
+    "umami": [
+      "umami"
+    ],
+    "umbraco": [
+      "umbraco"
+    ],
+    "umbrel": [
+      "umbrel"
+    ],
+    "uml": [
+      "uml",
+      "unified modelling language"
+    ],
+    "unacademy": [
+      "unacademy"
+    ],
+    "underarmour": [
+      "under armour"
+    ],
+    "underscoredotjs": [
+      "underscore.js"
+    ],
+    "undertale": [
+      "undertale"
+    ],
+    "unicode": [
+      "unicode"
+    ],
+    "unilever": [
+      "unilever"
+    ],
+    "uniqlo": [
+      "uniqlo"
+    ],
+    "uniqlo-ja": [
+      "uniqlo"
+    ],
+    "unitedairlines": [
+      "united airlines"
+    ],
+    "unitednations": [
+      "united nations"
+    ],
+    "unity": [
+      "unity"
+    ],
+    "unjs": [
+      "unified javascript",
+      "unjs"
+    ],
+    "unlicense": [
+      "unlicense"
+    ],
+    "unocss": [
+      "unocss"
+    ],
+    "unpkg": [
+      "unpkg"
+    ],
+    "unraid": [
+      "unraid"
+    ],
+    "unrealengine": [
+      "unreal engine"
+    ],
+    "unsplash": [
+      "unsplash"
+    ],
+    "unstop": [
+      "unstop"
+    ],
+    "untappd": [
+      "untappd"
+    ],
+    "upcloud": [
+      "upcloud"
+    ],
+    "uphold": [
+      "uphold"
+    ],
+    "uplabs": [
+      "uplabs"
+    ],
+    "upptime": [
+      "upptime"
+    ],
+    "ups": [
+      "ups"
+    ],
+    "upstash": [
+      "upstash"
+    ],
+    "uptimekuma": [
+      "uptime kuma"
+    ],
+    "upwork": [
+      "upwork"
+    ],
+    "uservoice": [
+      "uservoice"
+    ],
+    "usps": [
+      "usps"
+    ],
+    "utorrent": [
+      "utorrent"
+    ],
+    "uv": [
+      "uv"
+    ],
+    "v": [
+      "v"
+    ],
+    "v0": [
+      "v0"
+    ],
+    "v2ex": [
+      "v2ex"
+    ],
+    "v8": [
+      "v8"
+    ],
+    "vaadin": [
+      "vaadin"
+    ],
+    "vagrant": [
+      "vagrant"
+    ],
+    "vala": [
+      "vala"
+    ],
+    "valorant": [
+      "valorant"
+    ],
+    "valve": [
+      "valve"
+    ],
+    "vanillaextract": [
+      "vanilla extract"
+    ],
+    "vapor": [
+      "vapor"
+    ],
+    "vault": [
+      "vault"
+    ],
+    "vaultwarden": [
+      "vaultwarden"
+    ],
+    "vauxhall": [
+      "vauxhall"
+    ],
+    "vbulletin": [
+      "vbulletin"
+    ],
+    "vectary": [
+      "vectary"
+    ],
+    "vectorlogozone": [
+      "vector logo zone"
+    ],
+    "vectorworks": [
+      "vectorworks"
+    ],
+    "veeam": [
+      "veeam"
+    ],
+    "veed": [
+      "veed"
+    ],
+    "veepee": [
+      "veepee"
+    ],
+    "vega": [
+      "vega"
+    ],
+    "vegas": [
+      "vegas"
+    ],
+    "velocity": [
+      "velocity"
+    ],
+    "velog": [
+      "velog"
+    ],
+    "vencord": [
+      "vencord"
+    ],
+    "venmo": [
+      "venmo"
+    ],
+    "vercel": [
+      "vercel"
+    ],
+    "verdaccio": [
+      "verdaccio"
+    ],
+    "veritas": [
+      "veritas"
+    ],
+    "verizon": [
+      "verizon"
+    ],
+    "vespa": [
+      "vespa"
+    ],
+    "vestel": [
+      "vestel"
+    ],
+    "vexxhost": [
+      "vexxhost"
+    ],
+    "vfairs": [
+      "vfairs"
+    ],
+    "viadeo": [
+      "viadeo"
+    ],
+    "viaplay": [
+      "viaplay"
+    ],
+    "viber": [
+      "viber"
+    ],
+    "viblo": [
+      "viblo"
+    ],
+    "victoriametrics": [
+      "victoriametrics",
+      "vm"
+    ],
+    "victronenergy": [
+      "victron energy"
+    ],
+    "vikunja": [
+      "vikunja"
+    ],
+    "vim": [
+      "vim"
+    ],
+    "vimeo": [
+      "vimeo"
+    ],
+    "vimeolivestream": [
+      "vimeo livestream"
+    ],
+    "vinted": [
+      "vinted"
+    ],
+    "virgin": [
+      "virgin",
+      "virgin group"
+    ],
+    "virginatlantic": [
+      "virgin atlantic"
+    ],
+    "virginmedia": [
+      "virgin media"
+    ],
+    "virtualbox": [
+      "oracle virtualbox",
+      "virtualbox"
+    ],
+    "virustotal": [
+      "virustotal"
+    ],
+    "visa": [
+      "visa"
+    ],
+    "visualparadigm": [
+      "visual paradigm"
+    ],
+    "visx": [
+      "visx"
+    ],
+    "vite": [
+      "vite"
+    ],
+    "vitepress": [
+      "vitepress"
+    ],
+    "vitess": [
+      "vitess"
+    ],
+    "vitest": [
+      "vitest"
+    ],
+    "vivaldi": [
+      "vivaldi"
+    ],
+    "vivawallet": [
+      "viva wallet"
+    ],
+    "vivino": [
+      "vivino"
+    ],
+    "vivint": [
+      "vivint"
+    ],
+    "vivo": [
+      "vivo"
+    ],
+    "vk": [
+      "vk"
+    ],
+    "vlcmediaplayer": [
+      "vlc media player"
+    ],
+    "vllm": [
+      "vllm"
+    ],
+    "vmware": [
+      "vmware"
+    ],
+    "vodafone": [
+      "vodafone"
+    ],
+    "voelkner": [
+      "voelkner"
+    ],
+    "voidlinux": [
+      "void linux"
+    ],
+    "voipdotms": [
+      "voip.ms"
+    ],
+    "volkswagen": [
+      "volkswagen"
+    ],
+    "volvo": [
+      "volvo"
+    ],
+    "vonage": [
+      "vonage"
+    ],
+    "vorondesign": [
+      "voron design"
+    ],
+    "vowpalwabbit": [
+      "vowpal wabbit"
+    ],
+    "vox": [
+      "vox"
+    ],
+    "vrchat": [
+      "vrchat"
+    ],
+    "vsco": [
+      "vsco"
+    ],
+    "vscodium": [
+      "vscodium"
+    ],
+    "vtex": [
+      "vtex"
+    ],
+    "vuedotjs": [
+      "vue.js"
+    ],
+    "vuetify": [
+      "vuetify"
+    ],
+    "vueuse": [
+      "vueuse"
+    ],
+    "vulkan": [
+      "vulkan"
+    ],
+    "vultr": [
+      "vultr"
+    ],
+    "vyond": [
+      "vyond"
+    ],
+    "w3schools": [
+      "w3schools"
+    ],
+    "wacom": [
+      "wacom"
+    ],
+    "wagmi": [
+      "wagmi"
+    ],
+    "wagtail": [
+      "wagtail"
+    ],
+    "wails": [
+      "wails"
+    ],
+    "wakatime": [
+      "wakatime"
+    ],
+    "walkman": [
+      "walkman"
+    ],
+    "wallabag": [
+      "wallabag"
+    ],
+    "walletconnect": [
+      "walletconnect"
+    ],
+    "wantedly": [
+      "wantedly"
+    ],
+    "wappalyzer": [
+      "wappalyzer"
+    ],
+    "warp": [
+      "warp"
+    ],
+    "wasabi": [
+      "wasabi"
+    ],
+    "wasmcloud": [
+      "wasmcloud"
+    ],
+    "wasmer": [
+      "wasmer"
+    ],
+    "watchtower": [
+      "watchtower"
+    ],
+    "wattpad": [
+      "wattpad"
+    ],
+    "wayland": [
+      "wayland"
+    ],
+    "waze": [
+      "waze"
+    ],
+    "wazirx": [
+      "wazirx"
+    ],
+    "wearos": [
+      "wear os"
+    ],
+    "weasyl": [
+      "weasyl"
+    ],
+    "web3dotjs": [
+      "web3.js"
+    ],
+    "webassembly": [
+      "wasm",
+      "webassembly"
+    ],
+    "webauthn": [
+      "webauthn"
+    ],
+    "webawesome": [
+      "web awesome"
+    ],
+    "webcomponentsdotorg": [
+      "webcomponents.org"
+    ],
+    "webdotde": [
+      "web.de"
+    ],
+    "webdriverio": [
+      "webdriverio"
+    ],
+    "webex": [
+      "webex"
+    ],
+    "webflow": [
+      "webflow"
+    ],
+    "webgl": [
+      "webgl"
+    ],
+    "webgpu": [
+      "webgpu"
+    ],
+    "weblate": [
+      "weblate"
+    ],
+    "webmin": [
+      "webmin"
+    ],
+    "webmoney": [
+      "webmoney"
+    ],
+    "webpack": [
+      "webpack"
+    ],
+    "webrtc": [
+      "webrtc"
+    ],
+    "webstorm": [
+      "webstorm"
+    ],
+    "webtoon": [
+      "webtoon"
+    ],
+    "webtrees": [
+      "webtrees"
+    ],
+    "wechat": [
+      "wechat"
+    ],
+    "wegame": [
+      "wegame"
+    ],
+    "weightsandbiases": [
+      "weights & biases"
+    ],
+    "welcometothejungle": [
+      "welcome to the jungle",
+      "wttj"
+    ],
+    "wellfound": [
+      "wellfound"
+    ],
+    "wellsfargo": [
+      "wells fargo"
+    ],
+    "wemo": [
+      "wemo"
+    ],
+    "weread": [
+      "weread"
+    ],
+    "westernunion": [
+      "western union"
+    ],
+    "wetransfer": [
+      "wetransfer"
+    ],
+    "wezterm": [
+      "wezterm"
+    ],
+    "wgpu": [
+      "wgpu"
+    ],
+    "what3words": [
+      "what3words"
+    ],
+    "whatsapp": [
+      "whatsapp"
+    ],
+    "wheniwork": [
+      "when i work"
+    ],
+    "wikibooks": [
+      "wikibooks"
+    ],
+    "wikidata": [
+      "wikidata"
+    ],
+    "wikidotgg": [
+      "wiki.gg"
+    ],
+    "wikidotjs": [
+      "wiki.js"
+    ],
+    "wikimediacommons": [
+      "wikimedia commons"
+    ],
+    "wikimediafoundation": [
+      "wikimedia foundation"
+    ],
+    "wikipedia": [
+      "wikipedia"
+    ],
+    "wikiquote": [
+      "wikiquote"
+    ],
+    "wikisource": [
+      "wikisource"
+    ],
+    "wikiversity": [
+      "wikiversity"
+    ],
+    "wikivoyage": [
+      "wikivoyage"
+    ],
+    "winamp": [
+      "winamp"
+    ],
+    "windsurf": [
+      "windsurf"
+    ],
+    "wine": [
+      "wine"
+    ],
+    "wipro": [
+      "wipro"
+    ],
+    "wire": [
+      "wire"
+    ],
+    "wireguard": [
+      "wireguard"
+    ],
+    "wireshark": [
+      "wireshark"
+    ],
+    "wise": [
+      "wise"
+    ],
+    "wish": [
+      "wish"
+    ],
+    "wistia": [
+      "wistia"
+    ],
+    "wix": [
+      "wix"
+    ],
+    "wizzair": [
+      "wizz air"
+    ],
+    "wolfram": [
+      "wolfram"
+    ],
+    "wolframlanguage": [
+      "wolfram language"
+    ],
+    "wolframmathematica": [
+      "wolfram mathematica"
+    ],
+    "wondershare": [
+      "wondershare"
+    ],
+    "wondersharefilmora": [
+      "wondershare filmora"
+    ],
+    "woo": [
+      "woo"
+    ],
+    "woocommerce": [
+      "woocommerce"
+    ],
+    "wordpress": [
+      "wordpress"
+    ],
+    "workplace": [
+      "workplace"
+    ],
+    "worldhealthorganization": [
+      "world health organization"
+    ],
+    "wpengine": [
+      "wp engine"
+    ],
+    "wpexplorer": [
+      "wpexplorer"
+    ],
+    "wprocket": [
+      "wp rocket"
+    ],
+    "writedotas": [
+      "write.as"
+    ],
+    "wwe": [
+      "wwe"
+    ],
+    "wwise": [
+      "wwise"
+    ],
+    "wxt": [
+      "wxt"
+    ],
+    "wykop": [
+      "wykop"
+    ],
+    "wyze": [
+      "wyze"
+    ],
+    "x": [
+      "twitter",
+      "x"
+    ],
+    "xampp": [
+      "xampp"
+    ],
+    "xcode": [
+      "xcode"
+    ],
+    "xdadevelopers": [
+      "xda developers"
+    ],
+    "xdotorg": [
+      "x.org"
+    ],
+    "xendit": [
+      "xendit"
+    ],
+    "xero": [
+      "xero"
+    ],
+    "xfce": [
+      "xfce"
+    ],
+    "xiaohongshu": [
+      "xiaohongshu"
+    ],
+    "xiaomi": [
+      "xiaomi"
+    ],
+    "xing": [
+      "xing"
+    ],
+    "xml": [
+      "extensible markup language",
+      "xml"
+    ],
+    "xmpp": [
+      "xmpp"
+    ],
+    "xo": [
+      "xo"
+    ],
+    "xrp": [
+      "xrp"
+    ],
+    "xsplit": [
+      "xsplit"
+    ],
+    "xstate": [
+      "xstate"
+    ],
+    "xubuntu": [
+      "xubuntu"
+    ],
+    "xyflow": [
+      "reactflow",
+      "svelteflow",
+      "xyflow"
+    ],
+    "yaak": [
+      "yaak"
+    ],
+    "yabai": [
+      "yabai"
+    ],
+    "yale": [
+      "yale"
+    ],
+    "yamahacorporation": [
+      "yamaha corporation"
+    ],
+    "yamahamotorcorporation": [
+      "yamaha motor corporation"
+    ],
+    "yaml": [
+      "yaml"
+    ],
+    "yandexcloud": [
+      "yandex cloud"
+    ],
+    "yarn": [
+      "yarn"
+    ],
+    "ycombinator": [
+      "y combinator"
+    ],
+    "yelp": [
+      "yelp"
+    ],
+    "yeti": [
+      "yeti"
+    ],
+    "yew": [
+      "yew"
+    ],
+    "yii": [
+      "yii"
+    ],
+    "yoast": [
+      "yoast"
+    ],
+    "yolo": [
+      "yolo"
+    ],
+    "youhodler": [
+      "youhodler"
+    ],
+    "youtube": [
+      "youtube"
+    ],
+    "youtubegaming": [
+      "youtube gaming"
+    ],
+    "youtubekids": [
+      "youtube kids"
+    ],
+    "youtubemusic": [
+      "youtube music"
+    ],
+    "youtubeshorts": [
+      "youtube shorts"
+    ],
+    "youtubestudio": [
+      "youtube studio"
+    ],
+    "youtubetv": [
+      "youtube tv"
+    ],
+    "yr": [
+      "yr"
+    ],
+    "yubico": [
+      "yubico"
+    ],
+    "yunohost": [
+      "yunohost"
+    ],
+    "zabka": [
+      "żabka"
+    ],
+    "zaim": [
+      "zaim"
+    ],
+    "zalando": [
+      "zalando"
+    ],
+    "zalo": [
+      "zalo"
+    ],
+    "zap": [
+      "zap",
+      "zed attack proxy"
+    ],
+    "zapier": [
+      "zapier"
+    ],
+    "zara": [
+      "zara"
+    ],
+    "zazzle": [
+      "zazzle"
+    ],
+    "zcash": [
+      "zcash",
+      "zec"
+    ],
+    "zcool": [
+      "zcool"
+    ],
+    "zdf": [
+      "zdf"
+    ],
+    "zdotai": [
+      "z.ai"
+    ],
+    "zebpay": [
+      "zebpay"
+    ],
+    "zebratechnologies": [
+      "zebra technologies"
+    ],
+    "zectrix": [
+      "zectrix"
+    ],
+    "zedindustries": [
+      "zed industries"
+    ],
+    "zelle": [
+      "zelle"
+    ],
+    "zenbrowser": [
+      "zen browser"
+    ],
+    "zend": [
+      "zend"
+    ],
+    "zendesk": [
+      "zendesk"
+    ],
+    "zenn": [
+      "zenn"
+    ],
+    "zenodo": [
+      "zenodo"
+    ],
+    "zensar": [
+      "zensar"
+    ],
+    "zensical": [
+      "zensical"
+    ],
+    "zerodha": [
+      "zerodha"
+    ],
+    "zerotier": [
+      "zerotier"
+    ],
+    "zettlr": [
+      "zettlr"
+    ],
+    "zhihu": [
+      "zhihu"
+    ],
+    "zig": [
+      "zig"
+    ],
+    "zigbee": [
+      "zigbee"
+    ],
+    "zigbee2mqtt": [
+      "zigbee2mqtt"
+    ],
+    "ziggo": [
+      "ziggo"
+    ],
+    "zilch": [
+      "zilch"
+    ],
+    "zilliz": [
+      "zilliz"
+    ],
+    "zillow": [
+      "zillow"
+    ],
+    "zincsearch": [
+      "zincsearch"
+    ],
+    "zingat": [
+      "zingat"
+    ],
+    "zod": [
+      "zod"
+    ],
+    "zoho": [
+      "zoho"
+    ],
+    "zoiper": [
+      "zoiper"
+    ],
+    "zola": [
+      "zola"
+    ],
+    "zomato": [
+      "zomato"
+    ],
+    "zoom": [
+      "zoom"
+    ],
+    "zorin": [
+      "zorin"
+    ],
+    "zotero": [
+      "zotero"
+    ],
+    "zsh": [
+      "zsh"
+    ],
+    "zulip": [
+      "zulip"
+    ],
+    "zx": [
+      "zx"
+    ],
+    "zyte": [
+      "zyte"
+    ]
+  },
+  "aliases": {},
+  "deprecated": []
+}
