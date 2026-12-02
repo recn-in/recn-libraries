@@ -1,0 +1,39 @@
+name: release
+on:
+  push:
+    branches: [main]
+concurrency:
+  group: release
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --omit=optional
+      - run: node scripts/check.mjs
+      - name: Build
+        run: |
+          echo "RELEASE_TAG=$(date -u +%Y.%m.%d)-${{ github.run_number }}" >> "$GITHUB_ENV"
+          RELEASE_TAG="$(date -u +%Y.%m.%d)-${{ github.run_number }}" node scripts/build.mjs
+      - name: Release
+        if: hashFiles('dist/index.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git rev-parse -q --verify HEAD^ >/dev/null; then
+            changed=$(git diff --name-only HEAD^ HEAD -- sets | cut -d/ -f2 | sort -u | paste -sd, - | sed 's/,/, /g')
+          else
+            changed=$(ls sets | paste -sd, - | sed 's/,/, /g')
+          fi
+          gh release create "$RELEASE_TAG" dist/* --target "$GITHUB_SHA" --latest \
+            --title "$RELEASE_TAG" --notes "Sets changed: ${changed:-none}"

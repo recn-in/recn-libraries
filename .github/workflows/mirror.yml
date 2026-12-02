@@ -1,0 +1,34 @@
+name: mirror
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      # Weekly: move the pinned sets to upstream's latest; the PR shows the bump.
+      - if: github.event_name == 'schedule'
+        run: npm install --save-optional --save-exact lucide-static@latest @tabler/icons@latest @phosphor-icons/core@latest @material-symbols/svg-400@latest devicon@latest simple-icons@latest
+      - run: node scripts/mirror.mjs
+      - run: node scripts/check.mjs --fix
+      - name: Push branch
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "No changes"; exit 0; fi
+          branch="mirror/$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add -A sets package.json package-lock.json
+          git commit -q -m "Mirror the open icon sets"
+          git push -f origin "$branch"
+          echo "Pushed $branch; open a PR from it to main." >> "$GITHUB_STEP_SUMMARY"

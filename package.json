@@ -1,0 +1,23 @@
+{
+  "name": "recn-libraries",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "mirror": "node scripts/mirror.mjs"
+  },
+  "devDependencies": {
+    "svgo": "4.1.0"
+  },
+  "optionalDependencies": {
+    "@material-symbols/svg-400": "0.49.0",
+    "@phosphor-icons/core": "2.1.1",
+    "@tabler/icons": "3.55.0",
+    "devicon": "2.18.0",
+    "lucide-static": "1.86.0",
+    "simple-icons": "16.39.0"
+  }
+}
