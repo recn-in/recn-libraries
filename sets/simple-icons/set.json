@@ -1230,6 +1230,9 @@
     "brave": [
       "brave"
     ],
+    "braveorigin": [
+      "brave origin"
+    ],
     "breaker": [
       "breaker"
     ],
@@ -9484,6 +9487,9 @@
     ],
     "turbo": [
       "turbo"
+    ],
+    "turbopack": [
+      "turbopack"
     ],
     "turborepo": [
       "turborepo"

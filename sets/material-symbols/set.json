@@ -11,5 +11,9 @@
   "source": "https://github.com/google/material-design-icons",
   "tags": {},
   "aliases": {},
-  "deprecated": []
+  "deprecated": [
+    "backup",
+    "eyeglasses-2",
+    "eyeglasses-2-sound"
+  ]
 }
