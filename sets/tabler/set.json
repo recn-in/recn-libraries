@@ -5487,6 +5487,20 @@
       "shop",
       "upc"
     ],
+    "barcode-bars": [
+      "barcode",
+      "bars",
+      "code",
+      "ean",
+      "gtin",
+      "inventory",
+      "isbn",
+      "label",
+      "price",
+      "product",
+      "shop",
+      "upc"
+    ],
     "barcode-off": [
       "barcode",
       "code",
@@ -7161,6 +7175,23 @@
       "reading",
       "study"
     ],
+    "book-ai": [
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "book",
+      "ebook",
+      "education",
+      "generative",
+      "library",
+      "literature",
+      "llm",
+      "novel",
+      "read",
+      "reading",
+      "smart",
+      "study"
+    ],
     "book-clone": [
       "book",
       "clone",
@@ -7637,6 +7668,72 @@
       "grid",
       "spreadsheet",
       "table"
+    ],
+    "border-all-open-bottom": [
+      "border",
+      "bottom",
+      "cell",
+      "columns",
+      "grid",
+      "open",
+      "rows",
+      "spreadsheet",
+      "table"
+    ],
+    "border-all-open-left": [
+      "border",
+      "cell",
+      "columns",
+      "grid",
+      "left",
+      "open",
+      "rows",
+      "spreadsheet",
+      "table"
+    ],
+    "border-all-open-right": [
+      "border",
+      "cell",
+      "columns",
+      "grid",
+      "open",
+      "right",
+      "rows",
+      "spreadsheet",
+      "table"
+    ],
+    "border-all-open-top": [
+      "border",
+      "cell",
+      "columns",
+      "grid",
+      "open",
+      "rows",
+      "spreadsheet",
+      "table",
+      "top"
+    ],
+    "border-all-split-horizontal": [
+      "border",
+      "cell",
+      "columns",
+      "grid",
+      "horizontal",
+      "rows",
+      "split",
+      "spreadsheet",
+      "table"
+    ],
+    "border-all-split-vertical": [
+      "border",
+      "cell",
+      "columns",
+      "grid",
+      "rows",
+      "split",
+      "spreadsheet",
+      "table",
+      "vertical"
     ],
     "border-bottom": [
       "border",
@@ -8315,6 +8412,18 @@
       "spacing",
       "whitespace"
     ],
+    "box-shapes": [
+      "assets",
+      "box",
+      "collection",
+      "container",
+      "diamond",
+      "elements",
+      "library",
+      "shapes",
+      "star",
+      "toys"
+    ],
     "braces": [
       "braces",
       "code",
@@ -8323,6 +8432,18 @@
       "json",
       "object",
       "programming",
+      "syntax"
+    ],
+    "braces-if": [
+      "braces",
+      "code",
+      "condition",
+      "conditional",
+      "curly-brackets",
+      "if",
+      "logic",
+      "programming",
+      "statement",
       "syntax"
     ],
     "braces-off": [
@@ -8733,6 +8854,15 @@
       "orchestration",
       "red-hat"
     ],
+    "brand-anthropic": [
+      "ai",
+      "anthropic",
+      "artificial-intelligence",
+      "brand",
+      "claude",
+      "llm",
+      "logo"
+    ],
     "brand-ao3": [
       "ao3",
       "archive",
@@ -8823,6 +8953,18 @@
       "logo",
       "the-browser-company",
       "web"
+    ],
+    "brand-arch-linux": [
+      "arch",
+      "arch-linux",
+      "archlinux",
+      "brand",
+      "distro",
+      "linux",
+      "logo",
+      "operating-system",
+      "os",
+      "pacman"
     ],
     "brand-asana": [
       "asana",
@@ -8949,6 +9091,20 @@
       "recording",
       "social",
       "studio"
+    ],
+    "brand-bash": [
+      "bash",
+      "brand",
+      "cli",
+      "command-line",
+      "console",
+      "gnu",
+      "linux",
+      "logo",
+      "script",
+      "shell",
+      "terminal",
+      "unix"
     ],
     "brand-beats": [
       "apple",
@@ -9226,6 +9382,16 @@
       "public-transport",
       "transit"
     ],
+    "brand-claude": [
+      "ai",
+      "anthropic",
+      "artificial-intelligence",
+      "brand",
+      "chatbot",
+      "claude",
+      "llm",
+      "logo"
+    ],
     "brand-cloudflare": [
       "brand",
       "cdn",
@@ -9273,6 +9439,14 @@
       "playground",
       "prototype",
       "sandbox"
+    ],
+    "brand-cohere": [
+      "ai",
+      "artificial-intelligence",
+      "brand",
+      "cohere",
+      "llm",
+      "logo"
     ],
     "brand-cohost": [
       "blog",
@@ -9474,6 +9648,16 @@
       "open-source",
       "operating-system",
       "os"
+    ],
+    "brand-deepseek": [
+      "ai",
+      "artificial-intelligence",
+      "brand",
+      "chatbot",
+      "deepseek",
+      "llm",
+      "logo",
+      "whale"
     ],
     "brand-deezer": [
       "audio",
@@ -9760,6 +9944,17 @@
       "social",
       "social-media",
       "social-network"
+    ],
+    "brand-fedora": [
+      "brand",
+      "distro",
+      "fedora",
+      "linux",
+      "logo",
+      "open-source",
+      "operating-system",
+      "os",
+      "red-hat"
     ],
     "brand-feedly": [
       "aggregator",
@@ -10067,6 +10262,16 @@
       "tracking",
       "workout"
     ],
+    "brand-google-gemini": [
+      "ai",
+      "artificial-intelligence",
+      "brand",
+      "chatbot",
+      "gemini",
+      "google",
+      "llm",
+      "logo"
+    ],
     "brand-google-home": [
       "assistant",
       "brand",
@@ -10178,6 +10383,16 @@
       "logo",
       "social"
     ],
+    "brand-grok": [
+      "ai",
+      "artificial-intelligence",
+      "brand",
+      "chatbot",
+      "grok",
+      "llm",
+      "logo",
+      "xai"
+    ],
     "brand-guardian": [
       "brand",
       "british",
@@ -10261,6 +10476,17 @@
       "logo",
       "markup",
       "web"
+    ],
+    "brand-hugging-face": [
+      "ai",
+      "artificial-intelligence",
+      "brand",
+      "emoji",
+      "hug",
+      "hugging-face",
+      "huggingface",
+      "logo",
+      "machine-learning"
     ],
     "brand-inertia": [
       "brand",
@@ -10359,6 +10585,18 @@
       "messaging",
       "messenger",
       "talk"
+    ],
+    "brand-kali-linux": [
+      "brand",
+      "distro",
+      "kali",
+      "kali-linux",
+      "linux",
+      "logo",
+      "operating-system",
+      "os",
+      "pentest",
+      "security"
     ],
     "brand-kbin": [
       "brand",
@@ -10486,6 +10724,28 @@
       "linqpad",
       "logo",
       "query"
+    ],
+    "brand-linux": [
+      "brand",
+      "kernel",
+      "linux",
+      "logo",
+      "open-source",
+      "operating-system",
+      "os",
+      "penguin",
+      "tux"
+    ],
+    "brand-linux-mint": [
+      "brand",
+      "cinnamon",
+      "distro",
+      "linux",
+      "linux-mint",
+      "logo",
+      "mint",
+      "operating-system",
+      "os"
     ],
     "brand-livewire": [
       "brand",
@@ -10627,6 +10887,15 @@
       "music",
       "musicbrainz",
       "open-source"
+    ],
+    "brand-midjourney": [
+      "ai",
+      "artificial-intelligence",
+      "brand",
+      "image-generation",
+      "logo",
+      "midjourney",
+      "sailboat"
     ],
     "brand-minecraft": [
       "blocks",
@@ -10802,6 +11071,19 @@
       "ssr",
       "vercel",
       "web"
+    ],
+    "brand-nginx": [
+      "brand",
+      "devops",
+      "hosting",
+      "http",
+      "load-balancer",
+      "logo",
+      "nginx",
+      "proxy",
+      "reverse-proxy",
+      "server",
+      "web-server"
     ],
     "brand-nodejs": [
       "backend",
@@ -11197,6 +11479,17 @@
       "qq",
       "tencent"
     ],
+    "brand-qwen": [
+      "ai",
+      "alibaba",
+      "artificial-intelligence",
+      "brand",
+      "chatbot",
+      "llm",
+      "logo",
+      "qwen",
+      "tongyi"
+    ],
     "brand-radix-ui": [
       "brand",
       "components",
@@ -11523,6 +11816,15 @@
       "songs",
       "spotify",
       "streaming"
+    ],
+    "brand-stability-ai": [
+      "ai",
+      "artificial-intelligence",
+      "brand",
+      "image-generation",
+      "logo",
+      "stability-ai",
+      "stable-diffusion"
     ],
     "brand-stackoverflow": [
       "answers",
@@ -13390,6 +13692,18 @@
       "stronghold",
       "tower"
     ],
+    "building-garage": [
+      "building",
+      "car",
+      "door",
+      "garage",
+      "gate",
+      "home",
+      "house",
+      "parking",
+      "shutter",
+      "storage"
+    ],
     "building-heart": [
       "apartment",
       "architecture",
@@ -13948,6 +14262,24 @@
       "month",
       "planner",
       "schedule"
+    ],
+    "calendar-ai": [
+      "agenda",
+      "ai",
+      "appointment",
+      "artificial-intelligence",
+      "assistant",
+      "calendar",
+      "calender",
+      "date",
+      "day",
+      "event",
+      "generative",
+      "llm",
+      "month",
+      "planner",
+      "schedule",
+      "smart"
     ],
     "calendar-bolt": [
       "agenda",
@@ -19560,6 +19892,18 @@
       "round",
       "shapes"
     ],
+    "circles-dots": [
+      "bubbles",
+      "circles",
+      "cluster",
+      "dots",
+      "group",
+      "network",
+      "pattern",
+      "ring",
+      "round",
+      "shapes"
+    ],
     "circles-relation": [
       "chain",
       "circles",
@@ -19586,6 +19930,21 @@
       "meter",
       "schematic"
     ],
+    "circuit-antenna": [
+      "aerial",
+      "antenna",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "radio",
+      "rf",
+      "schematic",
+      "signal",
+      "wireless"
+    ],
     "circuit-battery": [
       "battery",
       "cell",
@@ -19601,6 +19960,21 @@
       "source",
       "voltage"
     ],
+    "circuit-breaker": [
+      "breaker",
+      "circuit",
+      "circuit-breaker",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "overcurrent",
+      "protection",
+      "safety",
+      "schematic",
+      "switch"
+    ],
     "circuit-bulb": [
       "bulb",
       "circuit",
@@ -19613,6 +19987,21 @@
       "light",
       "lightbulb",
       "schematic"
+    ],
+    "circuit-buzzer": [
+      "alarm",
+      "audio",
+      "beeper",
+      "buzzer",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "piezo",
+      "schematic",
+      "sound"
     ],
     "circuit-capacitor": [
       "capacitor",
@@ -19638,6 +20027,21 @@
       "electronics",
       "polarized",
       "schematic"
+    ],
+    "circuit-capacitor-variable": [
+      "adjustable",
+      "capacitor",
+      "circuit",
+      "component",
+      "condenser",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "schematic",
+      "trimmer",
+      "tuning",
+      "variable"
     ],
     "circuit-cell": [
       "battery",
@@ -19682,6 +20086,21 @@
       "switch",
       "toggle"
     ],
+    "circuit-crystal": [
+      "circuit",
+      "clock",
+      "component",
+      "crystal",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "frequency",
+      "oscillator",
+      "quartz",
+      "resonator",
+      "schematic"
+    ],
     "circuit-diode": [
       "circuit",
       "component",
@@ -19693,6 +20112,20 @@
       "led",
       "rectifier",
       "schematic",
+      "semiconductor"
+    ],
+    "circuit-diode-schottky": [
+      "barrier",
+      "circuit",
+      "component",
+      "diagram",
+      "diode",
+      "electrical",
+      "electricity",
+      "electronics",
+      "rectifier",
+      "schematic",
+      "schottky",
       "semiconductor"
     ],
     "circuit-diode-zener": [
@@ -19708,6 +20141,49 @@
       "voltage-regulator",
       "zener"
     ],
+    "circuit-fuse": [
+      "breaker",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "fuse",
+      "overcurrent",
+      "protection",
+      "safety",
+      "schematic"
+    ],
+    "circuit-galvanometer": [
+      "circuit",
+      "component",
+      "current",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "galvanometer",
+      "instrument",
+      "measurement",
+      "meter",
+      "needle",
+      "schematic"
+    ],
+    "circuit-generator": [
+      "alternator",
+      "circuit",
+      "component",
+      "diagram",
+      "dynamo",
+      "electrical",
+      "electricity",
+      "electronics",
+      "generator",
+      "power",
+      "schematic",
+      "source"
+    ],
     "circuit-ground": [
       "circuit",
       "component",
@@ -19718,6 +20194,21 @@
       "electronics",
       "gnd",
       "ground",
+      "schematic"
+    ],
+    "circuit-ground-chassis": [
+      "chassis",
+      "circuit",
+      "component",
+      "diagram",
+      "earth",
+      "electrical",
+      "electricity",
+      "electronics",
+      "frame",
+      "gnd",
+      "ground",
+      "reference",
       "schematic"
     ],
     "circuit-ground-digital": [
@@ -19733,6 +20224,21 @@
       "ground",
       "schematic"
     ],
+    "circuit-heater": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "element",
+      "heater",
+      "heating",
+      "load",
+      "resistor",
+      "schematic",
+      "thermal"
+    ],
     "circuit-inductor": [
       "circuit",
       "coil",
@@ -19745,6 +20251,96 @@
       "inductor",
       "schematic"
     ],
+    "circuit-inductor-core": [
+      "choke",
+      "circuit",
+      "coil",
+      "component",
+      "core",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "inductance",
+      "inductor",
+      "iron",
+      "schematic"
+    ],
+    "circuit-junction": [
+      "circuit",
+      "component",
+      "connection",
+      "cross",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "joint",
+      "junction",
+      "node",
+      "schematic",
+      "wire"
+    ],
+    "circuit-led": [
+      "circuit",
+      "component",
+      "diagram",
+      "diode",
+      "electrical",
+      "electricity",
+      "electronics",
+      "indicator",
+      "led",
+      "light",
+      "light-emitting",
+      "schematic",
+      "semiconductor"
+    ],
+    "circuit-microphone": [
+      "audio",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "input",
+      "mic",
+      "microphone",
+      "schematic",
+      "sound",
+      "transducer"
+    ],
+    "circuit-mosfet-n": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "fet",
+      "mosfet",
+      "n-channel",
+      "nmos",
+      "schematic",
+      "semiconductor",
+      "transistor"
+    ],
+    "circuit-mosfet-p": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "fet",
+      "mosfet",
+      "p-channel",
+      "pmos",
+      "schematic",
+      "semiconductor",
+      "transistor"
+    ],
     "circuit-motor": [
       "circuit",
       "component",
@@ -19756,6 +20352,96 @@
       "engine",
       "motor",
       "schematic"
+    ],
+    "circuit-ohmmeter": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "instrument",
+      "measurement",
+      "meter",
+      "ohm",
+      "ohmmeter",
+      "resistance",
+      "schematic"
+    ],
+    "circuit-opamp": [
+      "amplifier",
+      "analog",
+      "circuit",
+      "comparator",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "gain",
+      "opamp",
+      "operational",
+      "schematic"
+    ],
+    "circuit-oscilloscope": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "instrument",
+      "measurement",
+      "oscilloscope",
+      "schematic",
+      "scope",
+      "signal",
+      "waveform"
+    ],
+    "circuit-photodiode": [
+      "circuit",
+      "component",
+      "detector",
+      "diagram",
+      "diode",
+      "electrical",
+      "electricity",
+      "electronics",
+      "light",
+      "photodiode",
+      "schematic",
+      "semiconductor",
+      "sensor"
+    ],
+    "circuit-photoresistor": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "ldr",
+      "light",
+      "photocell",
+      "photoresistor",
+      "resistor",
+      "schematic",
+      "sensor"
+    ],
+    "circuit-potentiometer": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "pot",
+      "potentiometer",
+      "resistor",
+      "schematic",
+      "trimmer",
+      "variable",
+      "wiper"
     ],
     "circuit-pushbutton": [
       "button",
@@ -19771,6 +20457,36 @@
       "schematic",
       "switch"
     ],
+    "circuit-pushbutton-nc": [
+      "button",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "momentary",
+      "nc",
+      "normally-closed",
+      "pushbutton",
+      "schematic",
+      "switch"
+    ],
+    "circuit-relay": [
+      "circuit",
+      "coil",
+      "component",
+      "contact",
+      "control",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electromagnetic",
+      "electronics",
+      "relay",
+      "schematic",
+      "switch"
+    ],
     "circuit-resistor": [
       "circuit",
       "component",
@@ -19783,6 +20499,93 @@
       "resistor",
       "schematic"
     ],
+    "circuit-resistor-iec": [
+      "circuit",
+      "electrical",
+      "electronics",
+      "iec",
+      "ohm",
+      "resistance",
+      "resistor",
+      "schematic"
+    ],
+    "circuit-resistor-variable": [
+      "adjustable",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "ohm",
+      "resistance",
+      "resistor",
+      "rheostat",
+      "schematic",
+      "variable"
+    ],
+    "circuit-source-ac": [
+      "ac",
+      "alternating",
+      "circuit",
+      "component",
+      "current",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "generator",
+      "schematic",
+      "sine",
+      "source",
+      "voltage"
+    ],
+    "circuit-source-current": [
+      "ampere",
+      "circuit",
+      "component",
+      "constant",
+      "current",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "power",
+      "schematic",
+      "source",
+      "supply"
+    ],
+    "circuit-source-dc": [
+      "circuit",
+      "component",
+      "current",
+      "dc",
+      "diagram",
+      "direct",
+      "electrical",
+      "electricity",
+      "electronics",
+      "power",
+      "schematic",
+      "source",
+      "supply",
+      "voltage"
+    ],
+    "circuit-speaker": [
+      "audio",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "loudspeaker",
+      "output",
+      "schematic",
+      "sound",
+      "speaker",
+      "transducer"
+    ],
     "circuit-switch-closed": [
       "circuit",
       "closed",
@@ -19793,6 +20596,21 @@
       "electricity",
       "electronics",
       "on",
+      "schematic",
+      "switch"
+    ],
+    "circuit-switch-dpst": [
+      "circuit",
+      "component",
+      "contact",
+      "diagram",
+      "double",
+      "dpst",
+      "electrical",
+      "electricity",
+      "electronics",
+      "open",
+      "pole",
       "schematic",
       "switch"
     ],
@@ -19809,6 +20627,111 @@
       "schematic",
       "switch"
     ],
+    "circuit-terminal": [
+      "circuit",
+      "component",
+      "connector",
+      "contact",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "endpoint",
+      "pin",
+      "port",
+      "schematic",
+      "terminal"
+    ],
+    "circuit-thermistor": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "ntc",
+      "ptc",
+      "resistor",
+      "schematic",
+      "sensor",
+      "temperature",
+      "thermistor"
+    ],
+    "circuit-thyristor": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "gate",
+      "power",
+      "rectifier",
+      "schematic",
+      "scr",
+      "semiconductor",
+      "thyristor"
+    ],
+    "circuit-transformer": [
+      "circuit",
+      "coil",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "inductor",
+      "power",
+      "schematic",
+      "transformer",
+      "voltage",
+      "winding"
+    ],
+    "circuit-transistor-npn": [
+      "amplifier",
+      "bipolar",
+      "bjt",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "npn",
+      "schematic",
+      "semiconductor",
+      "transistor"
+    ],
+    "circuit-transistor-pnp": [
+      "amplifier",
+      "bipolar",
+      "bjt",
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "pnp",
+      "schematic",
+      "semiconductor",
+      "transistor"
+    ],
+    "circuit-triac": [
+      "bidirectional",
+      "circuit",
+      "component",
+      "diagram",
+      "dimmer",
+      "electrical",
+      "electricity",
+      "electronics",
+      "gate",
+      "schematic",
+      "semiconductor",
+      "thyristor",
+      "triac"
+    ],
     "circuit-voltmeter": [
       "circuit",
       "component",
@@ -19822,6 +20745,36 @@
       "voltage",
       "voltmeter",
       "volts"
+    ],
+    "circuit-wattmeter": [
+      "circuit",
+      "component",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "instrument",
+      "measurement",
+      "meter",
+      "power",
+      "schematic",
+      "watt",
+      "wattmeter"
+    ],
+    "circuit-wire-crossing": [
+      "bridge",
+      "circuit",
+      "component",
+      "crossing",
+      "diagram",
+      "electrical",
+      "electricity",
+      "electronics",
+      "hop",
+      "jumper",
+      "schematic",
+      "unconnected",
+      "wire"
     ],
     "clear-all": [
       "all",
@@ -21737,6 +22690,13 @@
       "math",
       "operator",
       "symbol"
+    ],
+    "conjunction": [
+      "aspect",
+      "astrology",
+      "chart",
+      "conjunction",
+      "horoscope"
     ],
     "connection": [
       "connect",
@@ -23727,6 +24687,24 @@
       "disk",
       "records",
       "server",
+      "sql",
+      "storage",
+      "table"
+    ],
+    "database-ai": [
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "backend",
+      "data",
+      "database",
+      "db",
+      "disk",
+      "generative",
+      "llm",
+      "records",
+      "server",
+      "smart",
       "sql",
       "storage",
       "table"
@@ -29564,6 +30542,19 @@
       "warning",
       "watch"
     ],
+    "eye-file": [
+      "document",
+      "eye",
+      "file",
+      "inspect",
+      "preview",
+      "see",
+      "show",
+      "view",
+      "visibility",
+      "vision",
+      "watch"
+    ],
     "eye-flame": [
       "burn",
       "eye",
@@ -29903,6 +30894,18 @@
       "safety",
       "slip",
       "trip"
+    ],
+    "faucet": [
+      "bathroom",
+      "drip",
+      "faucet",
+      "kitchen",
+      "pipe",
+      "plumbing",
+      "sink",
+      "tap",
+      "valve",
+      "water"
     ],
     "favicon": [
       "bookmark",
@@ -30326,6 +31329,18 @@
       "save-as",
       "send",
       "share"
+    ],
+    "file-eye": [
+      "document",
+      "eye",
+      "file",
+      "preview",
+      "read-only",
+      "seen",
+      "view",
+      "viewed",
+      "visible",
+      "watch"
     ],
     "file-function": [
       "calculation",
@@ -33929,6 +34944,18 @@
       "turn-off",
       "unavailable"
     ],
+    "gaussian-distribution": [
+      "bell-curve",
+      "curve",
+      "density",
+      "distribution",
+      "gaussian",
+      "math",
+      "mean",
+      "normal",
+      "probability",
+      "statistics"
+    ],
     "gavel": [
       "auction",
       "bid",
@@ -34227,6 +35254,18 @@
       "surprise",
       "turn-off",
       "unavailable"
+    ],
+    "gift-open": [
+      "birthday",
+      "bonus",
+      "celebration",
+      "christmas",
+      "gift",
+      "open",
+      "present",
+      "reward",
+      "surprise",
+      "unboxing"
     ],
     "git-branch": [
       "branch",
@@ -38376,6 +39415,13 @@
       "skipping-rope",
       "workout"
     ],
+    "jupiter": [
+      "astrology",
+      "astronomy",
+      "jupiter",
+      "planet",
+      "symbol"
+    ],
     "karate": [
       "dojo",
       "fight",
@@ -40529,6 +41575,21 @@
       "text-editor",
       "unordered-list"
     ],
+    "list-ai": [
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "bullet-list",
+      "bullets",
+      "generative",
+      "items",
+      "list",
+      "llm",
+      "menu",
+      "smart",
+      "text-editor",
+      "unordered-list"
+    ],
     "list-check": [
       "check",
       "checklist",
@@ -41727,6 +42788,14 @@
       "suitcase",
       "travel",
       "unavailable"
+    ],
+    "lunar-node": [
+      "astrology",
+      "dragon-head",
+      "horoscope",
+      "lunar-node",
+      "moon",
+      "north-node"
     ],
     "lungs": [
       "anatomy",
@@ -43844,6 +44913,15 @@
       "reorder",
       "sort",
       "up-down"
+    ],
+    "mercury": [
+      "alchemy",
+      "astrology",
+      "astronomy",
+      "mercury",
+      "planet",
+      "quicksilver",
+      "symbol"
     ],
     "mesh": [
       "3d",
@@ -46695,6 +47773,19 @@
       "times",
       "x2"
     ],
+    "muscle-bicep": [
+      "arm",
+      "bicep",
+      "biceps",
+      "fitness",
+      "flex",
+      "gym",
+      "muscle",
+      "power",
+      "strength",
+      "strong",
+      "workout"
+    ],
     "mushroom": [
       "champignon",
       "food",
@@ -46727,6 +47818,27 @@
       "note",
       "player",
       "playlist",
+      "song",
+      "sound",
+      "spotify",
+      "track",
+      "tune"
+    ],
+    "music-ai": [
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "audio",
+      "generative",
+      "llm",
+      "media",
+      "melody",
+      "mp3",
+      "music",
+      "note",
+      "player",
+      "playlist",
+      "smart",
       "song",
       "sound",
       "spotify",
@@ -47605,6 +48717,14 @@
       "tailor",
       "thread"
     ],
+    "neptune": [
+      "astrology",
+      "astronomy",
+      "neptune",
+      "planet",
+      "symbol",
+      "trident"
+    ],
     "network": [
       "communication",
       "connection",
@@ -47814,6 +48934,23 @@
       "to-do",
       "writing"
     ],
+    "notes-ai": [
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "document",
+      "generative",
+      "list",
+      "llm",
+      "memo",
+      "notepad",
+      "notes",
+      "page",
+      "smart",
+      "text",
+      "to-do",
+      "writing"
+    ],
     "notes-off": [
       "disabled",
       "document",
@@ -47926,6 +49063,18 @@
       "small",
       "ten",
       "tenth"
+    ],
+    "number-100-dots": [
+      "abacus",
+      "count",
+      "counting",
+      "dots",
+      "education",
+      "grid",
+      "hundred",
+      "math",
+      "number",
+      "numeral"
     ],
     "number-100-small": [
       "character",
@@ -49322,6 +50471,13 @@
       "overlap",
       "transparency",
       "transparent"
+    ],
+    "opposition": [
+      "aspect",
+      "astrology",
+      "chart",
+      "horoscope",
+      "opposition"
     ],
     "option": [
       "alt",
@@ -51780,6 +52936,20 @@
       "trigger",
       "waypoint"
     ],
+    "pin-off": [
+      "attach",
+      "bookmark",
+      "disabled",
+      "keep",
+      "noticeboard",
+      "off",
+      "pin",
+      "pinned",
+      "pushpin",
+      "sticky",
+      "tack",
+      "thumbtack"
+    ],
     "ping-pong": [
       "ball",
       "game",
@@ -52637,6 +53807,13 @@
       "sign",
       "symbol",
       "tolerance"
+    ],
+    "pluto": [
+      "astrology",
+      "dwarf-planet",
+      "planet",
+      "pluto",
+      "symbol"
     ],
     "png": [
       "extension",
@@ -53520,6 +54697,19 @@
       "shape",
       "solid",
       "triangle"
+    ],
+    "qr-code-frame": [
+      "check-in",
+      "code",
+      "frame",
+      "pairing",
+      "payment",
+      "qr",
+      "qr-code",
+      "qrcode",
+      "scan",
+      "scanner",
+      "ticket"
     ],
     "qrcode": [
       "barcode",
@@ -54782,6 +55972,21 @@
       "machine",
       "robot"
     ],
+    "robot-ai": [
+      "ai",
+      "android",
+      "artificial-intelligence",
+      "assistant",
+      "automation",
+      "bot",
+      "chatbot",
+      "droid",
+      "generative",
+      "llm",
+      "machine",
+      "robot",
+      "smart"
+    ],
     "robot-face": [
       "ai",
       "android",
@@ -54807,6 +56012,18 @@
       "off",
       "robot",
       "unavailable"
+    ],
+    "robot-user": [
+      "agent",
+      "ai",
+      "android",
+      "assistant",
+      "automation",
+      "avatar",
+      "bot",
+      "chatbot",
+      "robot",
+      "user"
     ],
     "rocket": [
       "boost",
@@ -55103,6 +56320,21 @@
       "rotation",
       "spin"
     ],
+    "rotate-key": [
+      "access",
+      "auth",
+      "certificate",
+      "clockwise",
+      "credentials",
+      "key",
+      "password",
+      "refresh",
+      "regenerate",
+      "renew",
+      "rotate",
+      "rotation",
+      "security"
+    ],
     "rotate-rectangle": [
       "flip",
       "landscape",
@@ -55200,6 +56432,18 @@
       "path",
       "route",
       "trip"
+    ],
+    "route-text": [
+      "connection",
+      "document",
+      "flow",
+      "journey",
+      "nodes",
+      "outline",
+      "path",
+      "route",
+      "steps",
+      "text"
     ],
     "route-x": [
       "directions",
@@ -55556,6 +56800,14 @@
       "signal",
       "space",
       "unavailable"
+    ],
+    "saturn": [
+      "astrology",
+      "astronomy",
+      "lead",
+      "planet",
+      "saturn",
+      "symbol"
     ],
     "sausage": [
       "bbq",
@@ -56075,6 +57327,27 @@
       "select-box",
       "selector",
       "up-down"
+    ],
+    "selector-off": [
+      "chevrons",
+      "combobox",
+      "disabled",
+      "dropdown",
+      "locked",
+      "off",
+      "picker",
+      "select-box",
+      "selector",
+      "sort",
+      "unsorted"
+    ],
+    "self-hosting": [
+      "home",
+      "homelab",
+      "hosting",
+      "infrastructure",
+      "self-hosting",
+      "server"
     ],
     "semi-trailer": [
       "semi-trailer",
@@ -59114,6 +60387,54 @@
       "square",
       "up"
     ],
+    "square-corner-bottom-left": [
+      "anchor",
+      "bottom",
+      "corner",
+      "dock",
+      "layout",
+      "left",
+      "panel",
+      "placement",
+      "position",
+      "square"
+    ],
+    "square-corner-bottom-right": [
+      "anchor",
+      "bottom",
+      "corner",
+      "dock",
+      "layout",
+      "panel",
+      "placement",
+      "position",
+      "right",
+      "square"
+    ],
+    "square-corner-top-left": [
+      "anchor",
+      "corner",
+      "dock",
+      "layout",
+      "left",
+      "panel",
+      "placement",
+      "position",
+      "square",
+      "top"
+    ],
+    "square-corner-top-right": [
+      "anchor",
+      "corner",
+      "dock",
+      "layout",
+      "panel",
+      "placement",
+      "position",
+      "right",
+      "square",
+      "top"
+    ],
     "square-dashed": [
       "border",
       "dashed-box",
@@ -61149,6 +62470,18 @@
       "theme",
       "weather"
     ],
+    "sun-arrow-up": [
+      "arrow",
+      "brightness",
+      "increase",
+      "light",
+      "rise",
+      "sun",
+      "sunrise",
+      "up",
+      "uv",
+      "weather"
+    ],
     "sun-electricity": [
       "electricity",
       "energy",
@@ -61453,6 +62786,24 @@
       "grid",
       "rows",
       "sheet",
+      "spreadsheet",
+      "table"
+    ],
+    "table-ai": [
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "cells",
+      "columns",
+      "data",
+      "database",
+      "excel",
+      "generative",
+      "grid",
+      "llm",
+      "rows",
+      "sheet",
+      "smart",
       "spreadsheet",
       "table"
     ],
@@ -62690,6 +64041,24 @@
       "terminal",
       "window"
     ],
+    "terminal-ai": [
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "bash",
+      "cli",
+      "cmd",
+      "code",
+      "command",
+      "command-line",
+      "console",
+      "generative",
+      "llm",
+      "prompt",
+      "shell",
+      "smart",
+      "terminal"
+    ],
     "test-pipe": [
       "chemistry",
       "experiment",
@@ -63511,14 +64880,26 @@
       "wrench"
     ],
     "tools": [
+      "compose",
+      "create",
+      "design",
+      "draft",
+      "drafting",
+      "draw",
+      "edit",
       "fix",
       "maintenance",
+      "measure",
+      "pencil",
       "repair",
+      "ruler",
       "screwdriver",
       "settings",
+      "sketch",
       "toolbox",
       "tools",
-      "wrench"
+      "wrench",
+      "write"
     ],
     "tools-kitchen": [
       "cutlery",
@@ -63590,12 +64971,20 @@
       "utensils"
     ],
     "tools-off": [
+      "design",
       "disabled",
+      "draft",
+      "drafting",
+      "draw",
       "inactive",
+      "measure",
       "off",
+      "pencil",
       "repair",
+      "ruler",
       "screwdriver",
       "settings",
+      "sketch",
       "toolbox",
       "tools",
       "wrench"
@@ -64383,6 +65772,17 @@
       "triangle",
       "triangles"
     ],
+    "triangular-distribution": [
+      "density",
+      "distribution",
+      "math",
+      "mode",
+      "peak",
+      "probability",
+      "statistics",
+      "triangle",
+      "triangular"
+    ],
     "trident": [
       "fork",
       "neptune",
@@ -64688,6 +66088,17 @@
       "unicycle",
       "wheel"
     ],
+    "uniform-distribution": [
+      "constant",
+      "density",
+      "distribution",
+      "flat",
+      "math",
+      "probability",
+      "rectangular",
+      "statistics",
+      "uniform"
+    ],
     "universe": [
       "cosmos",
       "galaxy",
@@ -64717,6 +66128,12 @@
       "send",
       "transfer",
       "upload"
+    ],
+    "uranus": [
+      "astrology",
+      "planet",
+      "symbol",
+      "uranus"
     ],
     "urgent": [
       "alarm",
@@ -64748,6 +66165,24 @@
       "people",
       "person",
       "profile",
+      "user"
+    ],
+    "user-ai": [
+      "account",
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "avatar",
+      "generative",
+      "human",
+      "identity",
+      "llm",
+      "login",
+      "member",
+      "people",
+      "person",
+      "profile",
+      "smart",
       "user"
     ],
     "user-bitcoin": [
@@ -65181,6 +66616,23 @@
       "members",
       "people",
       "persons",
+      "team",
+      "user",
+      "users"
+    ],
+    "users-ai": [
+      "accounts",
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "community",
+      "generative",
+      "group",
+      "llm",
+      "members",
+      "people",
+      "persons",
+      "smart",
       "team",
       "user",
       "users"
@@ -65770,6 +67222,18 @@
       "recording",
       "video",
       "vlog"
+    ],
+    "video-conference": [
+      "call",
+      "conference",
+      "group",
+      "meeting",
+      "online",
+      "participants",
+      "people",
+      "remote",
+      "video",
+      "webinar"
     ],
     "video-minus": [
       "camera",
@@ -66955,6 +68419,23 @@
       "internet",
       "language",
       "planet",
+      "web",
+      "world"
+    ],
+    "world-ai": [
+      "ai",
+      "artificial-intelligence",
+      "assistant",
+      "earth",
+      "generative",
+      "global",
+      "globe",
+      "international",
+      "internet",
+      "language",
+      "llm",
+      "planet",
+      "smart",
       "web",
       "world"
     ],
